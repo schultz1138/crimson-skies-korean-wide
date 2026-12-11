@@ -35,7 +35,7 @@ namespace CrimsonSkiesUnified {
    Need(manifest.tool!=null&&manifest.tool.path=="tools/xdelta3.exe"&&IsHash(manifest.tool.sha256),"Invalid tool");var paths=new HashSet<string>(StringComparer.OrdinalIgnoreCase);
    for(int i=0;i<29;i++){var f=manifest.files[i];string expected=i==0?NativeName:i==1?"VGPUDX12.dll":i==2?"EmuMenu/Assets/TitleMenuData.json":"Game/DefaultPackage.data/Data"+(i-3).ToString("D4");Need(f!=null&&f.path==expected&&paths.Add(f.path)&&f.nodes!=null&&f.nodes.Length>0&&f.nodes.Length<=32&&f.edges!=null&&f.edges.Length<=128,"Invalid file nodes");Need(f.nodes.All(n=>n!=null&&IsHash(n.sha256)&&n.bytes>0&&n.bytes<=8589934592L)&&f.nodes.Select(n=>n.sha256).Distinct().Count()==f.nodes.Length,"Invalid node identity");foreach(var e in f.edges)Need(e!=null&&f.nodes.Any(n=>n.sha256==e.source)&&f.nodes.Any(n=>n.sha256==e.target)&&e.source!=e.target&&Regex.IsMatch(e.path??"","^patches/[0-9]{3}[.]vcdiff$")&&IsHash(e.sha256)&&e.bytes>0&&e.bytes<8589934592L,"Invalid delta edge");}
    Need(manifest.inputs!=null&&manifest.inputs[0].id=="stock"&&manifest.knownExternal!=null&&
-    (manifest.supportedPackage.version=="2611.323.502.0" ? manifest.inputs.Length==1 :
+    ((manifest.supportedPackage.version=="2611.323.502.0"||manifest.supportedPackage.version=="2612.708.1100.0") ? manifest.inputs.Length==1 :
      manifest.inputs.Length==2&&manifest.inputs[1].id=="foundation"),"Invalid baselines");
    var ids=new HashSet<string>();foreach(var v in manifest.inputs.Concat(manifest.knownExternal)){Need(v!=null&&ids.Add(v.id),"Duplicate input");Vector(v.hashes);}
    foreach(var p in manifest.profiles){Need(p!=null&&Regex.IsMatch(p.id??"","^k[01]-w[01]-d[01]-(off|original|dub)$")&&ids.Add(p.id),"Invalid profile");Need(p.id=="k"+(p.korean?1:0)+"-w"+(p.wide?1:0)+"-d"+(p.dub?1:0)+"-"+p.captions,"Profile option mismatch");Need((p.korean||!p.dub&&p.captions=="off")&&(p.captions!="dub"||p.dub),"Invalid dependencies");Vector(p.hashes);}
@@ -81,7 +81,7 @@ namespace CrimsonSkiesUnified {
   public string Resolve(string selected){Need(!String.IsNullOrWhiteSpace(selected),"게임 폴더를 선택하세요.");string p=Path.GetFullPath(selected);NoReparse(p,true);if(!File.Exists(Path.Combine(p,NativeName)))p=Path.Combine(p,"Content");NoReparse(p,true);return p.TrimEnd('\\','/');}
   void VerifyHost(string content){
    var h=manifest.supportedPackage;Need(h!=null&&h.name=="Xbox360BackwardCompatibil.PrimaryCrimsonSkiesHighR"&&
-    (h.version=="2608.3123.1.0"||h.version=="2611.323.502.0")&&h.architecture=="x64"&&
+    (h.version=="2608.3123.1.0"||h.version=="2611.323.502.0"||h.version=="2612.708.1100.0")&&h.architecture=="x64"&&
     h.publisher=="CN=92ADE8CC-2A9A-4DF3-9BAF-18AF498CAA12","Unsupported host");
    foreach(var g in manifest.guards){string path=Child(content,g.path);if(g.path=="appxmanifest.xml")HostManifest.Verify(path,g.sha256,g.bytes,h);else Verify(path,g.sha256,g.bytes);}
   }

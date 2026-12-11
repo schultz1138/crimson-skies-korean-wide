@@ -5,10 +5,11 @@ Own the Windows PC game separately and choose the patch matching your installed 
 
 | Installed game build | Download | Installation and recovery |
 | --- | --- | --- |
+| **2612.708.1100.0** | **[0.14.2 Alpha 1](https://github.com/schultz1138/crimson-skies-korean-wide/releases/tag/v0.14.2-alpha.1)** | **[2612 guide](unified/README.2612.en.md)** |
 | **2611.323.502.0** | **[0.14.1 Beta 1](https://github.com/schultz1138/crimson-skies-korean-wide/releases/tag/v0.14.1-beta.1)** | **[2611 guide](unified/README.2611.en.md)** |
 | **2608.3123.1.0** | [0.14.0 Beta 2](https://github.com/schultz1138/crimson-skies-korean-wide/releases/tag/v0.14.0-beta.2) | [2608 guide](unified/README.en.md) |
 
-**Never restore a 2608 backup over an updated 2611 game.** The new patch starts from stock 2611 files; use Xbox Verify and Repair if Check fails. [한국어](README.md)
+**Start from stock files for your current game build after an update.** Use restore backups with the game build that created them. Use Xbox Verify and Repair if Check fails. [한국어](README.md)
 
 ## First installation
 
@@ -20,7 +21,7 @@ Own the Windows PC game separately and choose the patch matching your installed 
 4. **Choose the game folder → choose a voice/caption preset → select optional widescreen → Check → Install selected.**
 5. Wait for the completion message, then choose **Open game**. For widescreen, select a **16:9 resolution such as 1920×1080** in the launcher.
 
-Already using a patch? Read the [2611 update guide](unified/README.2611.en.md#before-installing). Restore with the old installer's own Restore button **before** the game update. If already updated, do not restore a backup from another game build.
+Already using a patch? See the guide for your installed game build in the table above. Use Restore in the old installer **before** the game update. If the game has already updated, start from stock files for the current build.
 
 ## Which options do I choose?
 
@@ -37,13 +38,18 @@ Voices only retains built-in movie captions and required Korean menu/fonts. Allo
 
 ## Install, change options, restore
 
+- [2612 installation, recovery and source build](unified/README.2612.en.md)
 - [2611 installation, options and recovery](unified/README.2611.en.md)
 - [2608 download through first launch](unified/README.en.md)
 - [Upgrade from an existing patch](unified/README.en.md#if-you-already-use-a-patch)
 - [Change options or restore](unified/README.en.md#change-options-or-restore)
 - [Troubleshooting](unified/README.en.md#troubleshooting)
 
-## 2611 compatibility and testing scope
+## 2612 compatibility and testing scope
+
+0.14.2 Alpha 1 brings the existing Korean translation, dub, captions and widescreen support to **2612.708.1100.0**. We verified installation and restoration with all components selected, and reached the first tutorial flight with 4K and 4x MSAA configured. Listening checks, combat HUD checks and a full-campaign run on 2612 are pending. [2612 verification record](unified/verification-2612-alpha1.json)
+
+### Earlier Beta 1 for 2611
 
 0.14.1 Beta 1 targets **2611.323.502.0**. It adapts the Native/GPU hooks and host identity checks used by radio captions, HUD and resolution presets. See the [2611 verification record](unified/verification-2611-beta1.json) for actual coverage. Full-campaign and final listening review of every dubbed line remain incomplete. **This does not resolve SAC blocking.**
 
@@ -60,7 +66,7 @@ Use the unified installer above for a first installation. These resources suppor
 - [Older 0.13 dub/caption tools](docs/DUBBING.en.md)
 - [0.12 language packs](docs/MULTILINGUAL.en.md) · [Older profile manager](docs/PROFILE_MANAGER.en.md)
 - [0.11-specific installation (Korean)](읽어주세요.txt)
-- [Unified source builds](unified/README.en.md#for-developers-source-builds) · [0.11 reproduction](docs/REPRODUCING.en.md)
+- [2612 unified source build](unified/README.2612.en.md) · [2608 source build](unified/README.en.md#for-developers-source-builds) · [0.11 reproduction](docs/REPRODUCING.en.md)
 - [Archived README](https://github.com/schultz1138/crimson-skies-korean-wide/blob/v0.14.0-beta.2/README.en.md)
 - [Contributing](CONTRIBUTING.en.md) · [Packaging/signing status](unified/SIGNING.md)
 
