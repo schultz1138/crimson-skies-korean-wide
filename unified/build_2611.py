@@ -34,6 +34,26 @@ def route(edges, start, target):
     raise ValueError('No pinned delta path to ' + target)
 
 
+
+def replace_component_edges(tool, bundle, work, row, original, variants, next_id):
+    paths = {sha(p):p for p in [original,*variants]}
+    row['nodes'] = [dict(sha256=h,bytes=p.stat().st_size) for h,p in paths.items()]
+    row['edges'] = []
+    for variant in variants:
+        for source,target in [(original,variant),(variant,original)]:
+            rel = f'patches/{next_id:03d}.vcdiff'
+            next_id += 1
+            delta = bundle/rel
+            run([tool,'-e','-9','-D','-R','-s',source,target,delta])
+            check = work/'decoded.dll'
+            run([tool,'-d','-D','-R','-s',source,delta,check])
+            require(sha(check)==sha(target),'Generated delta failed reconstruction')
+            check.unlink()
+            row['edges'].append(dict(source=sha(source),target=sha(target),path=rel,
+                                     bytes=delta.stat().st_size,sha256=sha(delta)))
+    return next_id
+
+
 def build(stock, previous_native, beta, out):
     stock, previous_native, beta, out = (p.resolve() for p in (stock,previous_native,beta,out))
     require_new_output(out, [stock, previous_native.parent, beta, Path(__file__).resolve().parent.parent])
@@ -91,28 +111,9 @@ def build(stock, previous_native, beta, out):
     gpu_path.write_bytes(gpu)
     gpu_target = sha(gpu_path)
 
-    def replace_edges(index, variants):
-        nonlocal next_id
-        row = manifest['files'][index]
-        original = stock/row['path']
-        paths = {sha(p):p for p in [original,*variants]}
-        row['nodes'] = [dict(sha256=h,bytes=p.stat().st_size) for h,p in paths.items()]
-        row['edges'] = []
-        for variant in variants:
-            for source, target in [(original, variant),(variant, original)]:
-                rel = f'patches/{next_id:03d}.vcdiff'
-                next_id += 1
-                delta = bundle/rel
-                run([tool,'-e','-9','-D','-R','-s',source,target,delta])
-                check = work/'decoded.dll'
-                run([tool,'-d','-D','-R','-s',source,delta,check])
-                require(sha(check)==sha(target),'2611 generated delta failed reconstruction')
-                check.unlink()
-                row['edges'].append(dict(source=sha(source),target=sha(target),path=rel,
-                                         bytes=delta.stat().st_size,sha256=sha(delta)))
-
-    replace_edges(0,[work/(h[:16]+'.new.dll') for h in proof])
-    replace_edges(1,[gpu_path])
+    next_id = replace_component_edges(tool,bundle,work,data,stock/data['path'],
+                                      [work/(h[:16]+'.new.dll') for h in proof],next_id)
+    replace_component_edges(tool,bundle,work,manifest['files'][1],stock/'VGPUDX12.dll',[gpu_path],next_id)
     manifest['inputs'] = [dict(id='stock',hashes=new_hashes)]
     manifest['knownExternal'] = []
     for profile in manifest['profiles']:

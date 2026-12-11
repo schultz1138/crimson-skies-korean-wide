@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.14.2-alpha.1 — 2026-12-12
+
+- Add a stock install and source reconstruction path for Windows game build 2612.708.1100.0.
+- Reuse the Korean translation, dub and caption assets from 0.14.1 Beta 1. Port the in-game caption, HUD and resolution code and update installer host checks for 2612.
+- Verify full-size installation and restoration with all components selected, preserve existing saves, and reach the first tutorial flight with 4K and 4x MSAA configured.
+- Track gameplay coverage and remaining checks in the [2612 verification record](unified/verification-2612-alpha1.json).
+
 ## 0.14.0-alpha.1 — 2026-11-09
 
 - Add an offline unified setup from exact stock or the public 0.11 foundation

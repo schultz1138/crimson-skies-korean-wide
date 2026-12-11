@@ -1,0 +1,33 @@
+{
+  "releaseId": "CrimsonSkies-Unified-0.14.2-alpha.1",
+  "gameBuild": "2612.708.1100.0",
+  "archiveSha256": "d8d8f5b4e842b471e19e9ec4d6f2bc15e62bb6f50f67db1163c9c9457b0af281",
+  "manifestSha256": "84e6a0ffe485f4256d39262a0619e5c95c5457328338b7b0247a98c0c58c031c",
+  "offline": {
+    "archiveMembersVerified": 72,
+    "sourceHashesVerified": 29,
+    "releasePolicyTestsPassed": 46,
+    "presetUiProfilesChecked": 8,
+    "syntheticTransactionAssertions": 194,
+    "cacheTransactionAssertions": 31,
+    "fullSizeInstallRestore": {
+      "profile": "k1-w1-d1-dub",
+      "gameFilesVerified": 29,
+      "guardFilesVerified": 4,
+      "settingsRestored": true
+    }
+  },
+  "registeredInstall": {
+    "profile": "k1-w1-d1-dub",
+    "verifiedFilesAndGuards": 33,
+    "unchangedSaveFiles": 17
+  },
+  "gameplay": {
+    "observed": ["Boot", "Korean main menu", "Paused first tutorial flight", "Korean pause objective"],
+    "configuredMsaa": "4x",
+    "nativeAndGpuPresetId": 11,
+    "visibleRenderArea": [3840, 2160],
+    "presentationOutput": [1920, 1080],
+    "pending": ["In-flight dubbing and caption listening check on 2612", "Combat HUD alignment on 2612", "Full campaign playthrough on 2612"]
+  }
+}

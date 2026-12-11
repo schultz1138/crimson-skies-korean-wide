@@ -14,6 +14,10 @@ from port_2611_host import HOST_2611
 
 GPU_SHA = 'b4190ad13cfee52e814c20086705179970cd9c2268c243fd6b9345925745a8ca'
 STAGES = Path(__file__).resolve().parents[1] / 'pipeline/native/stages'
+GPU_2611 = dict(sha=GPU_SHA, image_size=0x7a1000, viewport=(0xd68e9,0x86f9c),
+                blits=(0x3bc69,0xd6a76), blit_target=0x80a10, rects=(0x5ad57,0x7c5aa),
+                scaling=0x582ab, clip=(0xd6868,0xd6876),
+                budget=(0x5a18c,0x5a1ad,0x5a220,0x7071f8))
 
 
 def source(relative):
@@ -25,9 +29,9 @@ def source(relative):
     return module
 
 
-def port_gpu(path):
+def port_gpu(path, *, layout=GPU_2611, host=HOST_2611):
     raw = Path(path).read_bytes()
-    require(digest(raw) == GPU_SHA, 'Unexpected 2611 GPU file')
+    require(digest(raw) == layout['sha'], 'Unexpected GPU original')
     pe = pefile.PE(data=raw)
     base = pe.OPTIONAL_HEADER.ImageBase
     image = pe.get_memory_mapped_image()
@@ -49,28 +53,32 @@ def port_gpu(path):
                     'Unexpected GPU presentation call')
 
     get_rect = import_address(pe, b'GetClientRect')
-    check_call(0xd68e9, 0x86f9c)
-    for rva in (0x3bc69, 0xd6a76):
-        check_call(rva, 0x80a10)
+    viewport_site, viewport_target = layout['viewport']
+    check_call(viewport_site, viewport_target)
+    for rva in layout['blits']:
+        check_call(rva, layout['blit_target'])
         require(image[rva-11:rva] == bytes.fromhex('4d8b8436b80c0000488bd7')
                 or image[rva-14:rva].endswith(bytes.fromhex('488bd7488bc8')),
                 'Blit call register inputs changed')
-    for rva in (0x5ad57, 0x7c5aa):
+    for rva in layout['rects']:
         check_call(rva, get_rect, indirect=True)
-    require(image[0x5a18c:0x5a192] == bytes.fromhex('4805ffff0000')
-            and image[0x5a1ad:0x5a1b2] == bytes.fromhex('ffc583fd0e'),
-            'GPU heap alignment or pool loop changed')
-    scaling = 0x582ab
+    if layout['budget'] is not None:
+        allocation, loop, config_load, config_rva = layout['budget']
+        require(image[allocation:allocation+6] == bytes.fromhex('4805ffff0000')
+                and image[loop:loop+5] == bytes.fromhex('ffc583fd0e'),
+                'GPU heap alignment or pool loop changed')
+        config = instruction(config_load)
+        require(config.operands[1].mem.base == X86_REG_RIP
+                and config.address-base+config.size+config.operands[1].mem.disp == config_rva,
+                'GPU configuration pointer moved')
+    scaling = layout['scaling']
     scaling_instructions = list(md.disasm(image[scaling:scaling+9],base+scaling))
     require([(i.mnemonic,i.op_str) for i in scaling_instructions] == [
         ('mov','dword ptr [rbx + 0x68], eax'),('xor','r8d, r8d'),
         ('mov','dword ptr [rbx + 0x60], eax')], 'GPU scaling startup changed')
-    config = instruction(0x5a220)
-    require(config.operands[1].mem.base == X86_REG_RIP
-            and config.address-base+config.size+config.operands[1].mem.disp == 0x7071f8,
-            'GPU configuration pointer moved')
-    require(image[0xd6868:0xd686e] == bytes.fromhex('8b86500e0000')
-            and image[0xd6876:0xd687c] == bytes.fromhex('8b8e540e0000'),
+    clip_left, clip_top = layout['clip']
+    require(image[clip_left:clip_left+6] == bytes.fromhex('8b86500e0000')
+            and image[clip_top:clip_top+6] == bytes.fromhex('8b8e540e0000'),
             'GPU crop members moved')
 
     leaf = source('widescreen-analysis/ui/final-present/final_present_leaf.py')
@@ -80,7 +88,7 @@ def port_gpu(path):
     budget = source('resolution-analysis/aspect/4k-aa-source-v1/shadow_heap_budget_v5.py')
     rx = pe.OPTIONAL_HEADER.SizeOfImage
     rw = rx + 0x2a000
-    require(rx == 0x7a1000, 'Unexpected GPU image end')
+    require(rx == layout['image_size'], 'Unexpected GPU image end')
     code, state = bytearray(rw-rx), bytearray(0x1000)
     state[:8] = struct.pack('<4sI', b'CSRG', 2)
 
@@ -92,17 +100,13 @@ def port_gpu(path):
 
     leaf_at, blit_at, parser_at, dpi_at, budget_at = (rx + x for x in (0, 0x1000, 0x2000, 0x3000, 0x4000))
     table, unwind, ex_at, imports_at = (rx + x for x in (0x5000, 0x5800, 0x6000, 0x2a00))
-    put(leaf_at, leaf.emit(base+leaf_at, base+0x86f9c)[0])
-    proxy, _, proxy_meta = blit.emit(base+blit_at, base+parser_at, base+table, base+rw, base+0x80a10)
+    put(leaf_at, leaf.emit(base+leaf_at, base+viewport_target)[0])
+    proxy, _, proxy_meta = blit.emit(base+blit_at, base+parser_at, base+table, base+rw, base+layout['blit_target'])
     put(blit_at, proxy)
-    parse, parse_meta = parser.emit(base+parser_at, base+rw+0x100, HOST_2611)
+    parse, parse_meta = parser.emit(base+parser_at, base+rw+0x100, host)
     put(parser_at, parse)
     dpi_code, _, dpi_meta = dpi.emit_dpi(base+dpi_at, base+parser_at, base+rw+0x200, base+get_rect, base+rw+0x80)
     put(dpi_at, dpi_code)
-    budget_code, _, budget_meta = budget.emit(base+budget_at, base+rw+0x300,
-                                             cache=base+rw+0x100, config=base+0x7071f8,
-                                             pool='saved-rbp')
-    put(budget_at, budget_code)
     startup_at = rx+0x4800
     startup_code, _ = budget.aa_preserved(base+startup_at,base+parser_at,base+rw+0x120)
     put(startup_at, startup_code)
@@ -115,8 +119,13 @@ def port_gpu(path):
     rows = list(struct.iter_unpack('<III', old_pdata))
     functions = [(blit_at, blit_at+len(proxy), proxy_meta['unwind']),
                  (dpi_at, dpi_at+len(dpi_code), dpi_meta['unwindHex']),
-                 (budget_at, budget_at+len(budget_code), budget_meta['unwindHex']),
                  (startup_at, startup_at+len(startup_code), '011104951103090112000150')]
+    if layout['budget'] is not None:
+        budget_code, _, budget_meta = budget.emit(base+budget_at, base+rw+0x300,
+                                                cache=base+rw+0x100, config=base+config_rva,
+                                                pool='saved-rbp')
+        put(budget_at, budget_code)
+        functions.append((budget_at,budget_at+len(budget_code),budget_meta['unwindHex']))
     functions.extend((f['beginVA']-base, f['endVA']-base, f['unwindHex'])
                      for f in parse_meta['unwindFunctions'])
     for begin, end, encoded in sorted(functions):
@@ -156,8 +165,11 @@ def port_gpu(path):
     struct.pack_into('<II', target, security.get_file_offset(), 0, 0)
     struct.pack_into('<II', target, ed.get_file_offset(), ex_at, len(pdata))
     struct.pack_into('<II', target, imports.get_file_offset(), imports_at, len(new_imports))
-    hooks = {0xd68e9:(leaf_at,5),0x3bc69:(blit_at,5),0xd6a76:(blit_at,5),
-             0x5ad57:(dpi_at,6),0x7c5aa:(dpi_at,6),0x5a18c:(budget_at,6)}
+    hooks = {viewport_site:(leaf_at,5)}
+    hooks.update({rva:(blit_at,5) for rva in layout['blits']})
+    hooks.update({rva:(dpi_at,6) for rva in layout['rects']})
+    if layout['budget'] is not None:
+        hooks[allocation] = (budget_at,6)
     for rva, (dest, length) in hooks.items():
         at = pe.get_offset_from_rva(rva)
         target[at:at+length] = b'\xe8'+struct.pack('<i',dest-rva-5)+b'\x90'*(length-5)
