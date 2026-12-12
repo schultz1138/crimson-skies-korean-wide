@@ -2,7 +2,7 @@ name: Windows release readiness
 
 on:
   pull_request:
-    paths: ['unified/**', '.github/workflows/release-readiness.yml']
+    paths: ['unified/**', 'dubbing/**', 'pipeline/**', 'multilingual/runtime/**', 'source/**', '.github/workflows/release-readiness.yml']
   workflow_dispatch:
     inputs:
       request_signing:
@@ -47,7 +47,7 @@ jobs:
           Invoke-WebRequest -Uri $config.baselineUrl -OutFile $archive
           if ((Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash -ne $config.baselineSha256) { throw 'Baseline ZIP hash mismatch' }
           Expand-Archive -LiteralPath $archive -DestinationPath (Join-Path $stage 'input')
-          $arguments = @('unified/release.py', 'prepare', '--bundle', (Join-Path $stage 'input/CrimsonSkies-Unified-0.14.0-alpha.1'), '--out', (Join-Path $stage 'prepared'))
+          $arguments = @('unified/release.py', 'prepare', '--bundle', (Join-Path $stage 'input/CrimsonSkies-Unified-0.14.2-alpha.1'), '--out', (Join-Path $stage 'prepared'))
           $decoderReady = 'false'
           if ($config.signedXdeltaUrl -or $config.signedXdeltaSha256) {
             if (-not $config.signedXdeltaUrl -or -not $config.signedXdeltaSha256) { throw 'Both signed decoder URL and SHA256 are required' }
@@ -61,16 +61,18 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw 'Candidate preparation failed' }
           "decoder-ready=$decoderReady" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
           "Preparation only. Signed decoder ready: $decoderReady. No release has been published." | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Append -Encoding utf8
+      - name: Check all 1805 relocated radio caption lookups and the RC payload
+        run: python unified/remaster_tables.py --bundle '${{ runner.temp }}/crimson-signing/prepared/CrimsonSkies-Unified-1.0.0-rc.1'
       - name: Test deployment and repaired-host metadata policy
-        run: python unified/tests/host_metadata.py --package '${{ runner.temp }}/crimson-signing/prepared/CrimsonSkies-Unified-0.14.0-beta.2' --out '${{ runner.temp }}/crimson-host-metadata'
+        run: python unified/tests/host_metadata.py --package '${{ runner.temp }}/crimson-signing/prepared/CrimsonSkies-Unified-1.0.0-rc.1' --out '${{ runner.temp }}/crimson-host-metadata'
       - name: Test actual preset policy and render own UI controls
-        run: python unified/tests/presets.py --package '${{ runner.temp }}/crimson-signing/prepared/CrimsonSkies-Unified-0.14.0-beta.2' --out '${{ runner.temp }}/crimson-presets'
+        run: python unified/tests/presets.py --package '${{ runner.temp }}/crimson-signing/prepared/CrimsonSkies-Unified-1.0.0-rc.1' --out '${{ runner.temp }}/crimson-presets'
       - name: Test install and recovery transactions on synthetic data
-        run: python unified/tests/transactions.py --package '${{ runner.temp }}/crimson-signing/prepared/CrimsonSkies-Unified-0.14.0-beta.2' --out '${{ runner.temp }}/crimson-transactions'
+        run: python unified/tests/transactions.py --package '${{ runner.temp }}/crimson-signing/prepared/CrimsonSkies-Unified-1.0.0-rc.1' --out '${{ runner.temp }}/crimson-transactions'
       - name: Test checkpoint-preserving asset cache transactions
-        run: python unified/tests/cache_transactions.py --package '${{ runner.temp }}/crimson-signing/prepared/CrimsonSkies-Unified-0.14.0-beta.2' --out '${{ runner.temp }}/crimson-cache-transactions'
+        run: python unified/tests/cache_transactions.py --package '${{ runner.temp }}/crimson-signing/prepared/CrimsonSkies-Unified-1.0.0-rc.1' --out '${{ runner.temp }}/crimson-cache-transactions'
       - name: Build normal unsigned fan-patch ZIP and checksums
-        run: python unified/release.py finalize --bundle '${{ runner.temp }}/crimson-signing/prepared/CrimsonSkies-Unified-0.14.0-beta.2' --preparation '${{ runner.temp }}/crimson-signing/prepared/preparation.json' --out '${{ runner.temp }}/crimson-signing/package'
+        run: python unified/release.py finalize --bundle '${{ runner.temp }}/crimson-signing/prepared/CrimsonSkies-Unified-1.0.0-rc.1' --preparation '${{ runner.temp }}/crimson-signing/prepared/preparation.json' --out '${{ runner.temp }}/crimson-signing/package'
       - name: Preserve fan-patch ZIP and verification reports
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
@@ -98,7 +100,7 @@ jobs:
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: UNSIGNED-installer-review-only
-          path: ${{ runner.temp }}/crimson-signing/prepared/CrimsonSkies-Unified-0.14.0-beta.2/CrimsonSkiesSetup.exe
+          path: ${{ runner.temp }}/crimson-signing/prepared/CrimsonSkies-Unified-1.0.0-rc.1/CrimsonSkiesSetup.exe
           if-no-files-found: error
           retention-days: 7
       - name: Preserve matching preparation state
@@ -108,7 +110,7 @@ jobs:
           name: preparation-state-not-a-release
           path: |
             ${{ runner.temp }}/crimson-signing/prepared/preparation.json
-            ${{ runner.temp }}/crimson-signing/prepared/CrimsonSkies-Unified-0.14.0-beta.2
+            ${{ runner.temp }}/crimson-signing/prepared/CrimsonSkies-Unified-1.0.0-rc.1
           if-no-files-found: error
           retention-days: 7
 

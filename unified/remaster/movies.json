@@ -1,0 +1,1344 @@
+{
+  "SH_OPENING.bik": [
+    {
+      "id": "SH_OPENING.utterance-group.09",
+      "no": "01r",
+      "start": 3559680,
+      "end": 3746400,
+      "role": "thibodeaux",
+      "text": "네 비행선은 아직 내 거야!",
+      "activeStart": 3578619,
+      "activeEnd": 3716405
+    },
+    {
+      "id": "SH_OPENING.utterance-group.07",
+      "no": "02as",
+      "start": 2999040,
+      "end": 3183360,
+      "role": "thibodeaux",
+      "text": "네이슨! 미쳤어? 이제 내 비행기라고!",
+      "activeStart": 3002012,
+      "activeEnd": 3174018
+    },
+    {
+      "id": "SH_OPENING.utterance-group.08",
+      "no": "02br",
+      "start": 3183360,
+      "end": 3453600,
+      "role": "nathan",
+      "text": "뭐, 얻는 게 있으면… 잃는 것도 있는 법이지.",
+      "activeStart": 3201430,
+      "activeEnd": 3429836
+    },
+    {
+      "id": "SH_OPENING.utterance-group.19",
+      "no": "03",
+      "start": 5372160,
+      "end": 5493600,
+      "role": "betty",
+      "text": "우리 비행선을 도박으로 날렸다고요?",
+      "activeStart": 5385796,
+      "activeEnd": 5487454
+    },
+    {
+      "id": "SH_OPENING.utterance-group.11",
+      "no": "05r",
+      "start": 4147200,
+      "end": 4397760,
+      "role": "betty",
+      "text": "아주 잘 들려요. 어디 있었어요? 죠의 가게는 혼자 털었잖아요!",
+      "activeStart": 4156796,
+      "activeEnd": 4367391
+    }
+  ],
+  "AttractMode.bik": [
+    {
+      "id": "AttractMode.utterance-group.03",
+      "no": "04",
+      "start": 1169280,
+      "end": 1459200,
+      "role": "opening-narrator",
+      "text": "이것은 불길에 휩싸인 세계. 이것이 바로 크림슨 스카이의 세계다.",
+      "activeStart": 1182633,
+      "activeEnd": 1454441
+    },
+    {
+      "id": "AttractMode.utterance-group.04",
+      "no": "06",
+      "start": 1863840,
+      "end": 1953600,
+      "role": "montage-antagonist",
+      "text": "죽여라. 당장!",
+      "activeStart": 1865917,
+      "activeEnd": 1945645
+    }
+  ],
+  "ax_blur_mariasgasstation.bik": [
+    {
+      "id": "ax_blur_mariasgasstation.acting-group.05",
+      "no": 5,
+      "start": 1063680,
+      "end": 1205280,
+      "role": "nathan",
+      "text": "이런, 장미 한 송이를 찾을 걸 그랬군요.",
+      "activeStart": 1075789,
+      "activeEnd": 1199567
+    },
+    {
+      "id": "ax_blur_mariasgasstation.acting-group.14",
+      "no": 14,
+      "start": 2425920,
+      "end": 2476416,
+      "role": "nathan",
+      "text": "뛰어!",
+      "activeStart": 2431927,
+      "activeEnd": 2446726
+    },
+    {
+      "id": "ax_blur_mariasgasstation.acting-group.15",
+      "no": 15,
+      "start": 3285120,
+      "end": 3378240,
+      "role": "el-muerte",
+      "text": "잘 가라",
+      "activeStart": 3291917,
+      "activeEnd": 3333130
+    },
+    {
+      "id": "ax_blur_mariasgasstation.acting-group.16",
+      "no": 16,
+      "start": 3939840,
+      "end": 4437888,
+      "role": "maria",
+      "text": "아아! 내 비행장!! 좋아요! 아주 멋지군요! 매력적인 남자라고들 하던데, 당신 첫인상 한번 참 멋지네요!",
+      "activeStart": 3943628,
+      "activeEnd": 4432500
+    }
+  ],
+  "ch_blur_mariastealsplans.bik": [
+    {
+      "id": "ch_blur_mariastealsplans.acting-group.02",
+      "no": 23,
+      "start": 835200,
+      "end": 1071360,
+      "role": "maria",
+      "text": "난 도시가 싫어요. 무미건조하고 너무 낯설어요...",
+      "activeStart": 841574,
+      "activeEnd": 1017685
+    },
+    {
+      "id": "ch_blur_mariastealsplans.acting-group.18",
+      "no": 39,
+      "start": 3317760,
+      "end": 3641856,
+      "role": "maria",
+      "text": "네이슨, 중요한 밤이니 옷차림도 단정해야죠... 그것 좀 벗고 오시죠?",
+      "activeStart": 3330719,
+      "activeEnd": 3610452
+    },
+    {
+      "id": "ch_blur_mariastealsplans.acting-group.20",
+      "no": 41,
+      "start": 4269120,
+      "end": 4354080,
+      "role": "maria",
+      "text": "벌써 보고 싶네요.",
+      "activeStart": 4274183,
+      "activeEnd": 4346121
+    },
+    {
+      "id": "ch_blur_mariastealsplans.acting-group.21",
+      "no": 42,
+      "start": 4656000,
+      "end": 4794240,
+      "role": "nathan",
+      "text": "양말은 신고 있어도 되지?",
+      "activeStart": 4662017,
+      "activeEnd": 4782643
+    },
+    {
+      "id": "ch_blur_mariastealsplans.acting-group.23",
+      "no": 44,
+      "start": 5605440,
+      "end": 5647680,
+      "role": "nathan",
+      "text": "마리아!",
+      "activeStart": 5609100,
+      "activeEnd": 5642823
+    }
+  ],
+  "ch_blur_nathanconfrontskahn.bik": [
+    {
+      "id": "ch_blur_nathanconfrontskahn.acting-group.01",
+      "no": 45,
+      "start": 0,
+      "end": 82080,
+      "role": "nathan",
+      "text": "베티가 안부 전하더군!",
+      "activeStart": 10579,
+      "activeEnd": 74846
+    },
+    {
+      "id": "ch_blur_nathanconfrontskahn.acting-group.02",
+      "no": 46,
+      "start": 167040,
+      "end": 324000,
+      "role": "kahn",
+      "text": "조심해, 참는 데도 한계가 있어",
+      "activeStart": 169100,
+      "activeEnd": 318899
+    },
+    {
+      "id": "ch_blur_nathanconfrontskahn.acting-group.03",
+      "no": 47,
+      "start": 333696,
+      "end": 443520,
+      "role": "nathan",
+      "text": "날 죽이려 했지!",
+      "activeStart": 338419,
+      "activeEnd": 387450
+    },
+    {
+      "id": "ch_blur_nathanconfrontskahn.acting-group.04",
+      "no": 48,
+      "start": 493824,
+      "end": 671520,
+      "role": "kahn",
+      "text": "위로가 될진 모르겠지만, 난 네 생사에 관심이 없었어.",
+      "activeStart": 496018,
+      "activeEnd": 665168
+    },
+    {
+      "id": "ch_blur_nathanconfrontskahn.acting-group.07",
+      "no": 51,
+      "start": 1041024,
+      "end": 1220640,
+      "role": "nathan",
+      "text": "네가 죽인 박사님한테 들었다",
+      "activeStart": 1044035,
+      "activeEnd": 1158049
+    },
+    {
+      "id": "ch_blur_nathanconfrontskahn.acting-group.08",
+      "no": 52,
+      "start": 1402752,
+      "end": 1670880,
+      "role": "kahn",
+      "text": "분노에 이성을 잃었군 내가 돈에 이성을 잃은 것처럼 박사를 죽인 건 내가 아냐",
+      "activeStart": 1405257,
+      "activeEnd": 1668333
+    },
+    {
+      "id": "ch_blur_nathanconfrontskahn.acting-group.09",
+      "no": 53,
+      "start": 1670880,
+      "end": 1734240,
+      "role": "nathan",
+      "text": "수작 마, 칸!!",
+      "activeStart": 1677396,
+      "activeEnd": 1729441
+    },
+    {
+      "id": "ch_blur_nathanconfrontskahn.acting-group.10",
+      "no": 54,
+      "start": 1848960,
+      "end": 2173440,
+      "role": "kahn",
+      "text": "두 달 전에 본 에센을 만났어 내가 티탄을 구해주면 디까를로를 치게 도와 준댔어",
+      "activeStart": 1854132,
+      "activeEnd": 2169565
+    },
+    {
+      "id": "ch_blur_nathanconfrontskahn.acting-group.12",
+      "no": 56,
+      "start": 2450880,
+      "end": 2852160,
+      "role": "kahn",
+      "text": "그랬지. 그런데 디까를로를 치워도 본 에센은 남았어... ISA 정부에 대한 정보를 캐내기 위해 날 이용했어",
+      "activeStart": 2455008,
+      "activeEnd": 2836624
+    },
+    {
+      "id": "ch_blur_nathanconfrontskahn.acting-group.13",
+      "no": 57,
+      "start": 3312000,
+      "end": 3486720,
+      "role": "nathan",
+      "text": "떨어지면 볼 만하겠군, 계속하시지",
+      "activeStart": 3316769,
+      "activeEnd": 3456992
+    },
+    {
+      "id": "ch_blur_nathanconfrontskahn.acting-group.14",
+      "no": 58,
+      "start": 3507840,
+      "end": 3979200,
+      "role": "kahn",
+      "text": "웃기지 마, 무서워서 말하는 게 아냐 본 에센과 손을 잡은 것은 실수였어 이제 그가 원하는 게 뭔지 알 것 같아",
+      "activeStart": 3510345,
+      "activeEnd": 3970471
+    },
+    {
+      "id": "ch_blur_nathanconfrontskahn.acting-group.15",
+      "no": 59,
+      "start": 4068864,
+      "end": 4408800,
+      "role": "kahn",
+      "text": "도시 남쪽에 군대를 모으고 있어 테슬라 기술을 훔쳐 전기 비행선도 만들었어",
+      "activeStart": 4073837,
+      "activeEnd": 4367926
+    },
+    {
+      "id": "ch_blur_nathanconfrontskahn.acting-group.16",
+      "no": 60,
+      "start": 4470912,
+      "end": 4625760,
+      "role": "kahn",
+      "text": "네이슨, 본 에센은 시카고를 정복할 거야",
+      "activeStart": 4476412,
+      "activeEnd": 4610180
+    }
+  ],
+  "ch_blur_vonessendiesfinalvictory.bik": [
+    {
+      "id": "ch_blur_vonessendiesfinalvictory.acting-group.01",
+      "no": 61,
+      "start": 124032,
+      "end": 336960,
+      "role": "von-essen",
+      "text": "제이 투 북쪽 해안에서 합류하라! 6소대 상황 보고하라!",
+      "activeStart": 127868,
+      "activeEnd": 334285
+    },
+    {
+      "id": "ch_blur_vonessendiesfinalvictory.acting-group.02",
+      "no": 62,
+      "start": 482880,
+      "end": 577152,
+      "role": "von-essen",
+      "text": "육 소대!! 상황 보고하라!!",
+      "activeStart": 488904,
+      "activeEnd": 565749
+    }
+  ],
+  "ch_kahnsclubfalling.bik": [
+    {
+      "id": "ch_kahnsclubfalling.acting-group.05",
+      "no": 67,
+      "start": 1400640,
+      "end": 1535520,
+      "role": "kahn",
+      "text": "니 총질로 돈을 꽤 날렸거든.",
+      "activeStart": 1405516,
+      "activeEnd": 1517944
+    },
+    {
+      "id": "ch_kahnsclubfalling.acting-group.10",
+      "no": 72,
+      "start": 2292864,
+      "end": 2361120,
+      "role": "nathan",
+      "text": "그래서 잘 맞았지.",
+      "activeStart": 2293542,
+      "activeEnd": 2355243
+    },
+    {
+      "id": "ch_kahnsclubfalling.acting-group.14",
+      "no": 76,
+      "start": 3181440,
+      "end": 3254400,
+      "role": "kahn",
+      "text": "없애 버려",
+      "activeStart": 3186662,
+      "activeEnd": 3215981
+    },
+    {
+      "id": "ch_kahnsclubfalling.acting-group.16",
+      "no": 78,
+      "start": 3720960,
+      "end": 3778560,
+      "role": "nathan",
+      "text": "베티! 창문으로!",
+      "activeStart": 3722744,
+      "activeEnd": 3773850
+    }
+  ],
+  "ch_rescuebetty.bik": [
+    {
+      "id": "ch_rescuebetty.acting-group.01",
+      "no": 82,
+      "start": 322560,
+      "end": 416160,
+      "role": "nathan",
+      "text": "이 쪽이다, 이 자식아!",
+      "activeStart": 324947,
+      "activeEnd": 413115
+    },
+    {
+      "id": "ch_rescuebetty.acting-group.02",
+      "no": 83,
+      "start": 516864,
+      "end": 567360,
+      "role": "betty",
+      "text": "빨리 타!",
+      "activeStart": 521739,
+      "activeEnd": 555782
+    }
+  ],
+  "lc_blur_vonessenkillsmaria.bik": [
+    {
+      "id": "lc_blur_vonessenkillsmaria.acting-group.03",
+      "no": 86,
+      "start": 1128000,
+      "end": 1392000,
+      "role": "maria",
+      "text": "말도 안돼요! 분명히 시카고에선 가져다 주는 즉시 주기로 했잖아요",
+      "activeStart": 1134098,
+      "activeEnd": 1352109
+    },
+    {
+      "id": "lc_blur_vonessenkillsmaria.acting-group.04",
+      "no": 87,
+      "start": 1460160,
+      "end": 1623360,
+      "role": "maria",
+      "text": "설계도 받고 사흘이나 작업했잖아요!",
+      "activeStart": 1464546,
+      "activeEnd": 1618053
+    },
+    {
+      "id": "lc_blur_vonessenkillsmaria.acting-group.07",
+      "no": 90,
+      "start": 1934400,
+      "end": 2026080,
+      "role": "maria",
+      "text": "내 말 듣고 있어요?",
+      "activeStart": 1940436,
+      "activeEnd": 1992597
+    },
+    {
+      "id": "lc_blur_vonessenkillsmaria.acting-group.09",
+      "no": 92,
+      "start": 2171520,
+      "end": 2286240,
+      "role": "maria",
+      "text": "안 돼요, 내 몫을 달라구요!",
+      "activeStart": 2175351,
+      "activeEnd": 2280840
+    },
+    {
+      "id": "lc_blur_vonessenkillsmaria.acting-group.11",
+      "no": 94,
+      "start": 2418240,
+      "end": 2447040,
+      "role": "maria",
+      "text": "네!",
+      "activeStart": 2424349,
+      "activeEnd": 2440556
+    },
+    {
+      "id": "lc_blur_vonessenkillsmaria.acting-group.12",
+      "no": 95,
+      "start": 2721600,
+      "end": 2821440,
+      "role": "von-essen",
+      "text": "해결된 셈이지.",
+      "activeStart": 2726575,
+      "activeEnd": 2813080
+    },
+    {
+      "id": "lc_blur_vonessenkillsmaria.acting-group.13",
+      "no": 96,
+      "start": 3283200,
+      "end": 3532608,
+      "role": "von-essen",
+      "text": "오, 네이슨 재커리. 불꽃놀이에 딱 맞춰 왔군.",
+      "activeStart": 3286313,
+      "activeEnd": 3523236
+    },
+    {
+      "id": "lc_blur_vonessenkillsmaria.acting-group.14",
+      "no": 97,
+      "start": 3566400,
+      "end": 3861600,
+      "role": "von-essen",
+      "text": "기분이 어땠어? 네이슨 그 차디 찬 바닥에 파젠바인더 박사가 죽어있는 걸 보니?",
+      "activeStart": 3571694,
+      "activeEnd": 3820054
+    },
+    {
+      "id": "lc_blur_vonessenkillsmaria.acting-group.15",
+      "no": 98,
+      "start": 3985920,
+      "end": 4619136,
+      "role": "von-essen",
+      "text": "박사를 지키지 못하고 내 손아귀에 놀아났군, 네이슨. 내가 언제 죽이느냐가 문제지 복수심에 불타는 사람은 늘 약하기 마련이지 네 약점이 하찮은 주유소 계집일 줄은 몰랐지.",
+      "activeStart": 3991986,
+      "activeEnd": 4474383
+    },
+    {
+      "id": "lc_blur_vonessenkillsmaria.acting-group.17",
+      "no": 100,
+      "start": 4970880,
+      "end": 5124000,
+      "role": "nathan",
+      "text": "끝이야, 본 에센. 아지트도 들켰어.",
+      "activeStart": 4976885,
+      "activeEnd": 5100170
+    },
+    {
+      "id": "lc_blur_vonessenkillsmaria.acting-group.18",
+      "no": 101,
+      "start": 5136384,
+      "end": 5523840,
+      "role": "von-essen",
+      "text": "이 동굴이 뭐로 보이나? 나한테는 더 이상 필요없어 이제부터 시카고가 내가 가야할 곳이네",
+      "activeStart": 5141968,
+      "activeEnd": 5517937
+    },
+    {
+      "id": "lc_blur_vonessenkillsmaria.acting-group.19",
+      "no": 102,
+      "start": 5691840,
+      "end": 6322080,
+      "role": "von-essen",
+      "text": "내가 지배하게 될 시카고 말이야 이제 이 나라 아이에스에이는 다이 스피네의 권력 하에 있게 될 것이네 서쪽 피플스 컬렉티브로 파시즘을 전파하고! 그다음 동쪽 엠파이어 스테이트를 정복하는 거지!",
+      "activeStart": 5695677,
+      "activeEnd": 6317500
+    },
+    {
+      "id": "lc_blur_vonessenkillsmaria.acting-group.20",
+      "no": 103,
+      "start": 6343680,
+      "end": 6510720,
+      "role": "nathan",
+      "text": "앞서가지 마, 본 에센. 시카고는 절대 못 차지해.",
+      "activeStart": 6348257,
+      "activeEnd": 6504403
+    },
+    {
+      "id": "lc_blur_vonessenkillsmaria.acting-group.21",
+      "no": 104,
+      "start": 6544512,
+      "end": 6872448,
+      "role": "von-essen",
+      "text": "아니, 차지할 수 있어! 박사 덕이지. 그가 수정한 설계도는 아주 훌륭했어!",
+      "activeStart": 6547790,
+      "activeEnd": 6867949
+    },
+    {
+      "id": "lc_blur_vonessenkillsmaria.acting-group.22",
+      "no": 105,
+      "start": 7059072,
+      "end": 7369920,
+      "role": "von-essen",
+      "text": "넌 한발 늦었어! 터빈은 이미 완성되었어! 스타커 스텀 비행선이 마침내 완성된 거야!",
+      "activeStart": 7062465,
+      "activeEnd": 7364089
+    },
+    {
+      "id": "lc_blur_vonessenkillsmaria.acting-group.23",
+      "no": 106,
+      "start": 7468800,
+      "end": 7875360,
+      "role": "von-essen",
+      "text": "20시간 안에 시카고는 내 요구를 받아들일 거야. 아니면 바람의 도시는 통째로 날아가겠지!",
+      "activeStart": 7473673,
+      "activeEnd": 7870235
+    },
+    {
+      "id": "lc_blur_vonessenkillsmaria.acting-group.24",
+      "no": 107,
+      "start": 8056320,
+      "end": 8239296,
+      "role": "von-essen",
+      "text": "이제 죽음을 맞이할 준비나 하시지, 네이슨",
+      "activeStart": 8062364,
+      "activeEnd": 8197960
+    }
+  ],
+  "lc_in_pf_bandito.bik": [
+    {
+      "id": "lc_in_pf_bandito.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_bandito_upgrade.bik": [
+    {
+      "id": "lc_in_pf_bandito_upgrade.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_biplane.bik": [
+    {
+      "id": "lc_in_pf_biplane.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_biplane_upgrade.bik": [
+    {
+      "id": "lc_in_pf_biplane_upgrade.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_brigand.bik": [
+    {
+      "id": "lc_in_pf_brigand.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_brigand_upgrade.bik": [
+    {
+      "id": "lc_in_pf_brigand_upgrade.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_cajunseaplane.bik": [
+    {
+      "id": "lc_in_pf_cajunseaplane.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_cajunseaplane_upgrade.bik": [
+    {
+      "id": "lc_in_pf_cajunseaplane_upgrade.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_desertfox.bik": [
+    {
+      "id": "lc_in_pf_desertfox.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_desertfox_upgrade.bik": [
+    {
+      "id": "lc_in_pf_desertfox_upgrade.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_devastator.bik": [
+    {
+      "id": "lc_in_pf_devastator.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_devastator_upgrade.bik": [
+    {
+      "id": "lc_in_pf_devastator_upgrade.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_doppleganger.bik": [
+    {
+      "id": "lc_in_pf_doppleganger.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_doppleganger_upgrade.bik": [
+    {
+      "id": "lc_in_pf_doppleganger_upgrade.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_gangster.bik": [
+    {
+      "id": "lc_in_pf_gangster.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_gangster_upgrade.bik": [
+    {
+      "id": "lc_in_pf_gangster_upgrade.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_minigyro.bik": [
+    {
+      "id": "lc_in_pf_minigyro.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_piranha.bik": [
+    {
+      "id": "lc_in_pf_piranha.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_in_pf_piranha_upgrade.bik": [
+    {
+      "id": "lc_in_pf_piranha_upgrade.acting-group.02",
+      "no": 111,
+      "start": 478080,
+      "end": 534240,
+      "role": "betty",
+      "text": "입구가!!",
+      "activeStart": 480359,
+      "activeEnd": 530251
+    }
+  ],
+  "lc_out_pf_bandito.bik": [
+    {
+      "id": "lc_out_pf_bandito.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_bandito.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_bandito_upgrade.bik": [
+    {
+      "id": "lc_out_pf_bandito_upgrade.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_bandito_upgrade.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_biplane.bik": [
+    {
+      "id": "lc_out_pf_biplane.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_biplane.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_biplane_upgrade.bik": [
+    {
+      "id": "lc_out_pf_biplane_upgrade.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_biplane_upgrade.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_brigand.bik": [
+    {
+      "id": "lc_out_pf_brigand.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_brigand.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_brigand_upgrade.bik": [
+    {
+      "id": "lc_out_pf_brigand_upgrade.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_brigand_upgrade.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_cajunseaplane.bik": [
+    {
+      "id": "lc_out_pf_cajunseaplane.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_cajunseaplane.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_cajunseaplane_upgrade.bik": [
+    {
+      "id": "lc_out_pf_cajunseaplane_upgrade.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_cajunseaplane_upgrade.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_desertfox.bik": [
+    {
+      "id": "lc_out_pf_desertfox.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_desertfox.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_desertfox_upgrade.bik": [
+    {
+      "id": "lc_out_pf_desertfox_upgrade.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_desertfox_upgrade.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_devastator.bik": [
+    {
+      "id": "lc_out_pf_devastator.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_devastator.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_devastator_upgrade.bik": [
+    {
+      "id": "lc_out_pf_devastator_upgrade.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_devastator_upgrade.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_doppleganger.bik": [
+    {
+      "id": "lc_out_pf_doppleganger.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_doppleganger.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_doppleganger_upgrade.bik": [
+    {
+      "id": "lc_out_pf_doppleganger_upgrade.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_doppleganger_upgrade.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_gangster.bik": [
+    {
+      "id": "lc_out_pf_gangster.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_gangster.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_gangster_upgrade.bik": [
+    {
+      "id": "lc_out_pf_gangster_upgrade.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_gangster_upgrade.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_minigyro.bik": [
+    {
+      "id": "lc_out_pf_minigyro.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_minigyro.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_piranha.bik": [
+    {
+      "id": "lc_out_pf_piranha.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_piranha.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "lc_out_pf_piranha_upgrade.bik": [
+    {
+      "id": "lc_out_pf_piranha_upgrade.acting-group.01",
+      "no": 112,
+      "start": 39360,
+      "end": 111360,
+      "role": "big-john",
+      "text": "네이슨, 빨리!",
+      "activeStart": 42380,
+      "activeEnd": 107887
+    },
+    {
+      "id": "lc_out_pf_piranha_upgrade.acting-group.02",
+      "no": 113,
+      "start": 778560,
+      "end": 903648,
+      "role": "big-john",
+      "text": "피격당했어! 판도라를 착륙시키겠다",
+      "activeStart": 782150,
+      "activeEnd": 897181
+    }
+  ],
+  "map_transition_ax_to_ch.bik": [
+    {
+      "id": "map_transition_ax_to_ch.acting-group.01",
+      "no": 115,
+      "start": 115200,
+      "end": 396000,
+      "role": "nathan",
+      "text": "아릭소 티탄 광산 전투로 한 가지는 분명해졌다. 레드 스컬과 다이 스피네는 한패였다.",
+      "activeStart": 118893,
+      "activeEnd": 390155
+    }
+  ],
+  "sh_blur_fasslab.bik": [
+    {
+      "id": "sh_blur_fasslab.acting-group.02",
+      "no": 127,
+      "start": 1423680,
+      "end": 1473408,
+      "role": "fassenbinder",
+      "text": "들어와",
+      "activeStart": 1426608,
+      "activeEnd": 1464209
+    },
+    {
+      "id": "sh_blur_fasslab.acting-group.14",
+      "no": 139,
+      "start": 3384960,
+      "end": 3678240,
+      "role": "fassenbinder",
+      "text": "극한의 기상 조건을 만들어 내는 거야. 대류권의 상승 기류를 마음대로 조종해서 말이지.",
+      "activeStart": 3389985,
+      "activeEnd": 3645795
+    },
+    {
+      "id": "sh_blur_fasslab.acting-group.16",
+      "no": 141,
+      "start": 3835008,
+      "end": 4071840,
+      "role": "fassenbinder",
+      "text": "가뭄을 없앨 수 있어 불모의 땅을 농작물 생산에 알맞은 곳으로 만들 수 있거든",
+      "activeStart": 3838562,
+      "activeEnd": 4067949
+    },
+    {
+      "id": "sh_blur_fasslab.acting-group.19",
+      "no": 144,
+      "start": 4428288,
+      "end": 5002368,
+      "role": "fassenbinder",
+      "text": "세계 대전 때 스타커 스텀 계획 참여를 제안받았지. 바람을 만들어 내는 무기였는데 본에센이라는 과학자의 머리에서 나온 거였다네",
+      "activeStart": 4442541,
+      "activeEnd": 4872712
+    },
+    {
+      "id": "sh_blur_fasslab.acting-group.21",
+      "no": 146,
+      "start": 5568000,
+      "end": 5832480,
+      "role": "fassenbinder",
+      "text": "토네이도는 폭탄 천만톤을 능가하는 큰 에너지를 가지고 있지",
+      "activeStart": 5579994,
+      "activeEnd": 5799938
+    },
+    {
+      "id": "sh_blur_fasslab.acting-group.24",
+      "no": 149,
+      "start": 6800640,
+      "end": 6948480,
+      "role": "fassenbinder",
+      "text": "그 녀석 짓이야, 네이슨 그가 돌아왔어",
+      "activeStart": 6815890,
+      "activeEnd": 6943768
+    },
+    {
+      "id": "sh_blur_fasslab.acting-group.25",
+      "no": 150,
+      "start": 7040640,
+      "end": 7131840,
+      "role": "fassenbinder",
+      "text": "느껴 진다구...",
+      "activeStart": 7043568,
+      "activeEnd": 7113744
+    },
+    {
+      "id": "sh_blur_fasslab.acting-group.29",
+      "no": 154,
+      "start": 7616256,
+      "end": 8001792,
+      "role": "fassenbinder",
+      "text": "자, 이걸 가져가게, 네이슨 가게. 절대로 이 얘기를 다른 사람에게 해선 안돼 아무도 믿지 말게",
+      "activeStart": 7621719,
+      "activeEnd": 7972884
+    }
+  ],
+  "sh_blur_fassydead.bik": [
+    {
+      "id": "sh_blur_fassydead.acting-group.01",
+      "no": 158,
+      "start": 92544,
+      "end": 144000,
+      "role": "nathan",
+      "text": "박사님?",
+      "activeStart": 95489,
+      "activeEnd": 133702
+    },
+    {
+      "id": "sh_blur_fassydead.acting-group.02",
+      "no": 159,
+      "start": 522240,
+      "end": 564960,
+      "role": "nathan",
+      "text": "박사님!!!",
+      "activeStart": 530710,
+      "activeEnd": 550715
+    },
+    {
+      "id": "sh_blur_fassydead.acting-group.03",
+      "no": 160,
+      "start": 864384,
+      "end": 917280,
+      "role": "nathan",
+      "text": "안 돼…",
+      "activeStart": 872591,
+      "activeEnd": 905849
+    }
+  ],
+  "ss_farewell.bik": [
+    {
+      "id": "ss_farewell.acting-group.04",
+      "no": 164,
+      "start": 853440,
+      "end": 906624,
+      "role": "betty",
+      "text": "네이슨~?!",
+      "activeStart": 856476,
+      "activeEnd": 901704
+    }
+  ]
+}

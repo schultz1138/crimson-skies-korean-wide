@@ -18,10 +18,11 @@ import zipfile
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
 PRODUCT = 'Crimson Skies Korean Wide'
-NEXT_RELEASE = 'CrimsonSkies-Unified-0.14.0-beta.2'
-PUBLISHED_RELEASES = {'CrimsonSkies-Unified-0.14.0-alpha.1', 'CrimsonSkies-Unified-0.14.0-beta.1'}
-BASE_MANIFEST = '5c7c84d7cc31444ef1b9d54a2bf14d50f8f3de749c3743314ea93fb4484a03cd'
-BASE_SETUP = '383a5b8c2e0b8922859e788c18d2b895a2e891e939b77188c72c8673ec1cf886'
+NEXT_RELEASE = 'CrimsonSkies-Unified-1.0.0-rc.1'
+PUBLISHED_RELEASES = {'CrimsonSkies-Unified-'+x for x in (
+    '0.14.0-alpha.1', '0.14.0-beta.1', '0.14.0-beta.2', '0.14.1-beta.1', '0.14.2-alpha.1')}
+BASE_MANIFEST = '84e6a0ffe485f4256d39262a0619e5c95c5457328338b7b0247a98c0c58c031c'
+BASE_SETUP = '5844e74a2d4d79b20b2a237205c1a315230db170333e11316b2305976cf555e7'
 BASE_TOOL = '732980d52f9220dc81817ccdd0c295eadce8a0048a24c2a771a73f791ac824e9'
 BINARIES = {'CrimsonSkiesSetup.exe', 'tools/xdelta3.exe'}
 
@@ -48,9 +49,14 @@ def save(path, value):
 
 
 def version(release_id):
-    match = re.fullmatch(r'CrimsonSkies-Unified-(\d+)\.(\d+)\.(\d+)-(?:alpha|beta)\.(\d+)', release_id)
-    need(match is not None, 'Expected a versioned CrimsonSkies-Unified alpha or beta release ID')
-    parts = [int(x) for x in match.groups()]
+    # Keep the complete prerelease identity in the informational version,
+    # receipt and archive. Assembly fields must be four unsigned integers.
+    need(isinstance(release_id, str), 'Expected a release ID')
+    field = r'(0|[1-9][0-9]{0,4})'
+    match = re.fullmatch(r'CrimsonSkies-Unified-' + r'\.'.join([field] * 3) +
+                         r'(?:-(?:alpha|beta|rc)\.([1-9][0-9]{0,4}))?', release_id)
+    need(match is not None, 'Expected a canonical release, alpha, beta or rc ID')
+    parts = [int(x or 0) for x in match.groups()]
     need(all(x < 65535 for x in parts), 'Version field exceeds assembly limits')
     return '.'.join(str(x) for x in parts)
 
@@ -203,6 +209,12 @@ def source_hashes():
              REPO / 'pipeline/native/stages/resolution-analysis/shared/preset_decoder.py',
              REPO / 'pipeline/native/stages/resolution-analysis/shared/preset-contract-v1.json',
              REPO / 'pipeline/native/stages/resolution-analysis/aspect/4k-aa-source-v1/shadow_heap_budget_v5.py']
+    paths.extend([HERE / 'render_budget_2612.py', HERE / 'rc_payload.py', HERE / 'remaster_tables.py',
+                  HERE / 'signing-input.json', HERE / 'SIGNING.md', HERE / 'verify_owned_remaster.py',
+                  REPO / 'dubbing/build_captions.py', REPO / 'dubbing/captions/native_inplace.py',
+                  REPO / 'multilingual/runtime/native_variant.py',
+                  *sorted((HERE / 'remaster').rglob('*.json')),
+                  *sorted((HERE / 'remaster').glob('*.md'))])
     return {path.relative_to(REPO).as_posix(): sha(path) for path in paths}
 
 
@@ -223,46 +235,50 @@ def require_new_output(out, inputs):
 
 
 def prepare(bundle, out, signed_xdelta=None, release_id=NEXT_RELEASE):
-    """Rebuild only the installer from pinned public deltas; never decode them."""
+    """Prepare RC1 from the pinned 2612 package and source-controlled deltas."""
     version(release_id)
-    need(release_id not in PUBLISHED_RELEASES, 'Keep published releases immutable; use a new release ID')
+    need(release_id not in PUBLISHED_RELEASES, 'Keep published releases immutable')
+    need(release_id == NEXT_RELEASE, 'This overlay only builds the reviewed RC1')
     bundle, out = bundle.resolve(), out.resolve()
     require_new_output(out, [bundle])
     need(sha(bundle / 'manifest.json') == BASE_MANIFEST and sha(bundle / 'CrimsonSkiesSetup.exe') == BASE_SETUP,
-         'Use the exact public alpha.1 input bundle')
-    manifest, _ = verify_bundle(bundle)
+         'Use the public 0.14.2-alpha.1 bundle for build 2612')
+    manifest, files = verify_bundle(bundle)
     need(manifest['tool']['sha256'] == BASE_TOOL, 'Unexpected baseline tool')
+    if str(HERE) not in sys.path:
+        sys.path.insert(0, str(HERE))
+    from rc_payload import assemble
     if signed_xdelta:
         check_signed_tool(bundle / 'tools/xdelta3.exe', signed_xdelta)
     out.mkdir(parents=True)
     target = out / release_id
-    shutil.copytree(bundle, target, ignore=shutil.ignore_patterns('VERIFICATION.json'))
-    if '-beta.' in release_id:
-        if str(HERE) not in sys.path:
-            sys.path.insert(0, str(HERE))
-        from caption_off_overlay import apply
-        manifest = apply(manifest, target)
-        from cache_assets import inject
-        manifest = inject(manifest)
+    manifest = assemble(bundle, target, manifest, files)
     if signed_xdelta:
         shutil.copyfile(signed_xdelta, target / 'tools/xdelta3.exe')
     manifest['releaseId'] = release_id
     manifest['tool']['sha256'] = sha(target / 'tools/xdelta3.exe')
     save(target / 'manifest.json', manifest)
     for name in ['README.md', 'README.en.md']:
-        text = (HERE / name).read_text('utf-8')
-        text = text.replace('0.14.0-alpha.1', release_id.removeprefix('CrimsonSkies-Unified-'))
-        text = text.replace('0.14.0 Alpha 1', release_id.removeprefix('CrimsonSkies-Unified-'))
-        (target / name).write_text('> Packaging checks do not certify gameplay. See the separate release verification record.\n\n' + text, encoding='utf-8')
+        shutil.copyfile(HERE / 'remaster' / name, target / name)
     shutil.copyfile(HERE / 'SIGNING.md', target / 'SIGNING.md')
-    # Also work with isolated/embedded Python distributions that omit script dirs.
-    if str(HERE) not in sys.path:
-        sys.path.insert(0, str(HERE))
     from build import compile_setup
     compile_setup(target, out / 'compile')
     record_preparation(target, out / 'preparation.json')
     return dict(status='PREPARED', bundle=str(target),
                 signedDecoderProvided=bool(signed_xdelta), archiveCreated=False)
+
+
+def finish_reconstruction(bundle, preparation, out):
+    # Older source builders pin a release ID that is now immutable. Keep the
+    # verified local tree available for comparison without issuing a new ZIP.
+    manifest, files = verify_bundle(bundle)
+    if manifest['releaseId'] in PUBLISHED_RELEASES:
+        report = load(preparation)
+        need(report['status'] == 'PREPARED' and report['releaseId'] == manifest['releaseId']
+             and report['files'] == files, 'Historical reconstruction changed')
+        return dict(status='LOCAL_RECONSTRUCTION', releaseId=manifest['releaseId'],
+                    bundle=str(bundle), manifestSha256=files['manifest.json'], archiveCreated=False)
+    return finalize(bundle, preparation, out)
 
 
 def finalize(bundle, preparation, out, require_signatures=False, require_installer_signature=False):

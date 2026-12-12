@@ -26,7 +26,7 @@ runtime and upstream xdelta installed Korean voices while retaining the original
 Native/GPU file objects and 4:3 presentation. Browser-download provenance remained
 intact through install/restore/reinstall, and first-mission gameplay passed with
 SAC on. This is **not** the public Beta 1 voices-only preset or full-preset SAC
-compatibility. See the [user-facing test scope](README.en.md#smart-app-control-sac).
+compatibility. See the [historical test scope](https://github.com/schultz1138/crimson-skies-korean-wide/blob/v0.14.2-alpha.1/unified/README.en.md#smart-app-control-sac).
 
 Recent Windows updates allow SAC to be re-enabled without a clean installation
 on eligible devices. Device/update/configuration restrictions still apply.
@@ -55,12 +55,13 @@ No provider attribution is claimed before acceptance.
 
 ## Normal ZIP packaging
 
-From the exact public Alpha 1 bundle, rebuild the installer from source and
-add the verified caption-off deltas and owned-asset cache fingerprints:
+Use the public 0.14.2 Alpha 1 bundle for Windows game 2612.708.1100.0.
+The RC1 source tree supplies the 35 changed deltas and the cache fingerprints.
+Use a fresh directory outside the source tree. The installer is compiled locally.
 
 ```powershell
-python unified/release.py prepare --bundle D:\download\CrimsonSkies-Unified-0.14.0-alpha.1 --out D:\beta2-build
-python unified/release.py finalize --bundle D:\beta2-build\CrimsonSkies-Unified-0.14.0-beta.2 --preparation D:\beta2-build\preparation.json --out D:\beta2-build\release
+python unified/release.py prepare --bundle D:\download\CrimsonSkies-Unified-0.14.2-alpha.1 --out D:\rc1-build
+python unified/release.py finalize --bundle D:\rc1-build\CrimsonSkies-Unified-1.0.0-rc.1 --preparation D:\rc1-build\preparation.json --out D:\rc1-build\release
 ```
 
 Use new output directories outside the source and input bundle. Preparation
@@ -75,10 +76,9 @@ to preparation. The report states `signatureVerification: not-requested` and
 `gameplayVerified: false`; it does not imply successful installation/gameplay.
 The old published Alpha 1 cannot be repackaged by these commands.
 
-Full source game builds (`unified/build.py`) produce the same normal ZIP in
-their `release` subdirectory. `--prepare-only` stages files without a ZIP.
-Keep the old installer/backups for existing Alpha 1 installations and restore
-with that version before moving to Beta 2; receipt ownership is version-bound.
+Keep the previous installer and backups. Restore an existing installation
+with the same version of the installer before moving to RC1. Restore receipts
+are bound to the release and game build.
 
 ## Optional future application: installer-only signing
 
@@ -95,7 +95,7 @@ unchanged upstream xdelta, game files, deltas, voices or fonts.
    version metadata. All decoder/delta/file hashes remain enforced.
 
 ```powershell
-python unified/release.py finalize --bundle D:\signed-prep\CrimsonSkies-Unified-0.14.0-beta.2 --preparation D:\signed-prep\preparation.json --out D:\signed-release --require-installer-signature
+python unified/release.py finalize --bundle D:\signed-prep\CrimsonSkies-Unified-1.0.0-rc.1 --preparation D:\signed-prep\preparation.json --out D:\signed-release --require-installer-signature
 ```
 
 Signature verification requires PowerShell 7 (`pwsh`) and a normal

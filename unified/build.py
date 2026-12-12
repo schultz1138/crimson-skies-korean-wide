@@ -42,7 +42,7 @@ def compile_setup(bundle,compile_dir):
 
 def build(a):
     from native_options import compose, NAME
-    from release import check_signed_tool, record_preparation, finalize
+    from release import check_signed_tool, record_preparation, finish_reconstruction
     out=a.out.resolve()
     assert not out.exists(), 'Use a new output directory'
     for p in [a.stock,a.foundation,a.full_dub,a.dub_captions,a.native_work,REPO]:
@@ -159,7 +159,7 @@ def build(a):
     if a.prepare_only:
         print(json.dumps(dict(status='PREPARED',bundle=str(bundle)),ensure_ascii=False),flush=True)
     else:
-        print(json.dumps(finalize(bundle,out/'preparation.json',out/'release'),ensure_ascii=False),flush=True)
+        print(json.dumps(finish_reconstruction(bundle,out/'preparation.json',out/'release'),ensure_ascii=False),flush=True)
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)

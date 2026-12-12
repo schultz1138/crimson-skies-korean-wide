@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.0-rc.1 — 2026-12-13 · Windows build 2612.708.1100.0
+
+- Remaster 579 radio recordings and 70 cinematic takes used at 124 points across 51 movies. Update matched captions, glyph coverage, and the asset cache. The translated and voice-matched caption styles retain separate source tables.
+- Correct the 2612 radio caption lookup addresses in both display modes. Recheck the timing and text for all 1,805 audio names in each style.
+- Raise the render target budget from 1,536 to 2,048 MiB in the affected 4K / 4x MSAA configuration. Alpha 4 with the same game files passed two first-load attempts on one PC. We then restored Alpha 4, installed RC1 and reached tutorial flight with an existing profile on the first attempt at 4K and 4x MSAA. [RC1 verification](docs/verification/1.0.0-rc.1.json) covers one PC. Longer sessions and the ending remain pending.
+- Build the candidate from the pinned 2612 Alpha 1 release and 35 updated deltas. Preserve earlier release IDs. Add offline checks for the remaster and exercise all eight UI combinations with optional owned files.
+- [Build and verify](docs/RC1.en.md) · [한국어 안내](docs/RC1.ko.md) · [Installation](unified/remaster/README.en.md)
+
 ## 0.14.2-alpha.1 — 2026-12-12
 
 - Add a stock install and source reconstruction path for Windows game build 2612.708.1100.0.

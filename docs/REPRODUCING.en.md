@@ -1,5 +1,7 @@
 # Reproduce 0.11.0 beta 1 from source
 
+For the 2612 release candidate, see [Build RC1](RC1.en.md).
+
 [한국어](REPRODUCING.ko.md) | **English** · [English README](../README.en.md)
 
 This pipeline generates game targets from authored translations, timing tables,

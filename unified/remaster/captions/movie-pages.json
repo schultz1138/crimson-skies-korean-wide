@@ -1,0 +1,3380 @@
+[
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.01",
+    "num": 1,
+    "lines": [
+      "도와줄까요?"
+    ],
+    "start": 224,
+    "end": 262,
+    "changed": false
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.02",
+    "num": 1,
+    "lines": [
+      "연료를 좀 연장도 있었으면 좋겠는데 아,",
+      "미안합니다. 여기 주인 어디 갔나요?"
+    ],
+    "start": 296,
+    "end": 514,
+    "changed": false
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.03",
+    "num": 1,
+    "lines": [
+      "바로 전데요 마리아라고 해요"
+    ],
+    "start": 516,
+    "end": 586,
+    "changed": false
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.04",
+    "num": 1,
+    "lines": [
+      "당신이?"
+    ],
+    "start": 606,
+    "end": 638,
+    "changed": false
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.05",
+    "num": 1,
+    "lines": [
+      "이런, 장미 한 송이를 찾을 걸 그랬군요."
+    ],
+    "start": 669,
+    "end": 753,
+    "changed": true,
+    "take": 5
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.06",
+    "num": 1,
+    "lines": [
+      "저랑 말장난이나 하려는 건 아니시구요?",
+      "그 쪽 이름도 말씀해 주셔야죠?"
+    ],
+    "start": 757,
+    "end": 908,
+    "changed": false
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.07",
+    "num": 1,
+    "lines": [
+      "네이슨 재커리"
+    ],
+    "start": 918,
+    "end": 964,
+    "changed": false
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.08",
+    "num": 1,
+    "lines": [
+      "네이슨 재커리... 포춘 헌터스의?"
+    ],
+    "start": 969,
+    "end": 1069,
+    "changed": false
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.09",
+    "num": 1,
+    "lines": [
+      "바로 접니다."
+    ],
+    "start": 1075,
+    "end": 1111,
+    "changed": false
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.10",
+    "num": 1,
+    "lines": [
+      "아, 네이슨 씨. 소개는 대충 끝났고... 질문이 있어요"
+    ],
+    "start": 1112,
+    "end": 1281,
+    "changed": false
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.11",
+    "num": 1,
+    "lines": [
+      "물론."
+    ],
+    "start": 1284,
+    "end": 1313,
+    "changed": false
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.12",
+    "num": 1,
+    "lines": [
+      "도스 무에르토랑 싸웠어요?"
+    ],
+    "start": 1319,
+    "end": 1380,
+    "changed": false
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.13",
+    "num": 1,
+    "lines": [
+      "아마도"
+    ],
+    "start": 1391,
+    "end": 1430,
+    "changed": false
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.14",
+    "num": 1,
+    "lines": [
+      "뛰어!"
+    ],
+    "start": 1516,
+    "end": 1546,
+    "changed": true,
+    "take": 14
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.15",
+    "num": 1,
+    "lines": [
+      "잘 가라"
+    ],
+    "start": 2053,
+    "end": 2087,
+    "changed": true,
+    "take": 15
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.16",
+    "num": 1,
+    "lines": [
+      "아아! 내 비행장!"
+    ],
+    "start": 2460,
+    "end": 2558,
+    "changed": true,
+    "take": 16
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.16",
+    "num": 2,
+    "lines": [
+      "좋아요! 아주 멋지군요!"
+    ],
+    "start": 2558,
+    "end": 2626,
+    "changed": true,
+    "take": 16
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.16",
+    "num": 3,
+    "lines": [
+      "매력적인 남자라고들 하던데,"
+    ],
+    "start": 2626,
+    "end": 2700,
+    "changed": true,
+    "take": 16
+  },
+  {
+    "id": "ax_blur_mariasgasstation.acting-group.16",
+    "num": 4,
+    "lines": [
+      "당신 첫인상 한번 참 멋지네요!"
+    ],
+    "start": 2700,
+    "end": 2771,
+    "changed": true,
+    "take": 16
+  },
+  {
+    "id": "ax_navajo01.acting-group.01",
+    "num": 1,
+    "lines": [
+      "우리 부족에게 신성한 석상이라네. 되돌려 줘서 고맙네"
+    ],
+    "start": 53,
+    "end": 209,
+    "changed": false
+  },
+  {
+    "id": "ax_navajo01.acting-group.02",
+    "num": 1,
+    "lines": [
+      "저, 부탁이 하나 있습니다 나바호 상공을 지나고 싶습니다"
+    ],
+    "start": 258,
+    "end": 383,
+    "changed": false
+  },
+  {
+    "id": "ax_navajo01.acting-group.03",
+    "num": 1,
+    "lines": [
+      "그렇게 간단한 문제가 아닌데"
+    ],
+    "start": 561,
+    "end": 628,
+    "changed": false
+  },
+  {
+    "id": "ax_navajo01.acting-group.04",
+    "num": 1,
+    "lines": [
+      "도적들이 날뛰고 있는 통에 우리 영역을 외부인들에게 공개하지",
+      "않는다네 하지만 자네는 이미 우리 나바호의 친구임을 증명했으니"
+    ],
+    "start": 657,
+    "end": 938,
+    "changed": false
+  },
+  {
+    "id": "ax_navajo01.acting-group.05",
+    "num": 1,
+    "lines": [
+      "세 가지 관문만 통과하면 이 곳을 지날 수 있게 해 주지"
+    ],
+    "start": 952,
+    "end": 1100,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.01",
+    "num": 1,
+    "lines": [
+      "베티랑 다른 동료들은 카지노에 있을 거야"
+    ],
+    "start": 397,
+    "end": 490,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.02",
+    "num": 1,
+    "lines": [
+      "난 도시가 싫어요. 무미건조하고 너무 낯설어요..."
+    ],
+    "start": 523,
+    "end": 641,
+    "changed": true,
+    "take": 23
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.03",
+    "num": 1,
+    "lines": [
+      "아릭소에서 멀리 왔군."
+    ],
+    "start": 684,
+    "end": 744,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.04",
+    "num": 1,
+    "lines": [
+      "이제 모두 끝났군 아릭소로 돌아갈 건가?"
+    ],
+    "start": 772,
+    "end": 877,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.05",
+    "num": 1,
+    "lines": [
+      "거긴 아무 것도 없는 걸요..."
+    ],
+    "start": 892,
+    "end": 961,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.06",
+    "num": 1,
+    "lines": [
+      "그 낡은 비행장이 전부였는데"
+    ],
+    "start": 971,
+    "end": 1040,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.07",
+    "num": 1,
+    "lines": [
+      "본 에센에게서 박사님 설계도를 지켰군요."
+    ],
+    "start": 1073,
+    "end": 1170,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.08",
+    "num": 1,
+    "lines": [
+      "시카고를 정복하겠다는 꿈도 물거품이",
+      "되었으니 다시는 그 녀석을 볼 일도 없을 거야"
+    ],
+    "start": 1170,
+    "end": 1353,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.09",
+    "num": 1,
+    "lines": [
+      "희망 사항일지도 모르죠"
+    ],
+    "start": 1363,
+    "end": 1420,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.10",
+    "num": 1,
+    "lines": [
+      "헛꿈에 건배."
+    ],
+    "start": 1436,
+    "end": 1471,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.11",
+    "num": 1,
+    "lines": [
+      "그런데 사람들이 말하는 게 정말이예요?"
+    ],
+    "start": 1491,
+    "end": 1574,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.12",
+    "num": 1,
+    "lines": [
+      "뭐라고 하는데?"
+    ],
+    "start": 1592,
+    "end": 1645,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.13",
+    "num": 1,
+    "lines": [
+      "여자에게 약하다는 거죠."
+    ],
+    "start": 1681,
+    "end": 1737,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.14",
+    "num": 1,
+    "lines": [
+      "그 약점을 이용해 보시겠다?"
+    ],
+    "start": 1737,
+    "end": 1810,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.15",
+    "num": 1,
+    "lines": [
+      "아마."
+    ],
+    "start": 1862,
+    "end": 1890,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.16",
+    "num": 1,
+    "lines": [
+      "이 턱시도 금방 구겨질 것 같아요"
+    ],
+    "start": 1915,
+    "end": 1999,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.17",
+    "num": 1,
+    "lines": [
+      "문제가 되나?"
+    ],
+    "start": 2020,
+    "end": 2067,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.18",
+    "num": 1,
+    "lines": [
+      "네이슨, 중요한 밤이니 옷차림도 단정해야죠..."
+    ],
+    "start": 2077,
+    "end": 2209,
+    "changed": true,
+    "take": 39
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.18",
+    "num": 2,
+    "lines": [
+      "그것 좀 벗고 오시죠?"
+    ],
+    "start": 2209,
+    "end": 2260,
+    "changed": true,
+    "take": 39
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.19",
+    "num": 1,
+    "lines": [
+      "금방 올께"
+    ],
+    "start": 2288,
+    "end": 2329,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.20",
+    "num": 1,
+    "lines": [
+      "벌써 보고 싶네요."
+    ],
+    "start": 2666,
+    "end": 2719,
+    "changed": true,
+    "take": 41
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.21",
+    "num": 1,
+    "lines": [
+      "양말은 신고 있어도 되지?"
+    ],
+    "start": 2908,
+    "end": 2992,
+    "changed": true,
+    "take": 42
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.22",
+    "num": 1,
+    "lines": [
+      "마리아?"
+    ],
+    "start": 3009,
+    "end": 3035,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_mariastealsplans.acting-group.23",
+    "num": 1,
+    "lines": [
+      "마리아!"
+    ],
+    "start": 3500,
+    "end": 3530,
+    "changed": true,
+    "take": 44
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.01",
+    "num": 1,
+    "lines": [
+      "베티가 안부 전하더군!"
+    ],
+    "start": 4,
+    "end": 52,
+    "changed": true,
+    "take": 45
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.02",
+    "num": 1,
+    "lines": [
+      "조심해, 참는 데도 한계가 있어"
+    ],
+    "start": 104,
+    "end": 203,
+    "changed": true,
+    "take": 46
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.03",
+    "num": 1,
+    "lines": [
+      "날 죽이려 했지!"
+    ],
+    "start": 209,
+    "end": 248,
+    "changed": true,
+    "take": 47
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.04",
+    "num": 1,
+    "lines": [
+      "위로가 될진 모르겠지만, 난 네 생사에 관심이 없었어."
+    ],
+    "start": 308,
+    "end": 420,
+    "changed": true,
+    "take": 48
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.05",
+    "num": 1,
+    "lines": [
+      "네 놈 배후가 누구지? 본 에센?"
+    ],
+    "start": 483,
+    "end": 577,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.06",
+    "num": 1,
+    "lines": [
+      "그 이름, 어찌 알지?"
+    ],
+    "start": 592,
+    "end": 640,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.07",
+    "num": 1,
+    "lines": [
+      "네가 죽인 박사님한테 들었다"
+    ],
+    "start": 649,
+    "end": 729,
+    "changed": true,
+    "take": 51
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.08",
+    "num": 1,
+    "lines": [
+      "분노에 이성을 잃었군"
+    ],
+    "start": 875,
+    "end": 939,
+    "changed": true,
+    "take": 52
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.08",
+    "num": 2,
+    "lines": [
+      "내가 돈에 이성을 잃은 것처럼"
+    ],
+    "start": 939,
+    "end": 1002,
+    "changed": true,
+    "take": 52
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.08",
+    "num": 3,
+    "lines": [
+      "박사를 죽인 건 내가 아냐"
+    ],
+    "start": 1002,
+    "end": 1044,
+    "changed": true,
+    "take": 52
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.09",
+    "num": 1,
+    "lines": [
+      "수작 마, 칸!"
+    ],
+    "start": 1045,
+    "end": 1083,
+    "changed": true,
+    "take": 53
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.10",
+    "num": 1,
+    "lines": [
+      "두 달 전에 본 에센을 만났어"
+    ],
+    "start": 1155,
+    "end": 1235,
+    "changed": true,
+    "take": 54
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.10",
+    "num": 2,
+    "lines": [
+      "내가 티탄을 구해주면 디까를로를 치게 도와 준댔어"
+    ],
+    "start": 1235,
+    "end": 1358,
+    "changed": true,
+    "take": 54
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.11",
+    "num": 1,
+    "lines": [
+      "귀가 솔깃했겠군. 디까를로를 치고 시카고를 접수하겠다?"
+    ],
+    "start": 1359,
+    "end": 1488,
+    "changed": false
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.12",
+    "num": 1,
+    "lines": [
+      "그랬지. 그런데 디까를로를 치워도 본 에센은 남았어..."
+    ],
+    "start": 1530,
+    "end": 1679,
+    "changed": true,
+    "take": 56
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.12",
+    "num": 2,
+    "lines": [
+      "ISA 정부에 대한 정보를 캐내기 위해 날 이용했어"
+    ],
+    "start": 1679,
+    "end": 1777,
+    "changed": true,
+    "take": 56
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.13",
+    "num": 1,
+    "lines": [
+      "떨어지면 볼 만하겠군, 계속하시지"
+    ],
+    "start": 2068,
+    "end": 2164,
+    "changed": true,
+    "take": 57
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.14",
+    "num": 1,
+    "lines": [
+      "웃기지 마, 무서워서 말하는 게 아냐"
+    ],
+    "start": 2190,
+    "end": 2318,
+    "changed": true,
+    "take": 58
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.14",
+    "num": 2,
+    "lines": [
+      "본 에센과 손을 잡은 것은 실수였어"
+    ],
+    "start": 2318,
+    "end": 2404,
+    "changed": true,
+    "take": 58
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.14",
+    "num": 3,
+    "lines": [
+      "이제 그가 원하는 게 뭔지 알 것 같아"
+    ],
+    "start": 2404,
+    "end": 2485,
+    "changed": true,
+    "take": 58
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.15",
+    "num": 1,
+    "lines": [
+      "도시 남쪽에 군대를 모으고 있어"
+    ],
+    "start": 2541,
+    "end": 2633,
+    "changed": true,
+    "take": 59
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.15",
+    "num": 2,
+    "lines": [
+      "테슬라 기술을 훔쳐 전기 비행선도 만들었어"
+    ],
+    "start": 2633,
+    "end": 2733,
+    "changed": true,
+    "take": 59
+  },
+  {
+    "id": "ch_blur_nathanconfrontskahn.acting-group.16",
+    "num": 1,
+    "lines": [
+      "네이슨, 본 에센은 시카고를 정복할 거야"
+    ],
+    "start": 2792,
+    "end": 2884,
+    "changed": true,
+    "take": 60
+  },
+  {
+    "id": "ch_blur_vonessendiesfinalvictory.acting-group.01",
+    "num": 1,
+    "lines": [
+      "제이 투 북쪽 해안에서 합류하라!"
+    ],
+    "start": 77,
+    "end": 164,
+    "changed": true,
+    "take": 61
+  },
+  {
+    "id": "ch_blur_vonessendiesfinalvictory.acting-group.01",
+    "num": 2,
+    "lines": [
+      "6소대 상황 보고하라!"
+    ],
+    "start": 164,
+    "end": 211,
+    "changed": true,
+    "take": 61
+  },
+  {
+    "id": "ch_blur_vonessendiesfinalvictory.acting-group.02",
+    "num": 1,
+    "lines": [
+      "6소대! 상황 보고하라!"
+    ],
+    "start": 303,
+    "end": 359,
+    "changed": true,
+    "take": 62
+  },
+  {
+    "id": "ch_kahnsclubfalling.acting-group.01",
+    "num": 1,
+    "lines": [
+      "저녁 식사를 하러 왔다면 미안하지만 예약은 하셨나 모르겠군"
+    ],
+    "start": 347,
+    "end": 470,
+    "changed": false
+  },
+  {
+    "id": "ch_kahnsclubfalling.acting-group.02",
+    "num": 1,
+    "lines": [
+      "예약해야 하나?"
+    ],
+    "start": 481,
+    "end": 520,
+    "changed": false
+  },
+  {
+    "id": "ch_kahnsclubfalling.acting-group.03",
+    "num": 1,
+    "lines": [
+      "이상하지. 아릭소에서 그 정도 당했으면 충분히 예상했을 텐데?"
+    ],
+    "start": 543,
+    "end": 676,
+    "changed": false
+  },
+  {
+    "id": "ch_kahnsclubfalling.acting-group.04",
+    "num": 1,
+    "lines": [
+      "입조심하게. 네이슨 바보같이 사과 대신 농담이나 지껄이다니"
+    ],
+    "start": 706,
+    "end": 853,
+    "changed": false
+  },
+  {
+    "id": "ch_kahnsclubfalling.acting-group.05",
+    "num": 1,
+    "lines": [
+      "니 총질로 돈을 꽤 날렸거든."
+    ],
+    "start": 875,
+    "end": 953,
+    "changed": true,
+    "take": 67
+  },
+  {
+    "id": "ch_kahnsclubfalling.acting-group.06",
+    "num": 1,
+    "lines": [
+      "요즘 너무 여기저기 손대는 거 아냐?"
+    ],
+    "start": 969,
+    "end": 1036,
+    "changed": false
+  },
+  {
+    "id": "ch_kahnsclubfalling.acting-group.07",
+    "num": 1,
+    "lines": [
+      "언제부터 티탄 채광에 그렇게 관심이 있었지?"
+    ],
+    "start": 1051,
+    "end": 1129,
+    "changed": false
+  },
+  {
+    "id": "ch_kahnsclubfalling.acting-group.08",
+    "num": 1,
+    "lines": [
+      "일종의 사업 확장이지..."
+    ],
+    "start": 1146,
+    "end": 1206,
+    "changed": false
+  },
+  {
+    "id": "ch_kahnsclubfalling.acting-group.09",
+    "num": 1,
+    "lines": [
+      "오, 사업이라? 넌 늘 술주정뱅이,",
+      "싸움꾼에 여자나 밝히는 사기꾼이었지."
+    ],
+    "start": 1219,
+    "end": 1409,
+    "changed": false
+  },
+  {
+    "id": "ch_kahnsclubfalling.acting-group.10",
+    "num": 1,
+    "lines": [
+      "그래서 잘 맞았지."
+    ],
+    "start": 1431,
+    "end": 1475,
+    "changed": true,
+    "take": 72
+  },
+  {
+    "id": "ch_kahnsclubfalling.acting-group.11",
+    "num": 1,
+    "lines": [
+      "그런데 파시스트란 말이지? 난 파시스트는 정말 싫거든"
+    ],
+    "start": 1482,
+    "end": 1630,
+    "changed": false
+  },
+  {
+    "id": "ch_kahnsclubfalling.acting-group.12",
+    "num": 1,
+    "lines": [
+      "뭐라고 떠드는지 도저히 모르겠군"
+    ],
+    "start": 1639,
+    "end": 1730,
+    "changed": false
+  },
+  {
+    "id": "ch_kahnsclubfalling.acting-group.13",
+    "num": 1,
+    "lines": [
+      "이걸 보면 기억나겠지?"
+    ],
+    "start": 1743,
+    "end": 1806,
+    "changed": false
+  },
+  {
+    "id": "ch_kahnsclubfalling.acting-group.14",
+    "num": 1,
+    "lines": [
+      "없애 버려"
+    ],
+    "start": 1987,
+    "end": 2017,
+    "changed": true,
+    "take": 76
+  },
+  {
+    "id": "ch_kahnsclubfalling.acting-group.15",
+    "num": 1,
+    "lines": [
+      "너야말로 여기저기 나서지 말고 네 일이나 신경쓰지 그래, 네이슨"
+    ],
+    "start": 2088,
+    "end": 2207,
+    "changed": false
+  },
+  {
+    "id": "ch_kahnsclubfalling.acting-group.16",
+    "num": 1,
+    "lines": [
+      "베티! 창문으로!"
+    ],
+    "start": 2323,
+    "end": 2360,
+    "changed": true,
+    "take": 78
+  },
+  {
+    "id": "ch_opening.acting-group.01",
+    "num": 1,
+    "lines": [
+      "뉴스를 말씀드리겠습니다. 디까를로와 조나단 칸의",
+      "레드 스컬 사이의 긴장이 지난주 초 절정에 달했습니다."
+    ],
+    "start": 67,
+    "end": 327,
+    "changed": false
+  },
+  {
+    "id": "ch_opening.acting-group.01",
+    "num": 2,
+    "lines": [
+      "도시 상공에서 두 조직이 세력 다툼을 벌인",
+      "것입니다. 이상 아이 인더 스카이 뉴스였습니다"
+    ],
+    "start": 327,
+    "end": 546,
+    "changed": false
+  },
+  {
+    "id": "ch_opening.acting-group.02",
+    "num": 1,
+    "lines": [
+      "시카고가 시끄러워 지겠는데요"
+    ],
+    "start": 564,
+    "end": 624,
+    "changed": false
+  },
+  {
+    "id": "ch_opening.acting-group.03",
+    "num": 1,
+    "lines": [
+      "칸을 만나야겠군"
+    ],
+    "start": 632,
+    "end": 683,
+    "changed": false
+  },
+  {
+    "id": "ch_rescuebetty.acting-group.01",
+    "num": 1,
+    "lines": [
+      "이 쪽이다, 이 자식아!"
+    ],
+    "start": 201,
+    "end": 260,
+    "changed": true,
+    "take": 82
+  },
+  {
+    "id": "ch_rescuebetty.acting-group.02",
+    "num": 1,
+    "lines": [
+      "빨리 타!"
+    ],
+    "start": 323,
+    "end": 353,
+    "changed": true,
+    "take": 83
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.01",
+    "num": 1,
+    "lines": [
+      "이제 약속한 돈을 주시죠"
+    ],
+    "start": 518,
+    "end": 583,
+    "changed": false
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.02",
+    "num": 1,
+    "lines": [
+      "그건 처리해 주지."
+    ],
+    "start": 640,
+    "end": 701,
+    "changed": false
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.03",
+    "num": 1,
+    "lines": [
+      "말도 안돼요!"
+    ],
+    "start": 706,
+    "end": 749,
+    "changed": true,
+    "take": 86
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.03",
+    "num": 2,
+    "lines": [
+      "분명히 시카고에선 가져다 주는 즉시 주기로 했잖아요"
+    ],
+    "start": 749,
+    "end": 850,
+    "changed": true,
+    "take": 86
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.04",
+    "num": 1,
+    "lines": [
+      "설계도 받고 사흘이나 작업했잖아요!"
+    ],
+    "start": 912,
+    "end": 1014,
+    "changed": true,
+    "take": 87
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.05",
+    "num": 1,
+    "lines": [
+      "화산 통풍구 비 투와 씨 식스에 폭약 설치 및 기폭 준비 완료."
+    ],
+    "start": 1023,
+    "end": 1125,
+    "changed": false
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.06",
+    "num": 1,
+    "lines": [
+      "다음 지시를 기다려."
+    ],
+    "start": 1145,
+    "end": 1199,
+    "changed": false
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.07",
+    "num": 1,
+    "lines": [
+      "내 말 듣고 있어요?"
+    ],
+    "start": 1209,
+    "end": 1250,
+    "changed": true,
+    "take": 90
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.08",
+    "num": 1,
+    "lines": [
+      "그만 가게. 사소한 일에 쓸 시간 없어."
+    ],
+    "start": 1267,
+    "end": 1348,
+    "changed": false
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.09",
+    "num": 1,
+    "lines": [
+      "안 돼요, 내 몫을 달라구요!"
+    ],
+    "start": 1356,
+    "end": 1428,
+    "changed": true,
+    "take": 92
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.10",
+    "num": 1,
+    "lines": [
+      "네 몫을 달라고?"
+    ],
+    "start": 1445,
+    "end": 1492,
+    "changed": false
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.11",
+    "num": 1,
+    "lines": [
+      "네!"
+    ],
+    "start": 1511,
+    "end": 1541,
+    "changed": true,
+    "take": 94
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.12",
+    "num": 1,
+    "lines": [
+      "해결된 셈이지."
+    ],
+    "start": 1700,
+    "end": 1762,
+    "changed": true,
+    "take": 95
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.13",
+    "num": 1,
+    "lines": [
+      "오, 네이슨 재커리. 불꽃놀이에 딱 맞춰 왔군."
+    ],
+    "start": 2049,
+    "end": 2205,
+    "changed": true,
+    "take": 96
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.14",
+    "num": 1,
+    "lines": [
+      "기분이 어땠어? 네이슨"
+    ],
+    "start": 2227,
+    "end": 2295,
+    "changed": true,
+    "take": 97
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.14",
+    "num": 2,
+    "lines": [
+      "그 차디 찬 바닥에 파젠바인더 박사가 죽어있는 걸 보니?"
+    ],
+    "start": 2295,
+    "end": 2391,
+    "changed": true,
+    "take": 97
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.15",
+    "num": 1,
+    "lines": [
+      "박사를 지키지 못하고 내 손아귀에 놀아났군, 네이슨."
+    ],
+    "start": 2490,
+    "end": 2586,
+    "changed": true,
+    "take": 98
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.15",
+    "num": 2,
+    "lines": [
+      "내가 언제 죽이느냐가 문제지"
+    ],
+    "start": 2586,
+    "end": 2649,
+    "changed": true,
+    "take": 98
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.15",
+    "num": 3,
+    "lines": [
+      "복수심에 불타는 사람은 늘 약하기 마련이지"
+    ],
+    "start": 2649,
+    "end": 2714,
+    "changed": true,
+    "take": 98
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.15",
+    "num": 4,
+    "lines": [
+      "네 약점이 하찮은 주유소 계집일 줄은 몰랐지."
+    ],
+    "start": 2714,
+    "end": 2799,
+    "changed": true,
+    "take": 98
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.16",
+    "num": 1,
+    "lines": [
+      "설득은 좀 힘들었지만, 누구나 돈이면 넘어가지."
+    ],
+    "start": 2909,
+    "end": 3041,
+    "changed": false
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.17",
+    "num": 1,
+    "lines": [
+      "끝이야, 본 에센. 아지트도 들켰어."
+    ],
+    "start": 3105,
+    "end": 3190,
+    "changed": true,
+    "take": 100
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.18",
+    "num": 1,
+    "lines": [
+      "이 동굴이 뭐로 보이나?"
+    ],
+    "start": 3208,
+    "end": 3277,
+    "changed": true,
+    "take": 101
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.18",
+    "num": 2,
+    "lines": [
+      "나한테는 더 이상 필요없어"
+    ],
+    "start": 3277,
+    "end": 3355,
+    "changed": true,
+    "take": 101
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.18",
+    "num": 3,
+    "lines": [
+      "이제부터 시카고가 내가 가야할 곳이네"
+    ],
+    "start": 3355,
+    "end": 3449,
+    "changed": true,
+    "take": 101
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.19",
+    "num": 1,
+    "lines": [
+      "내가 지배하게 될 시카고 말이야"
+    ],
+    "start": 3554,
+    "end": 3626,
+    "changed": true,
+    "take": 102
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.19",
+    "num": 2,
+    "lines": [
+      "이제 이 나라 ISA는 다이 스피네의 권력 하에 있게 될 것이네"
+    ],
+    "start": 3626,
+    "end": 3765,
+    "changed": true,
+    "take": 102
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.19",
+    "num": 3,
+    "lines": [
+      "서쪽 피플스 컬렉티브로 파시즘을 전파하고!"
+    ],
+    "start": 3765,
+    "end": 3852,
+    "changed": true,
+    "take": 102
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.19",
+    "num": 4,
+    "lines": [
+      "그다음 동쪽 엠파이어 스테이트를 정복하는 거지!"
+    ],
+    "start": 3852,
+    "end": 3948,
+    "changed": true,
+    "take": 102
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.20",
+    "num": 1,
+    "lines": [
+      "앞서가지 마, 본 에센. 시카고는 절대 못 차지해."
+    ],
+    "start": 3961,
+    "end": 4066,
+    "changed": true,
+    "take": 103
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.21",
+    "num": 1,
+    "lines": [
+      "아니, 차지할 수 있어! 박사 덕이지."
+    ],
+    "start": 4086,
+    "end": 4207,
+    "changed": true,
+    "take": 104
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.21",
+    "num": 2,
+    "lines": [
+      "그가 수정한 설계도는 아주 훌륭했어!"
+    ],
+    "start": 4207,
+    "end": 4291,
+    "changed": true,
+    "take": 104
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.22",
+    "num": 1,
+    "lines": [
+      "넌 한발 늦었어! 터빈은 이미 완성되었어!"
+    ],
+    "start": 4407,
+    "end": 4518,
+    "changed": true,
+    "take": 105
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.22",
+    "num": 2,
+    "lines": [
+      "스타커 스텀 비행선이 마침내 완성된 거야!"
+    ],
+    "start": 4518,
+    "end": 4602,
+    "changed": true,
+    "take": 105
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.23",
+    "num": 1,
+    "lines": [
+      "20시간 안에 시카고는 내 요구를 받아들일 거야."
+    ],
+    "start": 4664,
+    "end": 4809,
+    "changed": true,
+    "take": 106
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.23",
+    "num": 2,
+    "lines": [
+      "아니면 바람의 도시는 통째로 날아가겠지!"
+    ],
+    "start": 4809,
+    "end": 4918,
+    "changed": true,
+    "take": 106
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.24",
+    "num": 1,
+    "lines": [
+      "이제 죽음을 맞이할 준비나 하시지, 네이슨"
+    ],
+    "start": 5031,
+    "end": 5124,
+    "changed": true,
+    "take": 107
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.25",
+    "num": 1,
+    "lines": [
+      "미안해요, 네이슨..."
+    ],
+    "start": 5605,
+    "end": 5670,
+    "changed": false
+  },
+  {
+    "id": "lc_blur_vonessenkillsmaria.acting-group.26",
+    "num": 1,
+    "lines": [
+      "미안..."
+    ],
+    "start": 5708,
+    "end": 5734,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_bandito.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_bandito.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_bandito_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_bandito_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_biplane.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_biplane.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_biplane_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_biplane_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_brigand.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_brigand.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_brigand_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_brigand_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_cajunseaplane.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_cajunseaplane.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_cajunseaplane_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_cajunseaplane_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_desertfox.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_desertfox.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_desertfox_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_desertfox_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_devastator.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_devastator.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_devastator_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_devastator_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_doppleganger.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_doppleganger.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_doppleganger_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_doppleganger_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_gangster.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_gangster.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_gangster_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_gangster_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_minigyro.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_minigyro.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_piranha.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_piranha.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_in_pf_piranha_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "조심해요, 네이슨. 예감이 안좋아요"
+    ],
+    "start": 169,
+    "end": 257,
+    "changed": false
+  },
+  {
+    "id": "lc_in_pf_piranha_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "입구가!"
+    ],
+    "start": 298,
+    "end": 334,
+    "changed": true,
+    "take": 111
+  },
+  {
+    "id": "lc_out_pf_bandito.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_bandito.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_bandito.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_bandito_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_bandito_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_bandito_upgrade.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_biplane.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_biplane.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_biplane.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_biplane_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_biplane_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_biplane_upgrade.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_brigand.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_brigand.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_brigand.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_brigand_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_brigand_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_brigand_upgrade.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_cajunseaplane.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_cajunseaplane.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_cajunseaplane.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_cajunseaplane_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_cajunseaplane_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_cajunseaplane_upgrade.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_desertfox.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_desertfox.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_desertfox.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_desertfox_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_desertfox_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_desertfox_upgrade.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_devastator.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_devastator.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_devastator.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_devastator_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_devastator_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_devastator_upgrade.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_doppleganger.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_doppleganger.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_doppleganger.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_doppleganger_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_doppleganger_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_doppleganger_upgrade.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_gangster.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_gangster.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_gangster.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_gangster_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_gangster_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_gangster_upgrade.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_minigyro.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_minigyro.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_minigyro.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_piranha.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_piranha.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_piranha.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "lc_out_pf_piranha_upgrade.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 빨리!"
+    ],
+    "start": 24,
+    "end": 70,
+    "changed": true,
+    "take": 112
+  },
+  {
+    "id": "lc_out_pf_piranha_upgrade.acting-group.02",
+    "num": 1,
+    "lines": [
+      "피격당했어! 판도라를 착륙시키겠다"
+    ],
+    "start": 486,
+    "end": 565,
+    "changed": true,
+    "take": 113
+  },
+  {
+    "id": "lc_out_pf_piranha_upgrade.acting-group.03",
+    "num": 1,
+    "lines": [
+      "본 에센이 도망치고 있어!"
+    ],
+    "start": 629,
+    "end": 670,
+    "changed": false
+  },
+  {
+    "id": "map_transition_ax_to_ch.acting-group.01",
+    "num": 1,
+    "lines": [
+      "아릭소 티탄 광산 전투로 한 가지는 분명해졌다."
+    ],
+    "start": 72,
+    "end": 173,
+    "changed": true,
+    "take": 115
+  },
+  {
+    "id": "map_transition_ax_to_ch.acting-group.01",
+    "num": 2,
+    "lines": [
+      "레드 스컬과 다이 스피네는 한패였다."
+    ],
+    "start": 173,
+    "end": 248,
+    "changed": true,
+    "take": 115
+  },
+  {
+    "id": "map_transition_ax_to_ch.acting-group.02",
+    "num": 1,
+    "lines": [
+      "목적과 가담 정도는 몰랐다."
+    ],
+    "start": 274,
+    "end": 350,
+    "changed": false
+  },
+  {
+    "id": "map_transition_ax_to_ch.acting-group.03",
+    "num": 1,
+    "lines": [
+      "우선 시카고로 가서 해답을 찾기로 했다",
+      "조나단 칸이 아마 해답을 가지고 있는 듯하다"
+    ],
+    "start": 390,
+    "end": 561,
+    "changed": false
+  },
+  {
+    "id": "map_transition_ch_to_lc.acting-group.01",
+    "num": 1,
+    "lines": [
+      "마리아의 배신으로 인한 충격이 아직 가시지 않은 채로 우리는",
+      "그녀를 뒤쫓아 남쪽으로 향했다 그녀는 박사님의 설계도를 가지고"
+    ],
+    "start": 73,
+    "end": 347,
+    "changed": false
+  },
+  {
+    "id": "map_transition_ch_to_lc.acting-group.02",
+    "num": 1,
+    "lines": [
+      "우리보다 앞서 서둘러 남쪽으로 가고 있었다 한 가지",
+      "분명한 것은 그녀가 본 에센에게 가고 있다는 것이었다"
+    ],
+    "start": 366,
+    "end": 594,
+    "changed": false
+  },
+  {
+    "id": "map_transition_lc_to_ch.acting-group.01",
+    "num": 1,
+    "lines": [
+      "판도라의 엔진을 정비하는 동안 우리는",
+      "귀중한 시간을 소비했다 그 동안"
+    ],
+    "start": 79,
+    "end": 224,
+    "changed": false
+  },
+  {
+    "id": "map_transition_lc_to_ch.acting-group.01",
+    "num": 2,
+    "lines": [
+      "박사님의 터빈으로 무장한 본 에센의",
+      "스타커 스텀은 시카고에 가까워지고 있었다"
+    ],
+    "start": 224,
+    "end": 382,
+    "changed": false
+  },
+  {
+    "id": "map_transition_lc_to_ch.acting-group.02",
+    "num": 1,
+    "lines": [
+      "만반의 준비를 마친 우리는 묵묵히 비행을 계속했다",
+      "제 시간에 시카고에 도착하기만을 바라면서..."
+    ],
+    "start": 401,
+    "end": 593,
+    "changed": false
+  },
+  {
+    "id": "map_transition_sh_to_ax.acting-group.01",
+    "num": 1,
+    "lines": [
+      "그날 밤, 박사님을 죽인 놈을 찾아"
+    ],
+    "start": 84,
+    "end": 166,
+    "changed": false
+  },
+  {
+    "id": "map_transition_sh_to_ax.acting-group.02",
+    "num": 1,
+    "lines": [
+      "반드시 복수하겠다는 다짐을 했다"
+    ],
+    "start": 189,
+    "end": 263,
+    "changed": false
+  },
+  {
+    "id": "map_transition_sh_to_ax.acting-group.03",
+    "num": 1,
+    "lines": [
+      "다음 날 판도라에 짐을 싣고 아릭소로 갔다."
+    ],
+    "start": 279,
+    "end": 369,
+    "changed": false
+  },
+  {
+    "id": "map_transition_sh_to_ax.acting-group.04",
+    "num": 1,
+    "lines": [
+      "박사님 생전 마지막 방문지였다."
+    ],
+    "start": 383,
+    "end": 465,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.01",
+    "num": 1,
+    "lines": [
+      "네이슨, 어서 오게"
+    ],
+    "start": 774,
+    "end": 817,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.02",
+    "num": 1,
+    "lines": [
+      "들어와"
+    ],
+    "start": 888,
+    "end": 920,
+    "changed": true,
+    "take": 127
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.03",
+    "num": 1,
+    "lines": [
+      "무슨 일이죠?"
+    ],
+    "start": 930,
+    "end": 965,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.04",
+    "num": 1,
+    "lines": [
+      "이것 좀 봐 누가 왔었던 것 같아. 완전히 엉망을 만들어 놨어!"
+    ],
+    "start": 1009,
+    "end": 1165,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.05",
+    "num": 1,
+    "lines": [
+      "뭘 찾고 있었을까요?"
+    ],
+    "start": 1186,
+    "end": 1225,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.06",
+    "num": 1,
+    "lines": [
+      "놈들이 노린 게 뭔지 알 것 같아"
+    ],
+    "start": 1232,
+    "end": 1324,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.07",
+    "num": 1,
+    "lines": [
+      "뭐죠?"
+    ],
+    "start": 1393,
+    "end": 1418,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.08",
+    "num": 1,
+    "lines": [
+      "윈드 터빈"
+    ],
+    "start": 1428,
+    "end": 1460,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.09",
+    "num": 1,
+    "lines": [
+      "최근에 들어서야 이걸 만들 수 있는 금속을 찾아냈지"
+    ],
+    "start": 1509,
+    "end": 1627,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.10",
+    "num": 1,
+    "lines": [
+      "가볍네요."
+    ],
+    "start": 1642,
+    "end": 1679,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.11",
+    "num": 1,
+    "lines": [
+      "티탄이야. 아릭소에 있는 광산에서 찾아냈어 놈들이 이 곳을",
+      "뒤지고 있을 때 난 이걸 구하러 다니고 있었지"
+    ],
+    "start": 1688,
+    "end": 1899,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.12",
+    "num": 1,
+    "lines": [
+      "침입자들이 이 설계도를 노렸다고요?"
+    ],
+    "start": 1910,
+    "end": 1993,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.13",
+    "num": 1,
+    "lines": [
+      "도대체 어디에 쓰는 거죠?"
+    ],
+    "start": 2031,
+    "end": 2106,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.14",
+    "num": 1,
+    "lines": [
+      "극한의 기상 조건을 만들어 내는 거야."
+    ],
+    "start": 2114,
+    "end": 2184,
+    "changed": true,
+    "take": 139
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.14",
+    "num": 2,
+    "lines": [
+      "대류권의 상승 기류를 마음대로 조종해서 말이지."
+    ],
+    "start": 2184,
+    "end": 2282,
+    "changed": true,
+    "take": 139
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.15",
+    "num": 1,
+    "lines": [
+      "폭풍을 만든다는 겁니까?"
+    ],
+    "start": 2311,
+    "end": 2378,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.16",
+    "num": 1,
+    "lines": [
+      "가뭄을 없앨 수 있어"
+    ],
+    "start": 2394,
+    "end": 2442,
+    "changed": true,
+    "take": 141
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.16",
+    "num": 2,
+    "lines": [
+      "불모의 땅을 농작물 생산에 알맞은 곳으로 만들 수 있거든"
+    ],
+    "start": 2442,
+    "end": 2543,
+    "changed": true,
+    "take": 141
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.17",
+    "num": 1,
+    "lines": [
+      "이제부터 내가 하는 이야기는 비밀로 해야 하네"
+    ],
+    "start": 2570,
+    "end": 2656,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.18",
+    "num": 1,
+    "lines": [
+      "네."
+    ],
+    "start": 2721,
+    "end": 2745,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.19",
+    "num": 1,
+    "lines": [
+      "세계 대전 때 스타커 스텀 계획 참여를 제안받았지."
+    ],
+    "start": 2771,
+    "end": 2896,
+    "changed": true,
+    "take": 144
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.19",
+    "num": 2,
+    "lines": [
+      "바람을 만들어 내는 무기였는데"
+    ],
+    "start": 2896,
+    "end": 2962,
+    "changed": true,
+    "take": 144
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.19",
+    "num": 3,
+    "lines": [
+      "본 에센이라는 과학자의 머리에서 나온 거였다네"
+    ],
+    "start": 2962,
+    "end": 3048,
+    "changed": true,
+    "take": 144
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.20",
+    "num": 1,
+    "lines": [
+      "영리하긴 했지만 비열한 녀석이었지 그 기술을 좋은 데",
+      "쓰자는 의견을 무시하고 엄청난 파괴력에만 관심이 있었거든"
+    ],
+    "start": 3149,
+    "end": 3421,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.21",
+    "num": 1,
+    "lines": [
+      "토네이도는 폭탄 천만톤을 능가하는 큰 에너지를 가지고 있지"
+    ],
+    "start": 3481,
+    "end": 3627,
+    "changed": true,
+    "take": 146
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.22",
+    "num": 1,
+    "lines": [
+      "다행히도 그 꿈이 실행되기도 전에 전쟁이",
+      "끝나 버렸지만 말야 혼란 속에서 난 연구"
+    ],
+    "start": 3697,
+    "end": 3895,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.22",
+    "num": 2,
+    "lines": [
+      "자료를 챙겼고 놈은 남아메리카로 가 버렸어",
+      "다시는 그 녀석에 대해 듣고 싶지 않았는데"
+    ],
+    "start": 3895,
+    "end": 4104,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.23",
+    "num": 1,
+    "lines": [
+      "이건 바로..."
+    ],
+    "start": 4154,
+    "end": 4178,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.24",
+    "num": 1,
+    "lines": [
+      "그 녀석 짓이야, 네이슨 그가 돌아왔어"
+    ],
+    "start": 4253,
+    "end": 4339,
+    "changed": true,
+    "take": 149
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.25",
+    "num": 1,
+    "lines": [
+      "느껴 진다구..."
+    ],
+    "start": 4395,
+    "end": 4447,
+    "changed": true,
+    "take": 150
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.26",
+    "num": 1,
+    "lines": [
+      "내가 여기서 자세한 걸 알아내는 동안 이걸 좀 맡아 주게"
+    ],
+    "start": 4517,
+    "end": 4634,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.27",
+    "num": 1,
+    "lines": [
+      "그래도 되겠나?"
+    ],
+    "start": 4654,
+    "end": 4693,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.28",
+    "num": 1,
+    "lines": [
+      "물론이죠, 박사님."
+    ],
+    "start": 4702,
+    "end": 4746,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.29",
+    "num": 1,
+    "lines": [
+      "자, 이걸 가져가게, 네이슨 가게."
+    ],
+    "start": 4756,
+    "end": 4848,
+    "changed": true,
+    "take": 154
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.29",
+    "num": 2,
+    "lines": [
+      "절대로 이 얘기를 다른 사람에게 해선 안돼"
+    ],
+    "start": 4848,
+    "end": 4936,
+    "changed": true,
+    "take": 154
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.29",
+    "num": 3,
+    "lines": [
+      "아무도 믿지 말게"
+    ],
+    "start": 4936,
+    "end": 4984,
+    "changed": true,
+    "take": 154
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.30",
+    "num": 1,
+    "lines": [
+      "네이슨, 박사님은 괜찮으신가?"
+    ],
+    "start": 5178,
+    "end": 5232,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.31",
+    "num": 1,
+    "lines": [
+      "응. 괜찮아 연구실에 침입자가 있어 좀 놀라신 것 뿐이야"
+    ],
+    "start": 5232,
+    "end": 5339,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fasslab.acting-group.32",
+    "num": 1,
+    "lines": [
+      "헐리우드군 소식이 있네. 지도실로 오게. 자세히 알려 주지."
+    ],
+    "start": 5345,
+    "end": 5464,
+    "changed": false
+  },
+  {
+    "id": "sh_blur_fassydead.acting-group.01",
+    "num": 1,
+    "lines": [
+      "박사님?"
+    ],
+    "start": 57,
+    "end": 89,
+    "changed": true,
+    "take": 158
+  },
+  {
+    "id": "sh_blur_fassydead.acting-group.02",
+    "num": 1,
+    "lines": [
+      "박사님!"
+    ],
+    "start": 329,
+    "end": 359,
+    "changed": true,
+    "take": 159
+  },
+  {
+    "id": "sh_blur_fassydead.acting-group.03",
+    "num": 1,
+    "lines": [
+      "안 돼…"
+    ],
+    "start": 542,
+    "end": 572,
+    "changed": true,
+    "take": 160
+  },
+  {
+    "id": "ss_farewell.acting-group.01",
+    "num": 1,
+    "lines": [
+      "해냈어, 네이슨 본 에센, 다이 스피네, 모두 끝났어"
+    ],
+    "start": 50,
+    "end": 204,
+    "changed": false
+  },
+  {
+    "id": "ss_farewell.acting-group.02",
+    "num": 1,
+    "lines": [
+      "재건할 게 많군."
+    ],
+    "start": 224,
+    "end": 280,
+    "changed": false
+  },
+  {
+    "id": "ss_farewell.acting-group.03",
+    "num": 1,
+    "lines": [
+      "그건 내일 시작하고 오늘 밤은 맘껏 즐기자구",
+      "카지노에서 한판 어때? 최고급 샴페인까지 곁들여서"
+    ],
+    "start": 292,
+    "end": 520,
+    "changed": false
+  },
+  {
+    "id": "ss_farewell.acting-group.04",
+    "num": 1,
+    "lines": [
+      "네이슨?!"
+    ],
+    "start": 532,
+    "end": 567,
+    "changed": true,
+    "take": 164
+  },
+  {
+    "id": "ss_farewell.acting-group.05",
+    "num": 1,
+    "lines": [
+      "고마워 칸, 하지만 당분간은 포커와는 담 쌓아야 할 것 같아!"
+    ],
+    "start": 590,
+    "end": 725,
+    "changed": false
+  },
+  {
+    "id": "AttractMode.utterance-group.01",
+    "num": 1,
+    "lines": [
+      "세계 대전이 끝나자, 사람들은 새로운 희망을 품었다."
+    ],
+    "start": 105,
+    "end": 198,
+    "changed": false
+  },
+  {
+    "id": "AttractMode.utterance-group.01",
+    "num": 2,
+    "lines": [
+      "그러나 금주령과 대공황이 연방의 뿌리를 무너뜨렸다."
+    ],
+    "start": 219,
+    "end": 338,
+    "changed": false
+  },
+  {
+    "id": "AttractMode.utterance-group.02",
+    "num": 1,
+    "lines": [
+      "신생 국가들은 하늘로 눈을 돌렸고, 새로운 교역의 시대가 열렸다."
+    ],
+    "start": 409,
+    "end": 549,
+    "changed": false
+  },
+  {
+    "id": "AttractMode.utterance-group.02",
+    "num": 2,
+    "lines": [
+      "그리고 그와 함께, 하늘의 해적들이 태어났다."
+    ],
+    "start": 578,
+    "end": 676,
+    "changed": false
+  },
+  {
+    "id": "AttractMode.utterance-group.03",
+    "num": 1,
+    "lines": [
+      "이것은 불길에 휩싸인 세계."
+    ],
+    "start": 736,
+    "end": 808,
+    "changed": true,
+    "take": "04"
+  },
+  {
+    "id": "AttractMode.utterance-group.03",
+    "num": 2,
+    "lines": [
+      "이것이 바로 크림슨 스카이의 세계다."
+    ],
+    "start": 822,
+    "end": 912,
+    "changed": true,
+    "take": "04"
+  },
+  {
+    "id": "AttractMode.utterance-group.04",
+    "num": 1,
+    "lines": [
+      "죽여라. 당장!"
+    ],
+    "start": 1163,
+    "end": 1220,
+    "changed": true,
+    "take": "06"
+  },
+  {
+    "id": "AttractMode.utterance-group.05",
+    "num": 1,
+    "lines": [
+      "음, 양말은 신어도 되겠지?"
+    ],
+    "start": 2562,
+    "end": 2652,
+    "changed": false
+  },
+  {
+    "id": "AttractMode.utterance-group.06",
+    "num": 1,
+    "lines": [
+      "마리아?"
+    ],
+    "start": 2690,
+    "end": 2724,
+    "changed": false
+  },
+  {
+    "id": "SH_OPENING.utterance-group.01",
+    "num": 1,
+    "lines": [
+      "꼼짝 마, 네이슨. 가만히 있어. 갑자기 움직이지 말고. 천천히."
+    ],
+    "start": 94,
+    "end": 261,
+    "changed": false
+  },
+  {
+    "id": "SH_OPENING.utterance-group.02",
+    "num": 1,
+    "lines": [
+      "판돈 큰 포커는 말이야, 네이슨… 몇 번만 패가 안 좋아도,",
+      "전부 잃는다는 거지. 네 비행선에, 돈에, 비행기까지."
+    ],
+    "start": 277,
+    "end": 580,
+    "changed": false
+  },
+  {
+    "id": "SH_OPENING.utterance-group.03",
+    "num": 1,
+    "lines": [
+      "포커 칠 때 샴페인은 금물이지. 술기운이 오르면 판단이 흐려지거든."
+    ],
+    "start": 589,
+    "end": 782,
+    "changed": false
+  },
+  {
+    "id": "SH_OPENING.utterance-group.04",
+    "num": 1,
+    "lines": [
+      "실례했소, 아가씨. 영리한 도박사는 받을 돈부터 챙기는 법이지."
+    ],
+    "start": 867,
+    "end": 1057,
+    "changed": false
+  },
+  {
+    "id": "SH_OPENING.utterance-group.05",
+    "num": 1,
+    "lines": [
+      "잘 있게."
+    ],
+    "start": 1076,
+    "end": 1121,
+    "changed": false
+  },
+  {
+    "id": "SH_OPENING.utterance-group.06",
+    "num": 1,
+    "lines": [
+      "어젯밤엔 신사였지? 그럼 실례. 비행기를 잡아야 해서."
+    ],
+    "start": 1337,
+    "end": 1461,
+    "changed": false
+  },
+  {
+    "id": "SH_OPENING.utterance-group.07",
+    "num": 1,
+    "lines": [
+      "네이슨! 미쳤어? 이제 내 비행기라고!"
+    ],
+    "start": 1872,
+    "end": 1987,
+    "changed": true,
+    "take": "02as"
+  },
+  {
+    "id": "SH_OPENING.utterance-group.08",
+    "num": 1,
+    "lines": [
+      "뭐, 얻는 게 있으면… 잃는 것도 있는 법이지."
+    ],
+    "start": 1996,
+    "end": 2147,
+    "changed": true,
+    "take": "02br"
+  },
+  {
+    "id": "SH_OPENING.utterance-group.09",
+    "num": 1,
+    "lines": [
+      "네 비행선은 아직 내 거야!"
+    ],
+    "start": 2232,
+    "end": 2326,
+    "changed": true,
+    "take": "01r"
+  },
+  {
+    "id": "SH_OPENING.utterance-group.10",
+    "num": 1,
+    "lines": [
+      "베티, 들려?"
+    ],
+    "start": 2551,
+    "end": 2589,
+    "changed": false
+  },
+  {
+    "id": "SH_OPENING.utterance-group.11",
+    "num": 1,
+    "lines": [
+      "아주 잘 들려요. 어디 있었어요?"
+    ],
+    "start": 2593,
+    "end": 2669,
+    "changed": true,
+    "take": "05r"
+  },
+  {
+    "id": "SH_OPENING.utterance-group.11",
+    "num": 2,
+    "lines": [
+      "죠의 가게는 혼자 털었잖아요!"
+    ],
+    "start": 2669,
+    "end": 2732,
+    "changed": true,
+    "take": "05r"
+  },
+  {
+    "id": "SH_OPENING.utterance-group.12",
+    "num": 1,
+    "lines": [
+      "미안해. 일이 좀 꼬였어. 얼마나 챙겼어?"
+    ],
+    "start": 2750,
+    "end": 2896,
+    "changed": false
+  },
+  {
+    "id": "SH_OPENING.utterance-group.13",
+    "num": 1,
+    "lines": [
+      "이천 달러쯤요."
+    ],
+    "start": 2903,
+    "end": 2943,
+    "changed": false
+  },
+  {
+    "id": "SH_OPENING.utterance-group.14",
+    "num": 1,
+    "lines": [
+      "그걸론 모자라겠네."
+    ],
+    "start": 2946,
+    "end": 2997,
+    "changed": false
+  },
+  {
+    "id": "SH_OPENING.utterance-group.15",
+    "num": 1,
+    "lines": [
+      "무슨 소리예요?"
+    ],
+    "start": 2999,
+    "end": 3031,
+    "changed": false
+  },
+  {
+    "id": "SH_OPENING.utterance-group.16",
+    "num": 1,
+    "lines": [
+      "어젯밤 큰 포커판에 끼었다가 꼬였어."
+    ],
+    "start": 3045,
+    "end": 3136,
+    "changed": false
+  },
+  {
+    "id": "SH_OPENING.utterance-group.17",
+    "num": 1,
+    "lines": [
+      "무슨 문제요?"
+    ],
+    "start": 3144,
+    "end": 3181,
+    "changed": false
+  },
+  {
+    "id": "SH_OPENING.utterance-group.18",
+    "num": 1,
+    "lines": [
+      "도박 문제지. 티보독이 속여서 판도라를 따 갔어."
+    ],
+    "start": 3209,
+    "end": 3342,
+    "changed": false
+  },
+  {
+    "id": "SH_OPENING.utterance-group.19",
+    "num": 1,
+    "lines": [
+      "우리 비행선을 도박으로 날렸다고요?"
+    ],
+    "start": 3360,
+    "end": 3431,
+    "changed": true,
+    "take": "03"
+  },
+  {
+    "id": "SH_OPENING.utterance-group.20",
+    "num": 1,
+    "lines": [
+      "칼리코 만에서 만나. 자세한 얘기는",
+      "그때 할게. 기억이 나는 대로 말이야."
+    ],
+    "start": 3437,
+    "end": 3616,
+    "changed": false
+  }
+]

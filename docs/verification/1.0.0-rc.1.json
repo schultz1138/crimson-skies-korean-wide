@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "releaseId": "CrimsonSkies-Unified-1.0.0-rc.1",
+  "gameBuild": "2612.708.1100.0",
+  "verifiedDate": "2026-12-13",
+  "packageSha256": "35f5dc9c1fcd5402b8349bce52ad105a8623dc5d269f655992628fc3eedab299",
+  "manifestSha256": "45053f5801ca11462d5e9b4d9df90b77defda5464875aeb1a2294e85e80cc101",
+  "installerSha256": "4a022516cc88f145eaa352caf0eb1bf396cc00f78ca36e63ebbd5eebbc117dc7",
+  "signed": false,
+  "install": {
+    "restoredUsingPreviousInstaller": "CrimsonSkies-Unified-0.14.2-alpha.4",
+    "verifiedStock": true,
+    "profile": "k1-w1-d1-dub",
+    "checkedFiles": 29,
+    "guards": 4,
+    "verifiedOriginalBackups": 23,
+    "saveHashesUnchangedDuringInstall": true,
+    "settingsPreserved": true,
+    "cacheCheckpointPreserved": true
+  },
+  "liveTest": {
+    "result": "PASS_FIRST_PROFILE_LOAD",
+    "hardwareCount": 1,
+    "rc1Installations": 1,
+    "attempt": 1,
+    "existingProfile": true,
+    "relaunchRequired": false,
+    "sameGameProcess": true,
+    "screen": "Tutorial flight paused at the Follow Betty objective",
+    "renderSize": [
+      3840,
+      2160
+    ],
+    "outputSize": [
+      1920,
+      1080
+    ],
+    "antiAliasing": "4x MSAA",
+    "renderTargetBudgetMiB": 2048,
+    "gameErrorEvents": 0,
+    "newCrashDumps": 0
+  },
+  "offline": {
+    "uiProfiles": 8,
+    "stockRestored": true,
+    "isolatedTestEngine": true,
+    "checks": {
+      "unitTests": 54,
+      "hostAssertions": 34,
+      "presetAssertions": 66,
+      "transactionChecks": 194,
+      "cacheChecks": 31
+    },
+    "gameTargetsMatchAlpha4": true,
+    "cacheAssets": 72,
+    "captionLookupsPerStyle": 1805,
+    "matchedSegments": 1905,
+    "translatedSegments": 1901
+  },
+  "limits": [
+    "First loading on one PC only",
+    "Long sessions and full campaign through ending still unverified",
+    "Other PCs and Windows code integrity policies not tested in this run"
+  ],
+  "chronology": "Package verification files describe the state at build time. This record covers the subsequent live test of the exact installation ZIP."
+}

@@ -8,7 +8,7 @@ import shutil
 from build import compile_setup, load, run, save, sha, TOOL_SHA
 from port_2611_gpu import GPU_SHA, port_gpu
 from port_2611_native import NEW_NATIVE, OLD_NATIVE, port_native, require
-from release import finalize, record_preparation, require_new_output, verify_bundle
+from release import finish_reconstruction, record_preparation, require_new_output, verify_bundle
 
 RELEASE = 'CrimsonSkies-Unified-0.14.1-beta.1'
 BASE_MANIFEST = '9ab4e7cb79064491500d977fa0287fc28f7323900e8dbe33d9cd8c1b71b4aecd'
@@ -137,7 +137,7 @@ def build(stock, previous_native, beta, out):
                     nativeVariants=proof,gpu=diff,gameplayVerified=False)
     save(bundle/'VERIFICATION.json',evidence)
     record_preparation(bundle,out/'preparation.json')
-    artifact = finalize(bundle,out/'preparation.json',out/'release')
+    artifact = finish_reconstruction(bundle,out/'preparation.json',out/'release')
     print(json.dumps(artifact,ensure_ascii=False),flush=True)
 
 

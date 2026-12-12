@@ -1,5 +1,7 @@
 # 0.14.2 Alpha 1 — 2612 game compatibility
 
+This guide covers the published Alpha 1. For the new candidate, see [RC1](../docs/RC1.en.md).
+
 Use a stock Windows x64 Crimson Skies installation of build **2612.708.1100.0**. This build reuses the existing Korean translation, dubbing, and captions, with updated in-game caption, HUD, and widescreen code.
 
 Close the game and Play window, extract the entire ZIP, and open `CrimsonSkiesSetup.exe`. Select the installed game Content folder, run Check, and install the desired voice, subtitle, and widescreen options. Use this same installer to restore the pre-install state.

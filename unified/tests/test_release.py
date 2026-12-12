@@ -61,16 +61,27 @@ class ReleaseTests(unittest.TestCase):
         release.save(self.bundle / 'manifest.json', self.manifest)
 
     def test_version_and_metadata(self):
-        self.assertEqual(release.version(release.NEXT_RELEASE), '0.14.0.2')
+        self.assertEqual(release.version(release.NEXT_RELEASE), '1.0.0.1')
         self.assertEqual(release.version('CrimsonSkies-Unified-0.14.0-alpha.2'), '0.14.0.2')
         metadata = release.assembly_metadata(release.NEXT_RELEASE)
         self.assertIn('AssemblyProduct("Crimson Skies Korean Wide")', metadata)
-        self.assertIn('AssemblyInformationalVersion("0.14.0-beta.2")', metadata)
+        self.assertIn('AssemblyInformationalVersion("1.0.0-rc.1")', metadata)
 
     def test_version_rejects_injection_and_overflow(self):
         for value in ['anything', 'CrimsonSkies-Unified-0.14.0-alpha.2"', 'CrimsonSkies-Unified-65535.1.0-alpha.1']:
             with self.subTest(value=value), self.assertRaises(ValueError):
                 release.version(value)
+
+    def test_rc_and_stable_versions(self):
+        prefix = 'CrimsonSkies-Unified-'
+        self.assertEqual(release.version(prefix+'1.0.0'), '1.0.0.0')
+        self.assertEqual(release.version(prefix+'0.14.0-beta.2'), '0.14.0.2')
+        self.assertEqual(release.version(prefix+'1.0.0-rc.12'), '1.0.0.12')
+        self.assertIn('1.0.0-rc.1', release.pins_source('a'*64, release.NEXT_RELEASE))
+        for v in ('1.0.0-rc', '1.0.0-rc.0', '1.0.0-rc.01', '01.0.0', '1.0.0-rc.65535',
+                  '1.0.0-rc.1+meta', '1.0.0-rc.1\n', '1.0.0-rc.１', '1.0.0-pre.1'):
+            with self.subTest(v=v), self.assertRaises(ValueError):
+                release.version(prefix+v)
 
     def test_pin_rejects_invalid_hash(self):
         with self.assertRaises(ValueError):
@@ -310,6 +321,18 @@ class ReleaseTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'metadata mismatch'):
                 release.finalize(self.bundle, self.preparation, self.out, require_installer_signature=True)
         self.assertFalse(self.out.exists())
+
+    def test_archived_builders_keep_local_trees_and_cannot_reissue_a_zip(self):
+        for tag in release.PUBLISHED_RELEASES:
+            self.manifest['releaseId'] = tag
+            self.save_manifest()
+            release.record_preparation(self.bundle, self.preparation)
+            report = release.finish_reconstruction(self.bundle, self.preparation, self.out)
+            self.assertEqual(report['status'], 'LOCAL_RECONSTRUCTION')
+            self.assertFalse(report['archiveCreated'])
+            with self.assertRaisesRegex(ValueError, 'immutable'):
+                release.finalize(self.bundle, self.preparation, self.out)
+            self.assertFalse(self.out.exists())
 
     def test_signature_scopes_are_exclusive(self):
         with self.assertRaisesRegex(ValueError, 'one signature scope'):

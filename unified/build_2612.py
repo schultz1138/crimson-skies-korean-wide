@@ -11,7 +11,7 @@ from build_2611 import route, replace_component_edges
 from port_2612_gpu import GPU_SHA, port_gpu_2612
 from port_2612_host import HOST_2612
 from port_2612_native import NATIVE_2611, NATIVE_2612, NativePort
-from release import finalize, record_preparation, require_new_output, verify_bundle
+from release import finish_reconstruction, record_preparation, require_new_output, verify_bundle
 
 BUILD = '2612.708.1100.0'
 RELEASE = 'CrimsonSkies-Unified-0.14.2-alpha.1'
@@ -101,7 +101,7 @@ def build(stock, previous_native, beta, out):
          reusedAssetDeltas=sum(len(row['edges']) for row in manifest['files'][2:]),
          nativeVariants=evidence,gpu=gpu_evidence,gameplayVerified=False))
     record_preparation(bundle,out/'preparation.json')
-    report = finalize(bundle,out/'preparation.json',out/'release')
+    report = finish_reconstruction(bundle,out/'preparation.json',out/'release')
     print(json.dumps(report,ensure_ascii=False),flush=True)
 
 

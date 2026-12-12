@@ -1,11 +1,15 @@
 # Crimson Skies Korean & Widescreen Patch
 
+**[Download 1.0 RC1](https://github.com/schultz1138/crimson-skies-korean-wide/releases/tag/v1.0.0-rc.1)** · Windows game **2612.708.1100.0** · [Install and restore](unified/remaster/README.en.md) · [Build](docs/RC1.en.md)
+
+RC1 updates radio and cinematic performances and captions, and addresses a first-load crash at 4K with 4x MSAA. It is an unsigned prerelease. Use the previous installer to restore stock files before upgrading.
+
 An unofficial fan patch for **Crimson Skies: High Road to Revenge**, with Korean captions, AI Korean voices and optional widescreen.
 Own the Windows PC game separately and choose the patch matching your installed game build.
 
 | Installed game build | Download | Installation and recovery |
 | --- | --- | --- |
-| **2612.708.1100.0** | **[0.14.2 Alpha 1](https://github.com/schultz1138/crimson-skies-korean-wide/releases/tag/v0.14.2-alpha.1)** | **[2612 guide](unified/README.2612.en.md)** |
+| **2612.708.1100.0** | **[1.0 RC1](https://github.com/schultz1138/crimson-skies-korean-wide/releases/tag/v1.0.0-rc.1)** | **[RC1 guide](unified/remaster/README.en.md)** |
 | **2611.323.502.0** | **[0.14.1 Beta 1](https://github.com/schultz1138/crimson-skies-korean-wide/releases/tag/v0.14.1-beta.1)** | **[2611 guide](unified/README.2611.en.md)** |
 | **2608.3123.1.0** | [0.14.0 Beta 2](https://github.com/schultz1138/crimson-skies-korean-wide/releases/tag/v0.14.0-beta.2) | [2608 guide](unified/README.en.md) |
 
@@ -38,7 +42,7 @@ Voices only retains built-in movie captions and required Korean menu/fonts. Allo
 
 ## Install, change options, restore
 
-- [2612 installation, recovery and source build](unified/README.2612.en.md)
+- [2612 installation, recovery and source build](docs/RC1.en.md)
 - [2611 installation, options and recovery](unified/README.2611.en.md)
 - [2608 download through first launch](unified/README.en.md)
 - [Upgrade from an existing patch](unified/README.en.md#if-you-already-use-a-patch)
@@ -47,7 +51,9 @@ Voices only retains built-in movie captions and required Korean menu/fonts. Allo
 
 ## 2612 compatibility and testing scope
 
-0.14.2 Alpha 1 brings the existing Korean translation, dub, captions and widescreen support to **2612.708.1100.0**. We verified installation and restoration with all components selected, and reached the first tutorial flight with 4K and 4x MSAA configured. Listening checks, combat HUD checks and a full-campaign run on 2612 are pending. [2612 verification record](unified/verification-2612-alpha1.json)
+On one PC, we restored Alpha 4 with its own installer, verified stock files and installed RC1 with all features selected. The first launch loaded an existing profile into the tutorial flight without restarting. Rendering was 3840×2160 with 4x MSAA and output was 1920×1080. Long sessions and the full campaign through the ending remain unverified. This live check took place after the included build report. [RC1 test record](docs/verification/1.0.0-rc.1.json)
+
+[Previous 2612 release](https://github.com/schultz1138/crimson-skies-korean-wide/releases/tag/v0.14.2-alpha.1) · [Alpha 1 guide](unified/README.2612.en.md)
 
 ### Earlier Beta 1 for 2611
 
@@ -66,7 +72,7 @@ Use the unified installer above for a first installation. These resources suppor
 - [Older 0.13 dub/caption tools](docs/DUBBING.en.md)
 - [0.12 language packs](docs/MULTILINGUAL.en.md) · [Older profile manager](docs/PROFILE_MANAGER.en.md)
 - [0.11-specific installation (Korean)](읽어주세요.txt)
-- [2612 unified source build](unified/README.2612.en.md) · [2608 source build](unified/README.en.md#for-developers-source-builds) · [0.11 reproduction](docs/REPRODUCING.en.md)
+- [2612 unified source build](docs/RC1.en.md) · [2608 source build](unified/README.en.md#for-developers-source-builds) · [0.11 reproduction](docs/REPRODUCING.en.md)
 - [Archived README](https://github.com/schultz1138/crimson-skies-korean-wide/blob/v0.14.0-beta.2/README.en.md)
 - [Contributing](CONTRIBUTING.en.md) · [Packaging/signing status](unified/SIGNING.md)
 

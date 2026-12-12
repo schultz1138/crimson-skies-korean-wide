@@ -1,0 +1,5768 @@
+[
+  {
+    "id": "004",
+    "file": "SH_Tutorial_004_BETTY.wav",
+    "before": "베티: 기관총을 시험해 보라는 거지, 나를 쏘라는 게 아니에요!",
+    "after": "베티: 이봐요! 시험 삼아 쏘랬지, 날 쏘랬어요?",
+    "parts": [
+      {
+        "key": "KR_SH_TUT_004",
+        "text": "베티: 이봐요! 시험 삼아 쏘랬지, 날 쏘랬어요?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "027",
+    "file": "SH_Tutorial_027_BETTY.wav",
+    "before": "베티: 뭐 하러 나한테 쏘는 거예요!",
+    "after": "베티: 잠깐! 왜 나한테 쏴요?",
+    "parts": [
+      {
+        "key": "KR_SH_TUT_027",
+        "text": "베티: 잠깐! 왜 나한테 쏴요?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "040",
+    "file": "SH_Tutorial_043_BETTY.wav",
+    "before": "베티: 스톨이에요.",
+    "after": "베티: 스톨 동작이에요.",
+    "parts": [
+      {
+        "key": "KR_SH_TUT_043",
+        "text": "베티: 스톨 동작이에요.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "044",
+    "file": "SH_Sc1_Aagun_002_NATHAN.wav",
+    "before": "네이슨: 빅 존, 찾고 있었어.",
+    "after": "네이슨: 빅 존! 한참 찾았잖아.",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_AAGUN_002_NATHAN",
+        "text": "네이슨: 빅 존! 한참 찾았잖아.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "051",
+    "file": "SH_Sc1_Aagun_007_BIGJOHN.wav",
+    "before": "빅 존: 그래, 지겹게 들었다.",
+    "after": "빅 존: 또 그 소리냐?",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_AAGUN_007_BIGJOHN",
+        "text": "빅 존: 또 그 소리냐?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "054",
+    "file": "SH_Sc1_Aagun_010_BIGJOHN.wav",
+    "before": "빅 존: 화물이 파괴됐어! 큰일이군.",
+    "after": "빅 존: 화물을 잃었어! 큰일이군.",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_AAGUN_010_BIGJOHN",
+        "text": "빅 존: 화물을 잃었어! 큰일이군.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "058",
+    "file": "SH_Sc1_Aagun_014_NATHAN.wav",
+    "before": "네이슨: 든든하군.",
+    "after": "네이슨: 반갑다, 빅 존!",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_AAGUN_014_NATHAN",
+        "text": "네이슨: 반갑다, 빅 존!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "060",
+    "file": "SH_Sc1_Aagun_016_BIGJOHN.wav",
+    "before": "빅 존: 지역 무기 상인의 화물을 수송하는 짭짤한 일을 얻었어. 호위 좀 해 주겠어?",
+    "after": "빅 존: 지역 무기상 화물을 나르는 짭짤한 일거리가 생겼어. 호위 좀 해 줄래?",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_AAGUN_016_BIGJOHN",
+        "text": "빅 존: 지역 무기상 화물을 나르는 짭짤한\n일거리가 생겼어. 호위 좀 해 줄래?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "064",
+    "file": "SH_Sc1_Aagun_020_NATHAN.wav",
+    "before": "네이슨: 저놈들은 배운 게 없군.",
+    "after": "네이슨: 아직도 정신 못 차렸군.",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_AAGUN_020_NATHAN",
+        "text": "네이슨: 아직도 정신 못 차렸군.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "067",
+    "file": "SH_Sc1_Aagun_032_BIGJOHN.wav",
+    "before": "빅 존: 네이슨, 아래쪽 포를 써!",
+    "after": "빅 존: 네이슨, 반대쪽이야!",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_AAGUN_032_BIGJOHN",
+        "text": "빅 존: 네이슨, 반대쪽이야!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "075",
+    "file": "SH_Sc1_BettyPlane_006_BETTY.wav",
+    "before": "베티: 대장, 찾아야 해요!",
+    "after": "베티: 대장, 꼭 찾아야 해요!",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_BETTYPLANE_006_BETTY",
+        "text": "베티: 대장, 꼭 찾아야 해요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "079",
+    "file": "SH_Sc1_BettyPlane_009_NATHAN.wav",
+    "before": "네이슨: 베티를 데려와. 난 그 녀석을 찾아볼게.",
+    "after": "네이슨: 좋아, 베티한테 사람을 보내 줘. 난 놈을 쫓아볼게.",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_BETTYPLANE_009_NATHAN",
+        "text": "네이슨: 좋아, 베티한테 사람을\n보내 줘. 난 놈을 쫓아볼게.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "082",
+    "file": "SH_Sc1_MilBoat_002_NATHAN.wav",
+    "before": "네이슨: 응.",
+    "after": "네이슨: 좋지!",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_MILBOAT_002_NATHAN",
+        "text": "네이슨: 좋지!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "085",
+    "file": "SH_Sc1_MilBoat_005_MILITIABOAT.wav",
+    "before": "헐리우드군: 당했군!",
+    "after": "헐리우드군: 당했다!",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_MILBOAT_005_MILITIABOAT",
+        "text": "헐리우드군: 당했다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "086",
+    "file": "SH_Sc1_MilBoat_006_MILITIABOAT.wav",
+    "before": "헐리우드군: 침몰한다!",
+    "after": "헐리우드군: 가라앉는다!",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_MILBOAT_006_MILITIABOAT",
+        "text": "헐리우드군: 가라앉는다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "089",
+    "file": "SH_Sc1_BettyPlane_011_EDDIE.wav",
+    "before": "에디: 내가 데려다주지. 500달러야.",
+    "after": "에디: 안내해 주지. 오백 달러야.",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_BETTYPLANE_011_EDDIE_2",
+        "text": "에디: 안내해 주지. 오백 달러야.",
+        "offset": 5.0
+      }
+    ]
+  },
+  {
+    "id": "090",
+    "file": "SH_Sc1_BettyPlane_017_NATHAN.wav",
+    "before": "네이슨: 거래하자.",
+    "after": "네이슨: 좋아, 거래하지.",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_BETTYPLANE_017_NATHAN",
+        "text": "네이슨: 좋아, 거래하지.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "092",
+    "file": "SH_Sc1_BettyPlane_012_NATHAN.wav",
+    "before": "네이슨: 그 돈은 없어.",
+    "after": "네이슨: 그런 큰돈은 없어!",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_BETTYPLANE_012_NATHAN",
+        "text": "네이슨: 그런 큰돈은 없어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "093",
+    "file": "SH_Sc1_BettyPlane_013_EDDIE.wav",
+    "before": "에디: 미안하지만 그게 내 요금이야. 돈이 모이면 다시 와.",
+    "after": "에디: 내 요금은 그거야. 돈 모아 오라고.",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_BETTYPLANE_013_EDDIE",
+        "text": "에디: 내 요금은 그거야. 돈 모아 오라고.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "106",
+    "file": "SH_Sc1_Civilian_006_DOC.wav",
+    "before": "박사: 아니! 유감스럽게도 날 죽이려는 놈들이야!",
+    "after": "박사: 아니! 안타깝게도 날 죽이러 온 놈들이네!",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_CIVILIAN_006_DOC",
+        "text": "박사: 아니! 안타깝게도 날 죽이러 온 놈들이네!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "125",
+    "file": "SH_Sc1_Civilian_022_NATHAN.wav",
+    "before": "네이슨: 좋아",
+    "after": "네이슨: 고마워요!",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_CIVILIAN_022_NATHAN",
+        "text": "네이슨: 고마워요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "134",
+    "file": "SH_Sc1_Civilian_032_NATHAN.wav",
+    "before": "네이슨: 비극이군!",
+    "after": "네이슨: 아, 이런 비극이!",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_CIVILIAN_032_NATHAN",
+        "text": "네이슨: 아, 이런 비극이!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "136",
+    "file": "SH_Sc1_Civilian_033_NATHAN.wav",
+    "before": "네이슨: 이제 제대로 불붙었군!",
+    "after": "네이슨: 이제야 불이 붙는군!",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_CIVILIAN_033_NATHAN",
+        "text": "네이슨: 이제야 불이 붙는군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "146",
+    "file": "SH_Sc1_Aagun_029_BIGJOHN.wav",
+    "before": "빅 존: 조심해! 심하게 공격받고 있어.",
+    "after": "빅 존: 조심해! 공격이 너무 거세!",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_AAGUN_029_BIGJOHN",
+        "text": "빅 존: 조심해! 공격이 너무 거세!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "147",
+    "file": "SH_Sc1_Aagun_030_BIGJOHN.wav",
+    "before": "빅 존: 판도라에 불이 났어!",
+    "after": "빅 존: 판도라에 불이 났다!",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_AAGUN_030_BIGJOHN",
+        "text": "빅 존: 판도라에 불이 났다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "148",
+    "file": "SH_Sc1_ZepRob_001_ZEP.wav",
+    "before": "비행선: 공격받고 있다! 응사하라!",
+    "after": "비행선: 고, 공격이다! 응사해!",
+    "parts": [
+      {
+        "key": "KR_SC_SH_SC1_ZEPROB_001_ZEP",
+        "text": "비행선: 고, 공격이다! 응사해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "164",
+    "file": "SH_Boss_018_BETTY.wav",
+    "before": "베티: 네이슨, 저게 뭐죠?",
+    "after": "베티: 네이슨, 저게 대체 뭐죠?",
+    "parts": [
+      {
+        "key": "KR_CINE_SH_BOSS_018_BETTY",
+        "text": "베티: 네이슨, 저게 대체 뭐죠?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "166",
+    "file": "SH_Boss_020_BETTY.wav",
+    "before": "베티: 대장님, 놈이 등대를 깔아뭉갰어요!",
+    "after": "베티: 대장, 놈이 등대를 깔아뭉갰어요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_SH_BOSS_020_BETTY",
+        "text": "베티: 대장, 놈이 등대를 깔아뭉갰어요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "167",
+    "file": "SH_Boss_021_NATHAN.wav",
+    "before": "네이슨: 연구실까지 가게 둬선 안 돼.",
+    "after": "네이슨: 연구실엔 못 가게 해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_SH_BOSS_021_NATHAN",
+        "text": "네이슨: 연구실엔 못 가게 해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "183",
+    "file": "SH_Opening.wav",
+    "before": "네이슨: 으으...",
+    "after": "베티: 하아…",
+    "parts": [
+      {
+        "key": "KR_RADIO_SH_OPENING_10",
+        "text": "베티: 하아…",
+        "offset": 34.17999999999999
+      }
+    ]
+  },
+  {
+    "id": "187",
+    "file": "SH_Sc1_BettyPlane-dlg.wav",
+    "before": "베티: 정비소에 좀 들러서...",
+    "after": "베티: 정비소에 좀 들러서… 앗!",
+    "parts": [
+      {
+        "key": "KR_RADIO_SH_SC1_BETTYPLANE_DLG_2",
+        "text": "베티: 정비소에 좀 들러서… 앗!",
+        "offset": 4.86
+      }
+    ]
+  },
+  {
+    "id": "190",
+    "file": "SH_Seacave_001_EDDIE.wav",
+    "before": "에디: 네이슨, 나 에디야. 배달하다 바로 앞 바다 동굴에서 놈들의 요새를 발견했어.",
+    "after": "에디: 네이슨, 나 에디야. 배달 중에 놈들의 요새를 찾았어. 저기, 바로 앞 바다 동굴에 있어.",
+    "parts": [
+      {
+        "key": "KR_RADIO_SH_SEACAVE_001_EDDIE",
+        "text": "에디: 네이슨, 나 에디야. 배달 중에 놈들의\n요새를 찾았어. 저기, 바로 앞 바다 동굴에 있어.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "192",
+    "file": "SH_Seacave_002_NATHAN.wav",
+    "before": "네이슨: 땡큐!",
+    "after": "네이슨: 고마워!",
+    "parts": [
+      {
+        "key": "KR_RADIO_SH_SEACAVE_002_NATHAN",
+        "text": "네이슨: 고마워!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "201",
+    "file": "SH_Seacave_011_BETTY.wav",
+    "before": "베티: 방금 무슨 소리였죠?",
+    "after": "베티: 대장, 저 문 좀 봐요!",
+    "parts": [
+      {
+        "key": "KR_CINE_SH_SEACAVE_011_BETTY",
+        "text": "베티: 대장, 저 문 좀 봐요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "203",
+    "file": "SH_Seacave_013_BETTY.wav",
+    "before": "베티: 들어갔네요!",
+    "after": "베티: 들어갔어요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_SH_SEACAVE_013_BETTY",
+        "text": "베티: 들어갔어요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "216",
+    "file": "SH_seaplane_040_EDDIE.wav",
+    "before": "에디: 뜨거워질 거라고 했잖아.",
+    "after": "에디: 거봐, 뜨거워졌지?",
+    "parts": [
+      {
+        "key": "KR_RADIO_SH_SEAPLANE_040_EDDIE",
+        "text": "에디: 거봐, 뜨거워졌지?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "231",
+    "file": "SH_seaplane_055_BETTY.wav",
+    "before": "베티: 그럼 제 비행기는요?",
+    "after": "베티: 대장! 제 비행기는요?",
+    "parts": [
+      {
+        "key": "KR_RADIO_SH_SEAPLANE_055_BETTY",
+        "text": "베티: 대장! 제 비행기는요?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "239",
+    "file": "SH_Seaplane_062_EDDIE.wav",
+    "before": "에디: 조심해, 네이슨. 친구 비행기가 저기 있어.",
+    "after": "에디: 조심해! 저기 베티 비행기가 있어.",
+    "parts": [
+      {
+        "key": "KR_RADIO_SH_SEAPLANE_062_EDDIE",
+        "text": "에디: 조심해! 저기 베티 비행기가 있어.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "241",
+    "file": "SH_Seaplane_064_NATHAN.wav",
+    "before": "네이슨: 베티 걸 잃었어.",
+    "after": "네이슨: 베티 기체를 잃었어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_SH_SEAPLANE_064_NATHAN",
+        "text": "네이슨: 베티 기체를 잃었어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "242",
+    "file": "SH_Seaplane_100_EDDIE.wav",
+    "before": "에디: 좋아, 네이슨. 케이준 놈들 잔치를 망칠 준비 됐나?",
+    "after": "에디: 좋아, 네이슨. 케이준 파티를 망칠 준비 됐나?",
+    "parts": [
+      {
+        "key": "KR_RADIO_SH_SEAPLANE_100_EDDIE",
+        "text": "에디: 좋아, 네이슨.\n케이준 파티를 망칠 준비 됐나?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "245",
+    "file": "SH_Seaplane_102_NATHAN.wav",
+    "before": "네이슨: 뭘요.",
+    "after": "네이슨: 좋아!",
+    "parts": [
+      {
+        "key": "KR_RADIO_SH_SEAPLANE_102_NATHAN",
+        "text": "네이슨: 좋아!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "272",
+    "file": "AX_Act_Marksmanship_004_SOLOHO.wav",
+    "before": "솔로호: 우리 조종사는 연습 표적이 아닐세.",
+    "after": "솔로호: 우리 조종사는 연습 표적이 아닐세!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_ACT_MARKSMANSHIP_004_SOLOHO",
+        "text": "솔로호: 우리 조종사는 연습 표적이 아닐세!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "291",
+    "file": "AX_Boss_004_BETTY.wav",
+    "before": "베티: 아, 알겠어요, 네이슨.",
+    "after": "베티: 아하, 이제 알겠네요.",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_BOSS_004_BETTY",
+        "text": "베티: 아하, 이제 알겠네요.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "294",
+    "file": "AX_Boss_006_SOLOHO.wav",
+    "before": "솔로호: 호송대에서 떨어지지 말게.",
+    "after": "솔로호: 호송대에 붙게!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_BOSS_006_SOLOHO",
+        "text": "솔로호: 호송대에 붙게!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "298",
+    "file": "AX_Boss_010_BETTY.wav",
+    "before": "베티: 그래, 네가 놓친 비행기들은 신경 안 써도 되겠지?",
+    "after": "베티: 그래? 네가 놓친 놈들은 어쩌고?",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_BOSS_010_BETTY",
+        "text": "베티: 그래? 네가 놓친 놈들은 어쩌고?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "301",
+    "file": "AX_Boss_013_BETTY.wav",
+    "before": "베티: 또 저렇게 뻔한 소리를 하네요.",
+    "after": "베티: 또 시작이네. 누가 그걸 몰라요?",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_BOSS_013_BETTY",
+        "text": "베티: 또 시작이네. 누가 그걸 몰라요?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "302",
+    "file": "AX_Boss_014_MARIA.wav",
+    "before": "마리아: 왜, 브루클린? 내가 앞지를까 겁나?",
+    "after": "마리아: 왜 그래, 브루클린? 나한테 밀릴까 봐 겁나?",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_BOSS_014_MARIA",
+        "text": "마리아: 왜 그래, 브루클린?\n나한테 밀릴까 봐 겁나?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "308",
+    "file": "AX_Boss_020_MARIA.wav",
+    "before": "마리아: 넷이야. 분발해, 브루클린.",
+    "after": "마리아: 네 대! 더 분발해, 브루클린!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_BOSS_020_MARIA",
+        "text": "마리아: 네 대! 더 분발해, 브루클린!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "317",
+    "file": "AX_Boss_029_BETTY.wav",
+    "before": "베티: 저건 뭐죠?",
+    "after": "베티: 저게 대체 뭐죠?",
+    "parts": [
+      {
+        "key": "KR_CINE_AX_BOSS_029_BETTY",
+        "text": "베티: 저게 대체 뭐죠?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "324",
+    "file": "AX_Boss_038_SOLOHO.wav",
+    "before": "솔로호: 큰일이네. 우리 비행선이 무력화됐네.",
+    "after": "솔로호: 네이슨, 큰일일세! 비행선이 당했네!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_BOSS_038_SOLOHO",
+        "text": "솔로호: 네이슨, 큰일일세! 비행선이 당했네!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "326",
+    "file": "AX_Boss_040_BETTY.wav",
+    "before": "베티: 저 지렁이가 또 덮쳐와요!",
+    "after": "베티: 놈이 또 덮쳐요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_BOSS_040_BETTY",
+        "text": "베티: 놈이 또 덮쳐요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "327",
+    "file": "AX_Boss_041_BETTY.wav",
+    "before": "베티: 입이 열리고 있어요!",
+    "after": "베티: 입이 열려요!",
+    "parts": [
+      {
+        "key": "KR_CINE_AX_BOSS_041_BETTY",
+        "text": "베티: 입이 열려요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "329",
+    "file": "AX_Boss_044_BIGJOHN.wav",
+    "before": "빅 존: 아악!",
+    "after": "빅 존: 으아악!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_BOSS_044_BIGJOHN",
+        "text": "빅 존: 으아악!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "332",
+    "file": "AX_Boss_047_NATHAN.wav",
+    "before": "네이슨: 빅 존, 판도라를 여기서 빼내!",
+    "after": "네이슨: 빅 존, 판도라를 빼내!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_BOSS_047_NATHAN",
+        "text": "네이슨: 빅 존, 판도라를 빼내!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "346",
+    "file": "AX_Maria_008_ROY.wav",
+    "before": "로이: 조심해! 신혼여행 숙소보다 더 후끈하군!",
+    "after": "로이: 조심해! 신혼 첫날밤보다 뜨겁군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_MARIA_008_ROY",
+        "text": "로이: 조심해! 신혼 첫날밤보다 뜨겁군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "349",
+    "file": "AX_Maria_011_ROY.wav",
+    "before": "로이: 돌아와! 나 위험해!",
+    "after": "로이: 젠장, 돌아와! 나 죽겠어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_MARIA_011_ROY",
+        "text": "로이: 젠장, 돌아와! 나 죽겠어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "354",
+    "file": "AX_Maria_016_ROY.wav",
+    "before": "로이: 짜고 치는 판에서 좋은 패를 잡았나 보군.",
+    "after": "로이: 하하! 짜고 치는 판에서 좋은 패를 잡았군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_MARIA_016_ROY",
+        "text": "로이: 하하! 짜고 치는\n판에서 좋은 패를 잡았군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "359",
+    "file": "AX_Maria_102_MARIA.wav",
+    "before": "마리아: 어이가 없네요.",
+    "after": "마리아: 기가 막히네!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_MARIA_102_MARIA",
+        "text": "마리아: 기가 막히네!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "361",
+    "file": "AX_Maria_104_NATHAN.wav",
+    "before": "네이슨: 조종감 이상해.",
+    "after": "네이슨: 조종이 이상해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_MARIA_104_NATHAN",
+        "text": "네이슨: 조종이 이상해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "362",
+    "file": "AX_Maria_105_MARIA.wav",
+    "before": "마리아: 기체 말고 조종사 탓이죠.",
+    "after": "마리아: 기체가 아니라 조종사 탓이죠!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_MARIA_105_MARIA",
+        "text": "마리아: 기체가 아니라 조종사 탓이죠!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "364",
+    "file": "AX_Maria_107_MARIA.wav",
+    "before": "마리아: 드디어!",
+    "after": "마리아: 이제야 왔네!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_MARIA_107_MARIA",
+        "text": "마리아: 이제야 왔네!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "372",
+    "file": "AX_Maria_115_NATHAN.wav",
+    "before": "네이슨: 이런 때 묻긴 뭐하지만, 티탄 광산을 찾고 있어요.",
+    "after": "네이슨: 저기, 지금 묻긴 좀 그렇지만… 티탄 광산을 찾고 있어요.",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_MARIA_115_NATHAN",
+        "text": "네이슨: 저기, 지금 묻긴 좀 그렇지만…\n티탄 광산을 찾고 있어요.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "373",
+    "file": "AX_Maria_116_MARIA.wav",
+    "before": "마리아: 그 얘긴 나중에! 도적들부터 처리하죠.",
+    "after": "마리아: 그건 나중에! 저 도적들부터 처리해요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_MARIA_116_MARIA",
+        "text": "마리아: 그건 나중에! 저 도적들부터 처리해요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "380",
+    "file": "AX_Maria_124_MARIA.wav",
+    "before": "마리아: 엘 무에르트가 당신의 디베스테이터를 훔쳐 갔네요.",
+    "after": "마리아: 하하! 엘 무에르트가 디베스테이터를 훔쳤네요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_MARIA_124_MARIA",
+        "text": "마리아: 하하! 엘 무에르트가\n디베스테이터를 훔쳤네요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "381",
+    "file": "AX_Maria_125_NATHAN.wav",
+    "before": "네이슨: 고맙지만, 나도 알아요.",
+    "after": "네이슨: 고맙네요, 나도 알아요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_MARIA_125_NATHAN",
+        "text": "네이슨: 고맙네요, 나도 알아요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "382",
+    "file": "AX_Maria_126_ELMUERTE.wav",
+    "before": "엘 무에르트: 하하, 재커리! 정말 네 비행기를 쏘겠다는 거냐?",
+    "after": "엘 무에르트: 하하하! 재커리! 정말 네 비행기를 쏠 거냐?",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_MARIA_126_ELMUERTE",
+        "text": "엘 무에르트: 하하하! 재커리!\n정말 네 비행기를 쏠 거냐?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "383",
+    "file": "AX_Maria_127_NATHAN.wav",
+    "before": "네이슨: 네가 타고 있는 한은, 무에르트.",
+    "after": "네이슨: 네가 타고 있다면야, 무에르트.",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_MARIA_127_NATHAN",
+        "text": "네이슨: 네가 타고 있다면야, 무에르트.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "397",
+    "file": "AX_Maria_141_MARIA.wav",
+    "before": "마리아: 도망치나 봐요. 이봐, 밴디트! 두목을 버리고 가는 거야?",
+    "after": "마리아: 도망치잖아요! 어이, 반디토! 두목을 버리고 가냐?",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_MARIA_141_MARIA",
+        "text": "마리아: 도망치잖아요! 어이,\n반디토! 두목을 버리고 가냐?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "404",
+    "file": "AX_Navajo_008_NATHAN.wav",
+    "before": "네이슨: 기다렸죠.",
+    "after": "네이슨: 기다리던 말입니다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_NAVAJO_008_NATHAN",
+        "text": "네이슨: 기다리던 말입니다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "426",
+    "file": "AX_Navajo_303_Soloho.wav",
+    "before": "솔로호: 놈들이 의식용 석상을 노리는군.",
+    "after": "솔로호: 놈들이 우리 의식용 석상을 노리네!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_NAVAJO_303_SOLOHO",
+        "text": "솔로호: 놈들이 우리 의식용 석상을 노리네!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "427",
+    "file": "AX_Navajo_304_SOLOHO.wav",
+    "before": "솔로호: 석상 하나를 잃었군.",
+    "after": "솔로호: 아, 석상을 잃었네!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_NAVAJO_304_SOLOHO",
+        "text": "솔로호: 아, 석상을 잃었네!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "429",
+    "file": "AX_Navajo_306_SOLOHO.wav",
+    "before": "솔로호: 마지막 석상만은 지켜야 하네.",
+    "after": "솔로호: 마지막 석상만은 지켜야 하네!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_NAVAJO_306_SOLOHO",
+        "text": "솔로호: 마지막 석상만은 지켜야 하네!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "430",
+    "file": "AX_Navajo_307_SOLOHO.wav",
+    "before": "솔로호: 우리 석상이 모두 파괴됐네!",
+    "after": "솔로호: 우리 석상이 다 무너졌네!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_NAVAJO_307_SOLOHO",
+        "text": "솔로호: 우리 석상이 다 무너졌네!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "434",
+    "file": "AX_Navajo_311_MARIA.wav",
+    "before": "마리아: 네이슨, 표적을 제대로 봐요! 우린 같은 편이에요!",
+    "after": "마리아: 네이슨, 자꾸 헷갈리지 좀 마요! 우린 한편이라고요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_NAVAJO_311_MARIA",
+        "text": "마리아: 네이슨, 자꾸 헷갈리지\n좀 마요! 우린 한편이라고요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "435",
+    "file": "AX_Navajo_312_BIGJOHN.wav",
+    "before": "빅 존: 베티 격추됐어.",
+    "after": "빅 존: 네이슨! 베티가 당했어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_NAVAJO_312_BIGJOHN",
+        "text": "빅 존: 네이슨! 베티가 당했어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "436",
+    "file": "AX_Navajo_313_BETTY.wav",
+    "before": "베티: 대장님, 판도라가!",
+    "after": "베티: 대장! 판도라가!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_NAVAJO_313_BETTY",
+        "text": "베티: 대장! 판도라가!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "448",
+    "file": "AX_Sc1_BountyHunt_002_DEPUTY.wav",
+    "before": "부보안관: 도와줘요! 도와줘요! 저놈들 미쳤어요!",
+    "after": "부보안관: 살려 줘요! 저놈들 미쳤어요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC1_BOUNTYHUNT_002_DEPUTY",
+        "text": "부보안관: 살려 줘요! 저놈들 미쳤어요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "451",
+    "file": "AX_Sc1_BountyHunt_006_DEPUTY.wav",
+    "before": "부보안관: 내가 아니라 자이로콥터를 쏴요!",
+    "after": "부보안관: 나 말고요! 자이로콥터를 쏴요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC1_BOUNTYHUNT_006_DEPUTY",
+        "text": "부보안관: 나 말고요! 자이로콥터를 쏴요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "456",
+    "file": "AX_Sc1_BountyHunt_011_GYROGANG.wav",
+    "before": "레드 일당: 이야! 이 열차는 꼼짝 못 하겠군!",
+    "after": "레드 일당: 야호! 열차는 여기서 끝이다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC1_BOUNTYHUNT_011_GYROGANG",
+        "text": "레드 일당: 야호! 열차는 여기서 끝이다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "474",
+    "file": "AX_Sc1_BountyHunt_045_Betty.wav",
+    "before": "베티: 젠장, 지긴 싫어요.",
+    "after": "베티: 젠장! 지는 건 질색이야!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC1_BOUNTYHUNT_045_BETTY",
+        "text": "베티: 젠장! 지는 건 질색이야!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "475",
+    "file": "AX_Sc1_BountyHunt_046_DEPUTY.wav",
+    "before": "부보안관: 자이로콥터가 내 뒤에 붙었어요!",
+    "after": "부보안관: 자이로가 날 쫓아요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC1_BOUNTYHUNT_046_DEPUTY",
+        "text": "부보안관: 자이로가 날 쫓아요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "476",
+    "file": "AX_Sc1_DefendTown_001_EYEINSKY.wav",
+    "before": "뉴스: 아이 인 더 스카이 단신입니다. 아릭소에 불안이 커지고 있습니다.",
+    "after": "뉴스: 아이 인 더 스카이 단신입니다. 아릭소에 불안이 커지고 있습니다.",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC1_DEFENDTOWN_001_EYEINSKY",
+        "text": "뉴스: 아이 인 더 스카이 단신입니다.\n아릭소에 불안이 커지고 있습니다.",
+        "offset": 2.394965986394558
+      }
+    ]
+  },
+  {
+    "id": "492",
+    "file": "AX_Sc1_DefendTown_014_DEPUTY.wav",
+    "before": "부보안관: 두 번째 무리가 접근해요!",
+    "after": "부보안관: 두 번째 무리가 와요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC1_DEFENDTOWN_014_DEPUTY",
+        "text": "부보안관: 두 번째 무리가 와요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "518",
+    "file": "AX_Sc1_DefendZep_014_ROY.wav",
+    "before": "로이: 멍청이들을 잘 묻어줬군. 북쪽 길도 끄떡없겠어.",
+    "after": "로이: 하하! 멍청이들을 잘도 묻어 줬군! 북쪽 길도 끄떡없겠어.",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC1_DEFENDZEP_014_ROY",
+        "text": "로이: 하하! 멍청이들을 잘도 묻어 줬군!\n북쪽 길도 끄떡없겠어.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "530",
+    "file": "AX_Sc1_Delivery_002_NATHAN.wav",
+    "before": "네이슨: 티타늄 광산을 찾는데요. 보안관 말론 위치를 아실 수도 있다던데요.",
+    "after": "네이슨: 티탄 광산을 찾는데요. 보안관님 말씀이 그쪽이 위치를 아실 거라던데요.",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC1_DELIVERY_002_NATHAN",
+        "text": "네이슨: 티탄 광산을 찾는데요. 보안관님\n말씀이 그쪽이 위치를 아실 거라던데요.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "534",
+    "file": "AX_Sc1_Delivery_006_GYROGANG.wav",
+    "before": "레드 일당: 보안관 신발에 붙은 찌꺼기가 왔군! 사격 개시!",
+    "after": "레드 일당: 야! 보안관 꼬붕이다! 쏴라!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC1_DELIVERY_006_GYROGANG",
+        "text": "레드 일당: 야! 보안관 꼬붕이다! 쏴라!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "552",
+    "file": "AX_Sc1_Delivery_107_NATHAN.wav",
+    "before": "네이슨: 확보!",
+    "after": "네이슨: 됐다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC1_DELIVERY_107_NATHAN",
+        "text": "네이슨: 됐다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "553",
+    "file": "AX_Sc1_Delivery_108_CARL.wav",
+    "before": "칼: 잘했어. 그 광산 소식이 좀 있어.",
+    "after": "칼: 하하! 잘했어. 그 광산 소식이 좀 있어.",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC1_DELIVERY_108_CARL",
+        "text": "칼: 하하! 잘했어. 그 광산 소식이 좀 있어.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "554",
+    "file": "AX_Sc1_Delivery_108_CARL.wav",
+    "before": "칼: 광산 길은 사촌 로이가 알아.",
+    "after": "칼: 내 사촌 로이가 가는 길을 안다더군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC1_DELIVERY_108_CARL_2",
+        "text": "칼: 내 사촌 로이가 가는 길을 안다더군!",
+        "offset": 4.36
+      }
+    ]
+  },
+  {
+    "id": "555",
+    "file": "AX_Sc1_Delivery_108_CARL.wav",
+    "before": "칼: 근처에서 수송선을 모니 잘 찾아봐. 널 기다리고 있을 거야.",
+    "after": "칼: 근처에서 수송선을 모는 친구야. 잘 찾아봐. 널 기다리고 있을 거야.",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC1_DELIVERY_108_CARL_3",
+        "text": "칼: 근처에서 수송선을 모는 친구야.\n잘 찾아봐. 널 기다리고 있을 거야.",
+        "offset": 6.62
+      }
+    ]
+  },
+  {
+    "id": "576",
+    "file": "AX_Sc1_Misc_075_GYROGANG.wav",
+    "before": "레드 일당: 꺼져, 외지인. 여긴 레드 앤드류의 구역이다.",
+    "after": "레드 일당: 꺼져, 외지인! 여긴 레드 앤드루의 구역이다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC1_MISC_075_GYROGANG",
+        "text": "레드 일당: 꺼져, 외지인!\n여긴 레드 앤드루의 구역이다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "583",
+    "file": "AX_Sc2_Train_004_TRAIN.wav",
+    "before": "기관사: 네이슨, 열차 기관사요. 트럭은 다 처리했군.",
+    "after": "기관사: 네이슨, 열차 기관사요! 트럭은 다 처리됐소!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC2_TRAIN_004_TRAIN",
+        "text": "기관사: 네이슨, 열차 기관사요!\n트럭은 다 처리됐소!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "585",
+    "file": "AX_Sc2_Train_006_TRAIN.wav",
+    "before": "기관사: 잘했어. 선로가 뚫렸어. 이제 열차를 마을까지 몰고 가자!",
+    "after": "기관사: 잘했소! 선로가 뚫렸군. 이제 마을까지 가 봅시다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC2_TRAIN_006_TRAIN",
+        "text": "기관사: 잘했소! 선로가 뚫렸군.\n이제 마을까지 가 봅시다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "592",
+    "file": "AX_Sc2_Train_014_MARIA.wav",
+    "before": "마리아: 젠장, 저 도적놈들은 포기도 안 하나? 비행기를 더 보내요!",
+    "after": "마리아: 젠장! 저 도적놈들, 포기할 줄 몰라? 비행기가 또 와요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC2_TRAIN_014_MARIA",
+        "text": "마리아: 젠장! 저 도적놈들,\n포기할 줄 몰라? 비행기가 또 와요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "609",
+    "file": "AX_Sc2_Train_034_MARIA.wav",
+    "before": "마리아: 열차가 위험해요. 저 트럭들을 마저 처리해요!",
+    "after": "마리아: 열차가 위험해요! 트럭부터 처리해요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_AX_SC2_TRAIN_034_MARIA",
+        "text": "마리아: 열차가 위험해요! 트럭부터 처리해요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "619",
+    "file": "CH_Boss_203_BETTY.wav",
+    "before": "베티: 대장, 도시를 공격하고 있어요!",
+    "after": "베티: 대장, 도시가 공격받아요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_BOSS_203_BETTY",
+        "text": "베티: 대장, 도시가 공격받아요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "620",
+    "file": "CH_Boss_204_NATHAN.wav",
+    "before": "네이슨: 테슬라 비행선을 한 대씩 골라 집중 공격해.",
+    "after": "네이슨: 테슬라 비행선을 한 대씩 노려!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_BOSS_204_NATHAN",
+        "text": "네이슨: 테슬라 비행선을 한 대씩 노려!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "622",
+    "file": "CH_Boss_206_BETTY.wav",
+    "before": "베티: 마리아, 날 엄호해 주긴 하는 거예요?",
+    "after": "베티: 마리아! 날 엄호하긴 해요?",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_BOSS_206_BETTY",
+        "text": "베티: 마리아! 날 엄호하긴 해요?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "624",
+    "file": "CH_Boss_208_BETTY.wav",
+    "before": "베티: 뭘요? 한 대도 못 격추했잖아요!",
+    "after": "베티: 뭐가요? 한 대도 못 잡았잖아요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_BOSS_208_BETTY",
+        "text": "베티: 뭐가요? 한 대도 못 잡았잖아요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "627",
+    "file": "CH_Boss_211_BETTY.wav",
+    "before": "베티: 타 버려라, 이 파시스트 돼지들아!",
+    "after": "베티: 타 버려라, 파시스트 돼지들아!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_BOSS_211_BETTY",
+        "text": "베티: 타 버려라, 파시스트 돼지들아!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "630",
+    "file": "CH_Boss_214_NATHAN.wav",
+    "before": "네이슨: 놈들 마지막 비행선!",
+    "after": "네이슨: 마지막 비행선이다!",
+    "parts": [
+      {
+        "key": "KR_CINE_CH_BOSS_214_NATHAN",
+        "text": "네이슨: 마지막 비행선이다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "632",
+    "file": "CH_Boss_300_SKULL.wav",
+    "before": "레드스컬: 큰일이다! 다이 스피네 비행선이 마키아벨리로 접근 중이다!",
+    "after": "레드스컬: 큰일이다! 다이 스피네 비행선이 마키아벨리로 온다!",
+    "parts": [
+      {
+        "key": "KR_CINE_CH_BOSS_300_SKULL",
+        "text": "레드스컬: 큰일이다! 다이 스피네\n비행선이 마키아벨리로 온다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "640",
+    "file": "CH_Boss_500_BETTY.wav",
+    "before": "베티: 네이슨, 마키아벨리가 붙잡혔어요!",
+    "after": "베티: 네이슨! 마키아벨리가 잡혔어요!",
+    "parts": [
+      {
+        "key": "KR_CINE_CH_BOSS_500_BETTY",
+        "text": "베티: 네이슨! 마키아벨리가 잡혔어요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "641",
+    "file": "CH_Boss_501_SKULL.wav",
+    "before": "레드스컬: 우릴 끌어들이고 있어!",
+    "after": "레드스컬: 우릴 끌어당긴다!",
+    "parts": [
+      {
+        "key": "KR_CINE_CH_BOSS_501_SKULL",
+        "text": "레드스컬: 우릴 끌어당긴다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "642",
+    "file": "CH_Boss_502_SKULL.wav",
+    "before": "레드스컬: 으아악!",
+    "after": "레드스컬: 으아아악!",
+    "parts": [
+      {
+        "key": "KR_CINE_CH_BOSS_502_SKULL",
+        "text": "레드스컬: 으아아악!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "643",
+    "file": "CH_Boss_600_NATHAN.wav",
+    "before": "네이슨: 빅 존, 판도라를 여기서 빼내.",
+    "after": "네이슨: 빅 존, 판도라를 빼내!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_BOSS_600_NATHAN",
+        "text": "네이슨: 빅 존, 판도라를 빼내!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "646",
+    "file": "CH_Boss_603_MARIA.wav",
+    "before": "마리아: 저 괴물 입속으로 날아 들어가겠다고? 미쳤어?",
+    "after": "마리아: 저 괴물 입속으로 들어가겠다고? 미쳤어?",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_BOSS_603_MARIA",
+        "text": "마리아: 저 괴물 입속으로\n들어가겠다고? 미쳤어?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "649",
+    "file": "CH_Boss_606_BETTY.wav",
+    "before": "베티: 대장, 빠져나왔군요! 점심거리가 된 줄 알았어요!",
+    "after": "베티: 대장! 살았네요! 잡아먹힌 줄 알았어요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_BOSS_606_BETTY",
+        "text": "베티: 대장! 살았네요! 잡아먹힌 줄 알았어요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "650",
+    "file": "CH_Boss_607_NATHAN.wav",
+    "before": "네이슨: 안에 핵심 동력 장치가 있어. 저 괴물을 쓰러뜨릴 유일한 기회야.",
+    "after": "네이슨: 안에 동력원이 있어. 저 괴물을 쓰러뜨릴 유일한 기회야!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_BOSS_607_NATHAN",
+        "text": "네이슨: 안에 동력원이 있어.\n저 괴물을 쓰러뜨릴 유일한 기회야!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "657",
+    "file": "CH_Boss_902_BIGJOHN.wav",
+    "before": "빅 존: 네이슨, 이제 다 끝났으니 4성급 호텔에 가서 우리끼리 조촐하게 축하하는 게 어때?",
+    "after": "빅 존: 이봐, 네이슨! 이제 다 끝났으니 사성급 호텔에서 우리끼리 자축하는 게 어때?",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_BOSS_902_BIGJOHN",
+        "text": "빅 존: 이봐, 네이슨! 이제 다 끝났으니\n사성급 호텔에서 우리끼리 자축하는 게 어때?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "659",
+    "file": "CH_Escape_001_NATHAN.wav",
+    "before": "네이슨: 빅 존, 나야. 문제가 생겼어.",
+    "after": "네이슨: 빅 존! 네이슨이야. 큰일 났어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_ESCAPE_001_NATHAN",
+        "text": "네이슨: 빅 존! 네이슨이야. 큰일 났어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "661",
+    "file": "CH_Escape_003_NATHAN.wav",
+    "before": "네이슨: 판도라를 빼내서 호수로 향해. 마리아, 엄호를 부탁해.",
+    "after": "네이슨: 판도라를 빼내! 호수로 가. 마리아, 엄호 부탁해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_ESCAPE_003_NATHAN",
+        "text": "네이슨: 판도라를 빼내!\n호수로 가. 마리아, 엄호 부탁해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "662",
+    "file": "CH_Escape_004_MARIA.wav",
+    "before": "마리아: 응!",
+    "after": "마리아: 맡겨!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_ESCAPE_004_MARIA",
+        "text": "마리아: 맡겨!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "664",
+    "file": "CH_Escape_006_NATHAN.wav",
+    "before": "네이슨: 미안, 브리건드를 얻어 탔어.",
+    "after": "네이슨: 미안, 브리건드에 얻어 탔어.",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_ESCAPE_006_NATHAN",
+        "text": "네이슨: 미안, 브리건드에 얻어 탔어.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "667",
+    "file": "CH_Escape_009_BIGJOHN.wav",
+    "before": "빅 존: 매복이다! 레드 스컬 비행기들이 온다!",
+    "after": "빅 존: 매복이다! 레드 스컬이 온다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_ESCAPE_009_BIGJOHN",
+        "text": "빅 존: 매복이다! 레드 스컬이 온다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "675",
+    "file": "CH_Escape_017_NATHAN.wav",
+    "before": "네이슨: 판도라가 더 좋아, 빅 존. 멀쩡히 빼내자고.",
+    "after": "네이슨: 판도라가 더 좋아, 빅 존. 멀쩡히 데려가자고, 응?",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_ESCAPE_017_NATHAN",
+        "text": "네이슨: 판도라가 더 좋아, 빅 존.\n멀쩡히 데려가자고, 응?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "682",
+    "file": "CH_Escape_024_BIGJOHN.wav",
+    "before": "빅 존: 레드 스컬이 또 온다! 이젠 비행기도 바닥나겠지? 그렇다고 말해 줘. 거짓말이라도 좋아.",
+    "after": "빅 존: 스컬이 또 온다! 이젠 비행기도 바닥나겠지? 그렇다고 해 줘. 거짓말이라도 좋아!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_ESCAPE_024_BIGJOHN",
+        "text": "빅 존: 스컬이 또 온다! 이젠 비행기도 바닥나겠지?\n그렇다고 해 줘. 거짓말이라도 좋아!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "683",
+    "file": "CH_Escape_025_NATHAN.wav",
+    "before": "네이슨: 비행기가 바닥나고 있어.",
+    "after": "네이슨: 거의 다 떨어졌어.",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_ESCAPE_025_NATHAN",
+        "text": "네이슨: 거의 다 떨어졌어.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "684",
+    "file": "CH_Escape_026_BIGJOHN.wav",
+    "before": "빅 존: 방금 거짓말한 거지?",
+    "after": "빅 존: 방금… 거짓말이지?",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_ESCAPE_026_BIGJOHN",
+        "text": "빅 존: 방금… 거짓말이지?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "688",
+    "file": "CH_Escape_032_BIGJOHN.wav",
+    "before": "빅 존: 젠장, 네이슨. 날파리가 따갑군. 2번 발전기 나갔어.",
+    "after": "빅 존: 젠장, 네이슨! 날파리들이 제법 따끔한데? 2번 발전기가 나갔어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_ESCAPE_032_BIGJOHN",
+        "text": "빅 존: 젠장, 네이슨! 날파리들이 제법\n따끔한데? 2번 발전기가 나갔어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "690",
+    "file": "CH_Escape_034_BIGJOHN.wav",
+    "before": "빅 존: 판도라에 불이 났어!",
+    "after": "빅 존: 판도라에 불이 났다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_ESCAPE_034_BIGJOHN",
+        "text": "빅 존: 판도라에 불이 났다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "691",
+    "file": "CH_Escape_035_BIGJOHN.wav",
+    "before": "빅 존: 으아아악!",
+    "after": "빅 존: 으아악!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_ESCAPE_035_BIGJOHN",
+        "text": "빅 존: 으아악!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "694",
+    "file": "CH_Rescue_Betty_001_BIGJOHN.wav",
+    "before": "빅 존: 네이슨, 월리 베거도넛라는 경찰을 찾아. 칸의 구역이니 눈에 띄지 않게 움직여.",
+    "after": "빅 존: 네이슨, 월리 베거도넛이라는 경찰을 찾아야 해. 여긴 칸의 구역이니까 눈에 띄지 않게 움직여.",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_001_BIGJOHN",
+        "text": "빅 존: 네이슨, 월리 베거도넛이라는 경찰을 찾아야 해.\n여긴 칸의 구역이니까 눈에 띄지 않게 움직여.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "695",
+    "file": "CH_Rescue_Betty_002_NATHAN.wav",
+    "before": "네이슨: 알겠어.",
+    "after": "네이슨: 알겠어, 빅 존.",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_002_NATHAN",
+        "text": "네이슨: 알겠어, 빅 존.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "696",
+    "file": "CH_Rescue_Betty_003_WALLY.wav",
+    "before": "월리: 쏘지 마! 알려 줄 정보가 있어!",
+    "after": "월리: 쏘지 마! 알려 줄 게 있어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_003_WALLY",
+        "text": "월리: 쏘지 마! 알려 줄 게 있어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "700",
+    "file": "CH_Rescue_Betty_007_WALLY.wav",
+    "before": "월리: 다들 사정이 딱하군. 칸에게 매수된 경찰들을 국장에게 고발했더니 이젠 놈들이 날 죽이려 해.",
+    "after": "월리: 다들 사정이 있지. 칸한테 돈 받은 경찰들을 국장한테 고발했더니, 이젠 놈들이 날 죽이려 들어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_007_WALLY",
+        "text": "월리: 다들 사정이 있지. 칸한테 돈 받은 경찰들을\n국장한테 고발했더니, 이젠 놈들이 날 죽이려 들어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "703",
+    "file": "CH_Rescue_Betty_010_WALLY.wav",
+    "before": "월리: 젠장, 재커리. 도와줘! 이 위기에서 구해 주면 그 여자가 어디 있는지 알려 줄게.",
+    "after": "월리: 젠장, 재커리! 좀 도와줘! 날 구해 주면 그 여자가 어디 있는지 알려 줄게!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_010_WALLY",
+        "text": "월리: 젠장, 재커리! 좀 도와줘! 날 구해\n주면 그 여자가 어디 있는지 알려 줄게!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "706",
+    "file": "CH_Rescue_Betty_015_WALLY.wav",
+    "before": "월리: 죽겠어!",
+    "after": "월리: 나 죽는다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_015_WALLY",
+        "text": "월리: 나 죽는다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "707",
+    "file": "CH_Rescue_Betty_016_BIGJOHN.wav",
+    "before": "빅 존: 그 친구는 살려 뒀어야지.",
+    "after": "빅 존: 네이슨, 그 친구는 살려 뒀어야지!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_016_BIGJOHN",
+        "text": "빅 존: 네이슨, 그 친구는 살려 뒀어야지!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "711",
+    "file": "CH_Rescue_Betty_020_NATHAN.wav",
+    "before": "네이슨: 땡큐!",
+    "after": "네이슨: 고마워!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_020_NATHAN",
+        "text": "네이슨: 고마워!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "721",
+    "file": "CH_Rescue_Betty_033_COP.wav",
+    "before": "경찰: 저기 놈이 있다!",
+    "after": "경찰: 저기 있다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_033_COP",
+        "text": "경찰: 저기 있다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "725",
+    "file": "CH_Rescue_Betty_040_BETTY.wav",
+    "before": "베티: 적들이 와요!",
+    "after": "베티: 적이 와요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_040_BETTY",
+        "text": "베티: 적이 와요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "726",
+    "file": "CH_Rescue_Betty_041_BETTY.wav",
+    "before": "베티: 그 총, 이제 써 보면 어때요?",
+    "after": "베티: 그 총, 좀 써보시죠!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_041_BETTY",
+        "text": "베티: 그 총, 좀 써보시죠!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "732",
+    "file": "CH_Rescue_Betty_047_BETTY.wav",
+    "before": "베티: 바보들. 아주 바보들이에요.",
+    "after": "베티: 멍청이들! 아주 상멍청이들이야!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_047_BETTY",
+        "text": "베티: 멍청이들! 아주 상멍청이들이야!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "736",
+    "file": "CH_Rescue_Betty_051_BETTY.wav",
+    "before": "베티: 저게 칸의 건물이었으면 좋겠네요.",
+    "after": "베티: 저게 칸의 건물이길!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_051_BETTY",
+        "text": "베티: 저게 칸의 건물이길!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "739",
+    "file": "CH_Rescue_Betty_054_BETTY.wav",
+    "before": "베티: 아슬아슬하겠는데요!",
+    "after": "베티: 아슬아슬하겠어요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_054_BETTY",
+        "text": "베티: 아슬아슬하겠어요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "741",
+    "file": "CH_Rescue_Betty_056_BETTY.wav",
+    "before": "베티: 따돌릴 수 있을지 모르겠어요.",
+    "after": "베티: 따돌릴 수 있을지 모르겠어요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_056_BETTY",
+        "text": "베티: 따돌릴 수 있을지 모르겠어요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "742",
+    "file": "CH_Rescue_Betty_057_BIGJOHN.wav",
+    "before": "빅 존: 다들 안녕! 판도라 도착. 뭘 놓쳤지?",
+    "after": "빅 존: 판도라 도착! 뭘 놓쳤나?",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_057_BIGJOHN",
+        "text": "빅 존: 판도라 도착! 뭘 놓쳤나?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "743",
+    "file": "CH_Rescue_Betty_058_BETTY.wav",
+    "before": "베티: 세기의 탈옥 정도죠! 격납고를 준비해요. 우리 집에 가요!",
+    "after": "베티: 세기의 탈옥 정도죠! 격납고 열어요, 우리 집에 가요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_058_BETTY",
+        "text": "베티: 세기의 탈옥 정도죠!\n격납고 열어요, 우리 집에 가요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "745",
+    "file": "CH_Rescue_Betty_060_BIGJOHN.wav",
+    "before": "빅 존: 어서 돌아와, 얘들아. 내가 엄호할게.",
+    "after": "빅 존: 어서 와, 얘들아! 내가 엄호할게!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_060_BIGJOHN",
+        "text": "빅 존: 어서 와, 얘들아! 내가 엄호할게!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "748",
+    "file": "CH_Rescue_Betty_072_WALLY.wav",
+    "before": "월리: 안 돼, 친구. 절대 안 돼!",
+    "after": "월리: 안 돼, 친구! 절대 안 돼!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_072_WALLY",
+        "text": "월리: 안 돼, 친구! 절대 안 돼!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "749",
+    "file": "CH_Rescue_Betty_077_SKULL.wav",
+    "before": "레드 스컬: 아무것도 못 찾으면 이 사팔뜨기 멍청이야, 배달부로 강등시켜 버릴 줄 알아!",
+    "after": "레드 스컬: 아무것도 못 찾으면, 이 사팔뜨기 멍청아! 배달부로 강등해 버릴 줄 알아!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_077_SKULL",
+        "text": "레드 스컬: 아무것도 못 찾으면, 이 사팔뜨기\n멍청아! 배달부로 강등해 버릴 줄 알아!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "758",
+    "file": "CH_Rescue_Betty_088_COP.wav",
+    "before": "경찰: 더는 못 참겠군, 친구. 넌 끝장이야.",
+    "after": "경찰: 못 참겠다! 넌 끝이야!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_088_COP",
+        "text": "경찰: 못 참겠다! 넌 끝이야!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "759",
+    "file": "CH_Rescue_Betty_089_WALLY.wav",
+    "before": "월리: 난 너 몰라! 모른다고!",
+    "after": "월리: 난 널 몰라! 모른다고!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_089_WALLY",
+        "text": "월리: 난 널 몰라! 모른다고!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "760",
+    "file": "CH_Rescue_Betty_090_FRANK.wav",
+    "before": "프랭크: 미쳤어? 저리 꺼져!",
+    "after": "프랭크: 미쳤어? 꺼져!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_090_FRANK",
+        "text": "프랭크: 미쳤어? 꺼져!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "761",
+    "file": "CH_Rescue_Betty_091_COP.wav",
+    "before": "경찰: 무슨 문제라도 있나, 시민 양반?",
+    "after": "경찰: 문제 있나, 시민?",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_RESCUE_BETTY_091_COP",
+        "text": "경찰: 문제 있나, 시민?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "776",
+    "file": "CH_Sc2_AAGun02_005_DECARLO.wav",
+    "before": "디까를로: 탈출해야겠어!",
+    "after": "디까를로: 탈출한다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_AAGUN02_005_DECARLO",
+        "text": "디까를로: 탈출한다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "780",
+    "file": "CH_Sc2_AAGun02_009_DECARLO.wav",
+    "before": "디까를로: 똑바로 조준해, 친구.",
+    "after": "디까를로: 잘 보고 쏴, 친구!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_AAGUN02_009_DECARLO",
+        "text": "디까를로: 잘 보고 쏴, 친구!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "784",
+    "file": "CH_Sc2_CabHelp_001_CABBIE.wav",
+    "before": "택시 기사: 비리 경찰들이 내 택시 회사에 삥을 뜯으러 와.",
+    "after": "택시 기사: 이봐! 부패 경찰들이 우리 택시 회사에 돈을 뜯으러 와!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_CABHELP_001_CABBIE",
+        "text": "택시 기사: 이봐! 부패 경찰들이\n우리 택시 회사에 돈을 뜯으러 와!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "786",
+    "file": "CH_Sc2_CabHelp_002_CABBIE.wav",
+    "before": "택시 기사: 내 택시들을 박살 내겠대. 지켜야 해! 조심해, 놈들이 온다!",
+    "after": "택시 기사: 택시를 다 박살 내겠대! 제발 지켜 줘! 조심해, 놈들이 온다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_CABHELP_002_CABBIE",
+        "text": "택시 기사: 택시를 다 박살 내겠대!\n제발 지켜 줘! 조심해, 놈들이 온다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "787",
+    "file": "CH_Sc2_CabHelp_003_COP.wav",
+    "before": "경찰: 이봐, 택시 기사. 보호비가 밀렸잖아.",
+    "after": "경찰: 이봐, 기사 양반! 보호비가 밀렸잖아.",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_CABHELP_003_COP",
+        "text": "경찰: 이봐, 기사 양반! 보호비가 밀렸잖아.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "788",
+    "file": "CH_Sc2_CabHelp_004_CABBIE.wav",
+    "before": "택시 기사: 장사가 잘 안됐다고.",
+    "after": "택시 기사: 장사가 안 됐단 말이야!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_CABHELP_004_CABBIE",
+        "text": "택시 기사: 장사가 안 됐단 말이야!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "789",
+    "file": "CH_Sc2_CabHelp_005_COP.wav",
+    "before": "경찰: 이제 더 안될 거야.",
+    "after": "경찰: 이제 더 심해질 거야.",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_CABHELP_005_COP",
+        "text": "경찰: 이제 더 심해질 거야.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "790",
+    "file": "CH_Sc2_CabHelp_006_COP.wav",
+    "before": "경찰: 하! 저 택시는 끝났군!",
+    "after": "경찰: 하하! 택시 한 대 날아갔군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_CABHELP_006_COP",
+        "text": "경찰: 하하! 택시 한 대 날아갔군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "793",
+    "file": "CH_Sc2_CabHelp_009_NATHAN.wav",
+    "before": "네이슨: 됐겠군.",
+    "after": "네이슨: 이제 됐겠군.",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_CABHELP_009_NATHAN",
+        "text": "네이슨: 이제 됐겠군.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "796",
+    "file": "CH_Sc2_CabHelp_012_CABBIE.wav",
+    "before": "택시 기사: 내 택시들! 난 망했어...",
+    "after": "택시 기사: 내 택시들! 난 망했어…",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_CABHELP_012_CABBIE",
+        "text": "택시 기사: 내 택시들! 난 망했어…",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "798",
+    "file": "CH_Sc2_CabHelp_014_CABBIE.wav",
+    "before": "택시 기사: 경찰이 더 몰려온다. 저놈들은 포기도 안 하나?",
+    "after": "택시 기사: 경찰이 또 와! 포기도 안 하나?",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_CABHELP_014_CABBIE",
+        "text": "택시 기사: 경찰이 또 와! 포기도 안 하나?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "815",
+    "file": "CH_Sc2_Misc_002_SKULL.wav",
+    "before": "레드 스컬: 개인 감정은 없어, 재커리. 돈이 좋을 뿐이야. 네 목이 돈이 되거든!",
+    "after": "레드 스컬: 개인감정은 없어, 재커리! 난 돈이 좋아. 네 목에 돈이 걸렸지!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_MISC_002_SKULL",
+        "text": "레드 스컬: 개인감정은 없어, 재커리!\n난 돈이 좋아. 네 목에 돈이 걸렸지!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "824",
+    "file": "CH_Sc2_Misc_102_NATHAN.wav",
+    "before": "네이슨: 됐어. 베티 거기 없어.",
+    "after": "네이슨: 됐어. 베티는 거기 없어.",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_MISC_102_NATHAN",
+        "text": "네이슨: 됐어. 베티는 거기 없어.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "827",
+    "file": "CH_Sc2_Misc_200_DECARLO.wav",
+    "before": "디까를로: 재커리, 도움이 필요하면 우릴 도와줘. 스컬이 뒤에 붙었어!",
+    "after": "디까를로: 재커리! 디까를로의 도움이 필요하면 우릴 도와줘! 스컬이 따라붙었어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_MISC_200_DECARLO",
+        "text": "디까를로: 재커리! 디까를로의 도움이\n필요하면 우릴 도와줘! 스컬이 따라붙었어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "831",
+    "file": "CH_Sc2_Misc_204_SKULL.wav",
+    "before": "레드 스컬: 끼어들 싸움이 아니야, 재커리. 빠져!",
+    "after": "레드 스컬: 네가 낄 싸움이 아냐, 재커리! 꺼져!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_MISC_204_SKULL",
+        "text": "레드 스컬: 네가 낄 싸움이 아냐, 재커리! 꺼져!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "832",
+    "file": "CH_Sc2_Misc_205_NATHAN.wav",
+    "before": "네이슨: 날 죽이려 들더니 내 싸움이 아니라고? 계산이 이상한데.",
+    "after": "네이슨: 날 죽이려 들더니, 이젠 내 싸움이 아니라고? 계산이 좀 이상한데?",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_MISC_205_NATHAN",
+        "text": "네이슨: 날 죽이려 들더니, 이젠 내 싸움이\n아니라고? 계산이 좀 이상한데?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "844",
+    "file": "CH_Sc2_Opening_007_NATHAN.wav",
+    "before": "네이슨: 빨리 찾을수록 좋아.",
+    "after": "네이슨: 빨리 찾아야 해.",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_OPENING_007_NATHAN",
+        "text": "네이슨: 빨리 찾아야 해.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "859",
+    "file": "CH_Sc2_SkullTrucks_005_DECARLO.wav",
+    "before": "디까를로: 납작하게 만들어 봐. 속이 좀 풀릴걸.",
+    "after": "디까를로: 놈들을 납작하게 눌러 봐. 하하, 속이 좀 풀릴걸?",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_SKULLTRUCKS_005_DECARLO_2",
+        "text": "디까를로: 놈들을 납작하게 눌러 봐.\n하하, 속이 좀 풀릴걸?",
+        "offset": 2.8000000000000003
+      }
+    ]
+  },
+  {
+    "id": "860",
+    "file": "CH_Sc2_SkullTrucks_006_NATHAN.wav",
+    "before": "네이슨: 거래하죠.",
+    "after": "네이슨: 거래하죠!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_SKULLTRUCKS_006_NATHAN",
+        "text": "네이슨: 거래하죠!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "861",
+    "file": "CH_Sc2_SkullTrucks_007_MARIA.wav",
+    "before": "마리아: 그 트럭들을 찾아보죠.",
+    "after": "마리아: 트럭을 찾아봐요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_SKULLTRUCKS_007_MARIA",
+        "text": "마리아: 트럭을 찾아봐요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "867",
+    "file": "CH_Sc2_SkullTrucks_013_MARIA.wav",
+    "before": "마리아: 도망쳤어요!",
+    "after": "마리아: 놓쳤어요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_SKULLTRUCKS_013_MARIA",
+        "text": "마리아: 놓쳤어요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "870",
+    "file": "CH_Sc2_SkullTrucks_016_NATHAN.wav",
+    "before": "네이슨: 땡큐!",
+    "after": "네이슨: 고마워!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_SKULLTRUCKS_016_NATHAN",
+        "text": "네이슨: 고마워!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "874",
+    "file": "CH_Sc2_Snitch_002_NATHAN.wav",
+    "before": "네이슨: 땡큐!",
+    "after": "네이슨: 고마워!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_SNITCH_002_NATHAN",
+        "text": "네이슨: 고마워!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "875",
+    "file": "CH_Sc2_Snitch_003_DECARLO.wav",
+    "before": "디까를로: 여자를 되찾으면, 겸사겸사 칸의 창고도 싹 밀어버리는 건 어때?",
+    "after": "디까를로: 참, 네 여자를 구하고 나면 우리 같이 칸의 창고를 싹 밀어 버리는 게 어때? 확실하게 말이야!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_SNITCH_003_DECARLO",
+        "text": "디까를로: 참, 네 여자를 구하고 나면 우리 같이 칸의\n창고를 싹 밀어 버리는 게 어때? 확실하게 말이야!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "890",
+    "file": "CH_Sc2_TrainRob_015_NATHAN.wav",
+    "before": "네이슨: 칸이 제 동료를 붙잡고 있어요. 어디부터 찾아야 할까요?",
+    "after": "네이슨: 저기, 칸이 내 동료를 붙잡고 있어요. 어디부터 찾아보면 될까요?",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_TRAINROB_015_NATHAN",
+        "text": "네이슨: 저기, 칸이 내 동료를 붙잡고 있어요.\n어디부터 찾아보면 될까요?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "893",
+    "file": "CH_Sc2_TrainRob_018_DECARLO.wav",
+    "before": "디까를로: 상자를 가져오랬지, 박살 내랬어?",
+    "after": "디까를로: 가져오랬지, 부수랬어?",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_SC2_TRAINROB_018_DECARLO",
+        "text": "디까를로: 가져오랬지, 부수랬어?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "900",
+    "file": "CH_Warehouse_003_DECARLO.wav",
+    "before": "디까를로 단원: 레드 스컬 순찰기들이 온다!",
+    "after": "디까를로 단원: 레드 스컬 순찰기가 온다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_003_DECARLO",
+        "text": "디까를로 단원: 레드 스컬 순찰기가 온다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "907",
+    "file": "CH_Warehouse_013_DECARLO.wav",
+    "before": "디까를로 단원: 재키가 심하게 공격받고 있어. 우리 비행선이 곧 끝장나겠어!",
+    "after": "디까를로 단원: 재키가 당하고 있어! 비행선이 위험해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_013_DECARLO",
+        "text": "디까를로 단원: 재키가 당하고 있어!\n비행선이 위험해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "909",
+    "file": "CH_Warehouse_015_DECARLO.wav",
+    "before": "디까를로 단원: 망할 레드 스컬 놈들! 재키가 당했어!",
+    "after": "디까를로 단원: 망할 스컬 놈들! 재키가 당했어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_015_DECARLO",
+        "text": "디까를로 단원: 망할 스컬 놈들! 재키가 당했어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "910",
+    "file": "CH_Warehouse_016_DECARLOZEP.wav",
+    "before": "재키: 비행선이 너무 심하게 공격받고 있어. 난 여기서 빠지겠어.",
+    "after": "재키: 이대론 못 버텨! 난 탈출한다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_016_DECARLOZEP",
+        "text": "재키: 이대론 못 버텨! 난 탈출한다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "913",
+    "file": "CH_Warehouse_019_MARIA.wav",
+    "before": "마리아: 저 화물 비행선이 도망치게 두지 마!",
+    "after": "마리아: 화물 비행선을 놓치지 마!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_019_MARIA",
+        "text": "마리아: 화물 비행선을 놓치지 마!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "917",
+    "file": "CH_Warehouse_023_BETTY.wav",
+    "before": "베티: 기차부터 처리하고 비행선을 격추해요!",
+    "after": "베티: 네이슨, 기차부터요! 그다음 비행선이에요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_023_BETTY",
+        "text": "베티: 네이슨, 기차부터요!\n그다음 비행선이에요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "928",
+    "file": "CH_Warehouse_200_BETTY.wav",
+    "before": "베티: 소용없어요, 대장. 6인치 두께의 강철판으로 덮여 있어요!",
+    "after": "베티: 소용없어요! 강철판 두께가 육 인치나 돼요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_200_BETTY",
+        "text": "베티: 소용없어요!\n강철판 두께가 육 인치나 돼요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "930",
+    "file": "CH_Warehouse_202_MARIA.wav",
+    "before": "마리아: 네이슨, 다리 교각을 파괴해!",
+    "after": "마리아: 네이슨, 저 다리! 교각을 노려!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_202_MARIA",
+        "text": "마리아: 네이슨, 저 다리! 교각을 노려!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "932",
+    "file": "CH_Warehouse_205_DECARLO.wav",
+    "before": "디까를로 단원: 함정이야! 무전으로 지원을 요청해!",
+    "after": "디까를로 단원: 함정이다! 지원을 요청해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_205_DECARLO",
+        "text": "디까를로 단원: 함정이다! 지원을 요청해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "935",
+    "file": "CH_Warehouse_209_BETTY.wav",
+    "before": "베티: 젠장, 놓쳤잖아요!",
+    "after": "베티: 젠장! 놓쳤잖아요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_209_BETTY",
+        "text": "베티: 젠장! 놓쳤잖아요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "937",
+    "file": "CH_Warehouse_401_BETTY.wav",
+    "before": "베티: 화물 비행선이 도망쳐요!",
+    "after": "베티: 화물 비행선이 달아나요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_401_BETTY",
+        "text": "베티: 화물 비행선이 달아나요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "938",
+    "file": "CH_Warehouse_404_BETTY.wav",
+    "before": "베티: 조심해요! 대형 비행선 한 대가 움직여요!",
+    "after": "베티: 조심해요! 큰 비행선이 움직여요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_404_BETTY",
+        "text": "베티: 조심해요! 큰 비행선이 움직여요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "940",
+    "file": "CH_Warehouse_408_BETTY.wav",
+    "before": "베티: 맛이 어떠냐!",
+    "after": "베티: 이 맛이 어때?",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_408_BETTY",
+        "text": "베티: 이 맛이 어때?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "941",
+    "file": "CH_Warehouse_409_MARIA.wav",
+    "before": "마리아: 하! 칸이 아주 좋아하겠는걸.",
+    "after": "마리아: 하하! 칸이 참 좋아하겠네!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_409_MARIA",
+        "text": "마리아: 하하! 칸이 참 좋아하겠네!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "942",
+    "file": "CH_Warehouse_410_MARIA.wav",
+    "before": "마리아: 놈들이 도망쳤어!",
+    "after": "마리아: 놈들을 놓쳤어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_410_MARIA",
+        "text": "마리아: 놈들을 놓쳤어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "945",
+    "file": "CH_Warehouse_500_NATHAN.wav",
+    "before": "네이슨: 수송 트럭들이 움직인다!",
+    "after": "네이슨: 수송 트럭이 움직인다!",
+    "parts": [
+      {
+        "key": "KR_CINE_CH_WAREHOUSE_500_NATHAN",
+        "text": "네이슨: 수송 트럭이 움직인다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "947",
+    "file": "CH_Warehouse_600_NATHAN.wav",
+    "before": "네이슨: 트럭들에 TNT 잔뜩!",
+    "after": "네이슨: 트럭에 티엔티가 가득해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_600_NATHAN",
+        "text": "네이슨: 트럭에 티엔티가 가득해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "948",
+    "file": "CH_Warehouse_601_BETTY.wav",
+    "before": "베티: 좋은 생각이 났어요. 칸에게 한 방 먹여 주자고요.",
+    "after": "베티: 좋은 수가 있어요! 칸한테 한 방 먹이자고요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_601_BETTY",
+        "text": "베티: 좋은 수가 있어요!\n칸한테 한 방 먹이자고요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "959",
+    "file": "CH_Warehouse_701_NATHAN.wav",
+    "before": "네이슨: 너희는 여길 정리해. 난 칸을 만나러 가겠어.",
+    "after": "네이슨: 여긴 너희한테 맡긴다. 난 칸한테 인사 좀 하고 오지.",
+    "parts": [
+      {
+        "key": "KR_CINE_CH_WAREHOUSE_701_NATHAN",
+        "text": "네이슨: 여긴 너희한테 맡긴다.\n난 칸한테 인사 좀 하고 오지.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "961",
+    "file": "CH_Warehouse_703_NATHAN.wav",
+    "before": "네이슨: 조심.",
+    "after": "네이슨: 살살…",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_703_NATHAN",
+        "text": "네이슨: 살살…",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "965",
+    "file": "CH_Warehouse_710_BETTY.wav",
+    "before": "베티: 젠장, 폭발물 부족해요!",
+    "after": "베티: 젠장! 폭발물이 모자라요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_CH_WAREHOUSE_710_BETTY",
+        "text": "베티: 젠장! 폭발물이 모자라요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "966",
+    "file": "LC_ACT_Race1_001_MATILDA.wav",
+    "before": "마틸다: 네이슨, 왕립 공군에서 복무한 유일한 여성인 내 경주 기록을 깨 볼래요?",
+    "after": "마틸다: 아, 네이슨! 왕립 공군 유일의 여성 조종사인 제 기록에 도전해 보시겠어요?",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_ACT_RACE1_001_MATILDA",
+        "text": "마틸다: 아, 네이슨! 왕립 공군 유일의 여성\n조종사인 제 기록에 도전해 보시겠어요?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "967",
+    "file": "LC_ACT_Race1_002_MATILDA.wav",
+    "before": "마틸다: 어머, 미리 경고했어야 했는데.",
+    "after": "마틸다: 어머나, 미리 귀띔해 드릴걸!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_ACT_RACE1_002_MATILDA",
+        "text": "마틸다: 어머나, 미리 귀띔해 드릴걸!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "968",
+    "file": "LC_ACT_Race1_003_REGINALD.wav",
+    "before": "레지널드: 정정당당하지 못하군.",
+    "after": "레지널드: 반칙이잖소, 여보!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_ACT_RACE1_003_REGINALD",
+        "text": "레지널드: 반칙이잖소, 여보!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "969",
+    "file": "LC_ACT_Race1_004_MATILDA.wav",
+    "before": "마틸다: 어서 서둘러 줘요. 남이 지는 모습은 보기 싫거든요.",
+    "after": "마틸다: 서둘러 줘요. 남이 지는 꼴은 못 보거든요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_ACT_RACE1_004_MATILDA",
+        "text": "마틸다: 서둘러 줘요.\n남이 지는 꼴은 못 보거든요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "970",
+    "file": "LC_ACT_Race1_005_MATILDA.wav",
+    "before": "마틸다: 네이슨, 여자한테 지셨네요. 부끄러워할 것 없어요. 왕립 공군 최고의 조종사들도 내게 졌으니까요.",
+    "after": "마틸다: 어머, 네이슨! 여자한테 지셨네요? 부끄러워 말아요. 왕립 공군 최고의 조종사들도 제게 졌는걸요.",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_ACT_RACE1_005_MATILDA",
+        "text": "마틸다: 어머, 네이슨!\n여자한테 지셨네요? 부끄러워 말아요.",
+        "offset": 0
+      },
+      {
+        "key": "KR_RADIO_LC_ACT_RACE1_005_MATILDA_R2",
+        "text": "마틸다: 왕립 공군 최고의\n조종사들도 제게 졌는걸요.",
+        "offset": 4.22
+      }
+    ]
+  },
+  {
+    "id": "973",
+    "file": "LC_ACT_Shooting1_001_REGINALD.wav",
+    "before": "레지널드: 이보게, 네이슨. 내기 한번 어떻겠나?",
+    "after": "레지널드: 이봐, 네이슨! 내기 한번 어떤가?",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_ACT_SHOOTING1_001_REGINALD",
+        "text": "레지널드: 이봐, 네이슨! 내기 한번 어떤가?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "977",
+    "file": "LC_ACT_Shooting1_004_NATHAN.wav",
+    "before": "네이슨: 하죠.",
+    "after": "네이슨: 좋아요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_ACT_SHOOTING1_004_NATHAN",
+        "text": "네이슨: 좋아요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "978",
+    "file": "LC_ACT_Shooting1_005_REGINALD.wav",
+    "before": "레지널드: 놈들이 온다! 사냥을 시작하지!",
+    "after": "레지널드: 놈들이 온다! 사냥 개시!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_ACT_SHOOTING1_005_REGINALD",
+        "text": "레지널드: 놈들이 온다! 사냥 개시!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "981",
+    "file": "LC_ACT_Shooting1_008_REGINALD.wav",
+    "before": "레지널드: 이보게, 네이슨. 우린 같은 편일세.",
+    "after": "레지널드: 이보게, 네이슨! 우린 같은 편일세!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_ACT_SHOOTING1_008_REGINALD",
+        "text": "레지널드: 이보게, 네이슨! 우린 같은 편일세!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "982",
+    "file": "LC_ACT_Shooting1_009_REGINALD.wav",
+    "before": "레지널드: 좋아, 이 무뢰한아. 네가 자초한 일이야!",
+    "after": "레지널드: 좋다, 이 무례한 놈! 네가 자초한 거다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_ACT_SHOOTING1_009_REGINALD",
+        "text": "레지널드: 좋다, 이 무례한 놈!\n네가 자초한 거다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "983",
+    "file": "LC_ACT_Shooting1_011_REGINALD.wav",
+    "before": "레지널드: 하하하! 여왕과 조국을 위해 또 승리했군!",
+    "after": "레지널드: 하하하! 여왕과 조국을 위해 또 한 번 승리했군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_ACT_SHOOTING1_011_REGINALD",
+        "text": "레지널드: 하하하!\n여왕과 조국을 위해 또 한 번 승리했군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "988",
+    "file": "LC_ACT_Shooting1_016_REGINALD.wav",
+    "before": "레지널드: 맞혔군!",
+    "after": "레지널드: 내 점수!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_ACT_SHOOTING1_016_REGINALD",
+        "text": "레지널드: 내 점수!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "989",
+    "file": "LC_ACT_Switches_001_DRHANCOCK.wav",
+    "before": "핸콕 박사: 문을 열려면 세 스위치를 정해진 조합대로 켜야 하네. 기회는 잠깐뿐일세.",
+    "after": "핸콕 박사: 네이슨, 문을 열려면 스위치 셋을 정해진 조합대로 켜야 하네. 시간이 얼마 없어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_ACT_SWITCHES_001_DRHANCOCK",
+        "text": "핸콕 박사: 네이슨, 문을 열려면 스위치 셋을\n정해진 조합대로 켜야 하네. 시간이 얼마 없어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "991",
+    "file": "LC_ACT_Switches_005_DRHANCOCK.wav",
+    "before": "핸콕 박사: 원과 사각형일세.",
+    "after": "핸콕 박사: 알았네! 원과 사각형일세!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_ACT_SWITCHES_005_DRHANCOCK",
+        "text": "핸콕 박사: 알았네! 원과 사각형일세!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "992",
+    "file": "LC_ACT_Switches_006_DRHANCOCK.wav",
+    "before": "핸콕 박사: 잘했네, 네이슨. 입구가 열렸어. 날아가서 확인해 보게.",
+    "after": "핸콕 박사: 잘했네, 네이슨! 입구가 열렸어. 날아가서 확인해 보게!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_ACT_SWITCHES_006_DRHANCOCK",
+        "text": "핸콕 박사: 잘했네, 네이슨!\n입구가 열렸어. 날아가서 확인해 보게!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "996",
+    "file": "LC_ACT_Switches_012_NATHAN.wav",
+    "before": "네이슨: 판도라로 돌아간다. 베티, 준비해. 우린 안으로 들어갈 거야.",
+    "after": "네이슨: 판도라로 돌아간다. 베티, 준비해! 진입한다.",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_ACT_SWITCHES_012_NATHAN",
+        "text": "네이슨: 판도라로 돌아간다.\n베티, 준비해! 진입한다.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "997",
+    "file": "LC_ACT_Switches_013_DRHANCOCK.wav",
+    "before": "핸콕 박사: 황금색 문양이 있는 신전을 찾아서 쏘게.",
+    "after": "핸콕 박사: 황금 문양이 있는 신전을 찾아서 쏘게!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_ACT_SWITCHES_013_DRHANCOCK",
+        "text": "핸콕 박사: 황금 문양이\n있는 신전을 찾아서 쏘게!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1003",
+    "file": "LC_Gauntlet1_010_NATHAN.WAV",
+    "before": "네이슨: 이거 흥미롭군.",
+    "after": "네이슨: 이거 재밌는데.",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET1_010_NATHAN",
+        "text": "네이슨: 이거 재밌는데.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1005",
+    "file": "LC_Gauntlet1_012_NATHAN.WAV",
+    "before": "네이슨: 별거 아녜요. 50피트 돌 진자죠.",
+    "after": "네이슨: 별거 아녜요. 오십 피트짜리 돌추죠.",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET1_012_NATHAN",
+        "text": "네이슨: 별거 아녜요. 오십 피트짜리 돌추죠.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1007",
+    "file": "LC_Gauntlet1_014_NATHAN.wav",
+    "before": "네이슨: 큰 동굴에 들어왔어요. 잃어버린 도시일지도 몰라요.",
+    "after": "네이슨: 큰 동굴에 들어왔어요. 여기가 잃어버린 도시일지도 몰라요!",
+    "parts": [
+      {
+        "key": "KR_CINE_LC_GAUNTLET1_014_NATHAN",
+        "text": "네이슨: 큰 동굴에 들어왔어요.\n여기가 잃어버린 도시일지도 몰라요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1009",
+    "file": "LC_Gauntlet1_016_NATHAN.wav",
+    "before": "네이슨: 불청객이군.",
+    "after": "네이슨: 손님이 왔군!",
+    "parts": [
+      {
+        "key": "KR_CINE_LC_GAUNTLET1_016_NATHAN",
+        "text": "네이슨: 손님이 왔군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1011",
+    "file": "LC_Gauntlet1_018_DRHANCOCK.wav",
+    "before": "핸콕 박사: 동굴 끝에 터널이 있을 걸세. 열려면 태양 원반을 다시 맞춰야 하네.",
+    "after": "핸콕 박사: 동굴 끝에 터널이 있을 걸세. 내가 태양 원반을 다시 맞춰서 문을 열어 주지.",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET1_018_DRHANCOCK",
+        "text": "핸콕 박사: 동굴 끝에 터널이 있을 걸세.\n내가 태양 원반을 다시 맞춰서 문을 열어 주지.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1014",
+    "file": "LC_Gauntlet1_021_NATHAN.wav",
+    "before": "네이슨: 말은 쉽지.",
+    "after": "네이슨: 말은 쉽지!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET1_021_NATHAN",
+        "text": "네이슨: 말은 쉽지!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1015",
+    "file": "LC_Gauntlet1_022_NATHAN.wav",
+    "before": "네이슨: 이만하면 됐군.",
+    "after": "네이슨: 이만하면 됐지!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET1_022_NATHAN",
+        "text": "네이슨: 이만하면 됐지!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1019",
+    "file": "LC_Gauntlet1_027_NATHAN.WAV",
+    "before": "네이슨: 그런 것 같아요? 하여간 학자들이란...",
+    "after": "네이슨: 그럴 것 같다고요? 하여간 학자들이란.",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET1_027_NATHAN",
+        "text": "네이슨: 그럴 것 같다고요? 하여간 학자들이란.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1020",
+    "file": "LC_Gauntlet1_028_NATHAN.wav",
+    "before": "네이슨: 쳇!",
+    "after": "네이슨: 젠장!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET1_028_NATHAN",
+        "text": "네이슨: 젠장!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1021",
+    "file": "LC_Gauntlet1_029_NATHAN.wav",
+    "before": "네이슨: 뜨거워!",
+    "after": "네이슨: 앗, 뜨거워!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET1_029_NATHAN",
+        "text": "네이슨: 앗, 뜨거워!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1022",
+    "file": "LC_Gauntlet1_030_NATHAN.WAV",
+    "before": "네이슨: 박사님, 언제 끝나요? 벽에 부딪쳐요!",
+    "after": "네이슨: 박사님, 멀었어요? 자꾸 벽에 부딪혀요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET1_030_NATHAN",
+        "text": "네이슨: 박사님, 멀었어요?\n자꾸 벽에 부딪혀요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1024",
+    "file": "LC_Gauntlet1_032_Nathan.wav",
+    "before": "네이슨: 쉽군.",
+    "after": "네이슨: 별거 없군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET1_032_NATHAN",
+        "text": "네이슨: 별거 없군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1025",
+    "file": "LC_Gauntlet1_035_NATHAN.WAV",
+    "before": "네이슨: 박사님, 연구 일지에 적어 두세요. 이 사람들은 가학적이었다고요.",
+    "after": "네이슨: 박사님, 일지에 적으세요. 여기 사람들은 괴롭히는 걸 즐겼다고요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET1_035_NATHAN",
+        "text": "네이슨: 박사님, 일지에 적으세요.\n여기 사람들은 괴롭히는 걸 즐겼다고요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1030",
+    "file": "LC_Gauntlet2_001_NATHAN.wav",
+    "before": "네이슨: 박사님, 출구가 막혔어요.",
+    "after": "네이슨: 박사님, 출구가 막혔어요!",
+    "parts": [
+      {
+        "key": "KR_CINE_LC_GAUNTLET2_001_NATHAN",
+        "text": "네이슨: 박사님, 출구가 막혔어요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1033",
+    "file": "LC_Gauntlet2_004_NATHAN.wav",
+    "before": "네이슨: 놈이 여기에 폭탄을 설치했어. 산 전체가 날아갈 거야!",
+    "after": "네이슨: 놈이 폭탄을 설치했어! 이 산이 통째로 날아갈 거야!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET2_004_NATHAN",
+        "text": "네이슨: 놈이 폭탄을 설치했어!\n이 산이 통째로 날아갈 거야!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1034",
+    "file": "LC_Gauntlet2_004_NATHAN.wav",
+    "before": "네이슨: 들어, 본 에센을 막아야 해. 그자는...",
+    "after": "네이슨: 명심해! 본 에센을 막아야 해! 그자는…",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET2_004_NATHAN_P2",
+        "text": "네이슨: 명심해! 본 에센을 막아야 해! 그자는…",
+        "offset": 3.0
+      }
+    ]
+  },
+  {
+    "id": "1035",
+    "file": "LC_Gauntlet2_005_BIGJOHN.wav",
+    "before": "빅 존: 네이슨! 판도라가 공격받고 있어! 사방에 적이야! 테슬라 비행선이 접근...",
+    "after": "빅 존: 네이슨! 판도라가 공격받고 있어! 사방이 적이야! 테슬라 비행선이…",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET2_005_BIGJOHN",
+        "text": "빅 존: 네이슨! 판도라가 공격받고 있어!\n사방이 적이야! 테슬라 비행선이…",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1036",
+    "file": "LC_Gauntlet2_006_NATHAN.wav",
+    "before": "네이슨: 빅 존! 빅 존, 들리나? 젠장!",
+    "after": "네이슨: 빅 존! 빅 존, 들려? 젠장!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET2_006_NATHAN",
+        "text": "네이슨: 빅 존! 빅 존, 들려? 젠장!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1037",
+    "file": "LC_Gauntlet2_007_NATHAN.wav",
+    "before": "네이슨: 멍청이들, 뭐 해? 상황 안 보여?",
+    "after": "네이슨: 저 멍청이들, 지금 상황이 안 보여?",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET2_007_NATHAN",
+        "text": "네이슨: 저 멍청이들, 지금 상황이 안 보여?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1038",
+    "file": "LC_Gauntlet2_008_NATHAN.wav",
+    "before": "네이슨: 저 녀석들은 포기도 안 하나? 너희도 여기서 다 죽게 될 거라고!",
+    "after": "네이슨: 저놈들 포기도 안 하나? 야! 너희도 여기서 다 죽어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET2_008_NATHAN",
+        "text": "네이슨: 저놈들 포기도 안 하나?\n야! 너희도 여기서 다 죽어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1039",
+    "file": "LC_Gauntlet2_010_NATHAN.wav",
+    "before": "네이슨: 쳇!",
+    "after": "네이슨: 젠장!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET2_010_NATHAN",
+        "text": "네이슨: 젠장!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1040",
+    "file": "LC_Gauntlet2_011_NATHAN.wav",
+    "before": "네이슨: 내보내 줘!",
+    "after": "네이슨: 꺼내 줘!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET2_011_NATHAN",
+        "text": "네이슨: 꺼내 줘!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1042",
+    "file": "LC_Gauntlet2_014_NATHAN.wav",
+    "before": "네이슨: 아찔해.",
+    "after": "네이슨: 큰일 날 뻔!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET2_014_NATHAN",
+        "text": "네이슨: 큰일 날 뻔!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1044",
+    "file": "LC_Gauntlet2_016_NATHAN.wav",
+    "before": "네이슨: 막혔어!",
+    "after": "네이슨: 막혔다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET2_016_NATHAN",
+        "text": "네이슨: 막혔다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1045",
+    "file": "LC_Gauntlet2_017_NATHAN.wav",
+    "before": "네이슨: 젠장, 반대야!",
+    "after": "네이슨: 젠장, 반대잖아!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_GAUNTLET2_017_NATHAN",
+        "text": "네이슨: 젠장, 반대잖아!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1047",
+    "file": "LC_Keys_001_DRHANCOCK.wav",
+    "before": "핸콕 박사: 좋은 소식일세, 네이슨. 원반을 해독했네. 잃어버린 도시의 입구를 열려면 먼저 열쇠 셋이 필요하네.",
+    "after": "핸콕 박사: 네이슨, 기쁜 소식일세! 원반을 해독했어. 잃어버린 도시의 문을 열려면 먼저 열쇠 세 개가 필요하네!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_KEYS_001_DRHANCOCK",
+        "text": "핸콕 박사: 네이슨, 기쁜 소식일세!\n원반을 해독했어.",
+        "offset": 0
+      },
+      {
+        "key": "KR_RADIO_LC_KEYS_001_DRHANCOCK_R2",
+        "text": "핸콕 박사: 잃어버린 도시의 문을\n열려면 먼저 열쇠 세 개가 필요하네!",
+        "offset": 3.62
+      }
+    ]
+  },
+  {
+    "id": "1049",
+    "file": "LC_Keys_003_DRHANCOCK.wav",
+    "before": "핸콕 박사: 좋아, 네이슨. 태양 원반으로 가져오게.",
+    "after": "핸콕 박사: 좋아! 이제 태양 원반으로 옮기게.",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_KEYS_003_DRHANCOCK",
+        "text": "핸콕 박사: 좋아! 이제 태양 원반으로 옮기게.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1053",
+    "file": "LC_Keys_007_BETTY.wav",
+    "before": "베티: 대장, 어서 올라와요. 다이 스피네의 전투 비행선이 빠르게 몰아치고 있어요!",
+    "after": "베티: 대장! 서둘러요! 다이 스피네 전투 비행선이 빠르게 접근해요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_KEYS_007_BETTY",
+        "text": "베티: 대장! 서둘러요! 다이 스피네\n전투 비행선이 빠르게 접근해요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1054",
+    "file": "LC_Keys_008_DRHANCOCK.wav",
+    "before": "핸콕 박사: 네이슨, 저 다이 스피네를 마저 처리하면 문을 열어 볼 수 있겠네.",
+    "after": "핸콕 박사: 네이슨, 다이 스피네를 마저 처리하면 문을 열어 볼 수 있겠네.",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_KEYS_008_DRHANCOCK",
+        "text": "핸콕 박사: 네이슨, 다이 스피네를 마저\n처리하면 문을 열어 볼 수 있겠네.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1055",
+    "file": "LC_Keys_009_DRHANCOCK.wav",
+    "before": "핸콕 박사: 좋아, 이제 잃어버린 도시의 입구를 열기 시작할 수 있겠군.",
+    "after": "핸콕 박사: 좋아! 이제 잃어버린 도시의 입구를 열어 보세!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_KEYS_009_DRHANCOCK",
+        "text": "핸콕 박사: 좋아! 이제 잃어버린\n도시의 입구를 열어 보세!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1056",
+    "file": "LC_Keys_010_BETTY.wav",
+    "before": "베티: 봐요, 신전이 움직여요.",
+    "after": "베티: 신전이 움직여요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_KEYS_010_BETTY",
+        "text": "베티: 신전이 움직여요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1057",
+    "file": "LC_Keys_011_DRHANCOCK.wav",
+    "before": "핸콕 박사: 첫 번째 잠금 장치일세. 세 개를 모두 작동시키면 문을 열 수 있을 게야.",
+    "after": "핸콕 박사: 첫 번째 잠금장치일세. 세 개를 다 작동시키면 문이 열릴 거야!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_KEYS_011_DRHANCOCK",
+        "text": "핸콕 박사: 첫 번째 잠금장치일세.\n세 개를 다 작동시키면 문이 열릴 거야!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1060",
+    "file": "LC_Sc1_ArchZep_001_BETTY.wav",
+    "before": "베티: 마리아도 이 근처 어딘가에 있겠죠. 대장, 저 앞에 무슨 유적 같은 게 보여요.",
+    "after": "베티: 그럼 마리아도 이 근처 어딘가에 있겠네요. 대장! 저 앞에요! 무슨 유적 같아요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_ARCHZEP_001_BETTY",
+        "text": "베티: 그럼 마리아도 이 근처 어딘가에 있겠네요.\n대장! 저 앞에요! 무슨 유적 같아요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1062",
+    "file": "LC_Sc1_ArchZep_003_BETTY.wav",
+    "before": "베티: 저건 다이 스피네 비행기들이에요!",
+    "after": "베티: 저건 다이 스피네 기체예요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_ARCHZEP_003_BETTY",
+        "text": "베티: 저건 다이 스피네 기체예요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1063",
+    "file": "LC_Sc1_ArchZep_004_DRHANCOCK.wav",
+    "before": "핸콕 박사: 구조 요청! 도와주게! 놈들이 날 죽이려 해!",
+    "after": "핸콕 박사: 메이데이! 도와주게! 날 죽이려 해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_ARCHZEP_004_DRHANCOCK",
+        "text": "핸콕 박사: 메이데이! 도와주게! 날 죽이려 해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1064",
+    "file": "LC_Sc1_ArchZep_005_DRHANCOCK.wav",
+    "before": "핸콕 박사: 캠프가 털렸네!",
+    "after": "핸콕 박사: 캠프를 털렸어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_ARCHZEP_005_DRHANCOCK",
+        "text": "핸콕 박사: 캠프를 털렸어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1070",
+    "file": "LC_Sc1_ArchZep_010_DRHANCOCK.wav",
+    "before": "핸콕 박사: 난 고대의 잃어버린 도시를 찾고 있네. 전설엔 태양 원반을 제단에 놓으면 입구를 알려 준다더군.",
+    "after": "핸콕 박사: 난 고대의 잃어버린 도시를 찾고 있네. 전설에 따르면 태양 원반을 제자리에, 그러니까 의식용 제단에 올려놓으면 도시의 입구를 정확히 가리킨다더군.",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_ARCHZEP_010_DRHANCOCK",
+        "text": "핸콕 박사: 난 고대의 잃어버린 도시를 찾고 있네.\n전설에 따르면 태양 원반을 제자리에,",
+        "offset": 0
+      },
+      {
+        "key": "KR_RADIO_LC_SC1_ARCHZEP_010_DRHANCOCK_R2",
+        "text": "핸콕 박사: 그러니까 의식용 제단에 올려놓으면\n도시의 입구를 정확히 가리킨다더군.",
+        "offset": 5.29
+      }
+    ]
+  },
+  {
+    "id": "1072",
+    "file": "LC_Sc1_ArchZep_012_DRHANCOCK.wav",
+    "before": "핸콕 박사: 놈들은 이미 그 도시를 찾은 것 같네. 원반을 차지하면 다른 자들의 접근을 막을 수 있지.",
+    "after": "핸콕 박사: 놈들은 이미 잃어버린 도시를 찾은 것 같네. 원반을 손에 넣으면 다른 사람은 들어갈 수가 없지.",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_ARCHZEP_012_DRHANCOCK",
+        "text": "핸콕 박사: 놈들은 이미 잃어버린 도시를 찾은 것 같네.\n원반을 손에 넣으면 다른 사람은 들어갈 수가 없지.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1079",
+    "file": "LC_Sc1_DSbase_003_BETTY.wav",
+    "before": "베티: 조심해요! 다이 스피네 비행기들이 출격해요!",
+    "after": "베티: 조심해요! 다이 스피네가 출격해요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_DSBASE_003_BETTY",
+        "text": "베티: 조심해요! 다이 스피네가 출격해요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1081",
+    "file": "LC_Sc1_DSbase_005_NATHAN.wav",
+    "before": "네이슨: 지상의 대공포 사격을 조심해.",
+    "after": "네이슨: 지상 포화 조심해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_DSBASE_005_NATHAN",
+        "text": "네이슨: 지상 포화 조심해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1090",
+    "file": "LC_Sc1_DSbase_015_BETTY.wav",
+    "before": "베티: 조심해요! 다이 스피네 비행기들이 맹렬하게 접근해요!",
+    "after": "베티: 조심해요! 다이 스피네가 빠르게 접근해요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_DSBASE_015_BETTY",
+        "text": "베티: 조심해요!\n다이 스피네가 빠르게 접근해요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1102",
+    "file": "LC_Sc1_FuelDepot_004_BETTY.wav",
+    "before": "베티: 어디 가요, 네이슨? 수리소에 쓸 상자 하나 가져가야죠.",
+    "after": "베티: 네이슨! 어디 가요? 수리소에 쓸 상자를 가져가야죠!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_FUELDEPOT_004_BETTY",
+        "text": "베티: 네이슨! 어디 가요?\n수리소에 쓸 상자를 가져가야죠!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1105",
+    "file": "LC_Sc1_FuelDepot_007_DRHANCOCK.wav",
+    "before": "핸콕 박사: 발전기라! 마침 잘됐군. 내가 설치하는 동안 물자를 더 찾아보게.",
+    "after": "핸콕 박사: 발전기군! 잘됐어! 내가 설치하는 동안 물자를 더 찾아보게!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_FUELDEPOT_007_DRHANCOCK",
+        "text": "핸콕 박사: 발전기군! 잘됐어!\n내가 설치하는 동안 물자를 더 찾아보게!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1113",
+    "file": "LC_Sc1_FuelDepot_015_BETTY.wav",
+    "before": "베티: 애 사탕 빼앗기네요.",
+    "after": "베티: 누워서 떡 먹기네요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_FUELDEPOT_015_BETTY",
+        "text": "베티: 누워서 떡 먹기네요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1119",
+    "file": "LC_Sc1_Misc_001_MATILDA.wav",
+    "before": "마틸다: 우리 비행선 부수지 마요! 우린 여기 갇혀요!",
+    "after": "마틸다: 우리 비행선은 안 돼요! 여기 갇히잖아요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_MISC_001_MATILDA",
+        "text": "마틸다: 우리 비행선은 안 돼요!\n여기 갇히잖아요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1121",
+    "file": "LC_Sc1_Stratoliner_001_REGINALD.wav",
+    "before": "레지널드: 저기, 실례합니다만 길을 잃은 것 같습니다.",
+    "after": "레지널드: 저기, 실례합니다! 길을 잃은 모양이라서요.",
+    "parts": [
+      {
+        "key": "KR_CINE_LC_SC1_STRATOLINER_001_REGINALD",
+        "text": "레지널드: 저기, 실례합니다!\n길을 잃은 모양이라서요.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1122",
+    "file": "LC_Sc1_Stratoliner_002_BETTY.wav",
+    "before": "베티: 아, 관광객이라니!",
+    "after": "베티: 하필 관광객이라니.",
+    "parts": [
+      {
+        "key": "KR_CINE_LC_SC1_STRATOLINER_002_BETTY",
+        "text": "베티: 하필 관광객이라니.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1123",
+    "file": "LC_Sc1_Stratoliner_003_REGINALD.wav",
+    "before": "레지널드: 무례하군!",
+    "after": "레지널드: 이런 무례가!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_STRATOLINER_003_REGINALD",
+        "text": "레지널드: 이런 무례가!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1128",
+    "file": "LC_Sc1_Stratoliner_008_BETTY.wav",
+    "before": "베티: 저 이빨이 문이었네요!",
+    "after": "베티: 저 이빨이 문이에요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_STRATOLINER_008_BETTY",
+        "text": "베티: 저 이빨이 문이에요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1131",
+    "file": "LC_Sc1_Stratoliner_011_MATILDA.wav",
+    "before": "마틸다: 그래요, 우릴 구해 줘요! 수고한 보상은 해 드리죠.",
+    "after": "마틸다: 네, 제발 구해 줘요! 사례는 톡톡히 할게요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_STRATOLINER_011_MATILDA",
+        "text": "마틸다: 네, 제발 구해 줘요!\n사례는 톡톡히 할게요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1132",
+    "file": "LC_Sc1_Stratoliner_012_REGINALD.wav",
+    "before": "레지널드: 훌륭하군!",
+    "after": "레지널드: 훌륭해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_STRATOLINER_012_REGINALD",
+        "text": "레지널드: 훌륭해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1133",
+    "file": "LC_Sc1_Stratoliner_013_REGINALD.wav",
+    "before": "레지널드: 거기에 차 한 잔만 곁들이면 되겠군!",
+    "after": "레지널드: 하! 여기에 차 한 잔이면 딱이군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_STRATOLINER_013_REGINALD",
+        "text": "레지널드: 하! 여기에 차 한 잔이면 딱이군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1137",
+    "file": "LC_Sc1_Stratoliner_017_REGINALD.wav",
+    "before": "레지널드: 틸디, 여긴 매력적이군. 기장에게 착륙하라 해. 캠프를 차리자고. 하마터면 오후 차 시간을 놓칠 뻔했어.",
+    "after": "레지널드: 틸디, 여기 아주 근사하군! 기장한테 착륙하라고 해. 야영하세! 하마터면 오후 티타임을 놓칠 뻔했어.",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC1_STRATOLINER_017_REGINALD",
+        "text": "레지널드: 틸디, 여기 아주 근사하군!\n기장한테 착륙하라고 해. 야영하세!",
+        "offset": 0
+      },
+      {
+        "key": "KR_RADIO_LC_SC1_STRATOLINER_017_REGINALD_R2",
+        "text": "레지널드: 하마터면 오후\n티타임을 놓칠 뻔했어.",
+        "offset": 3.67
+      }
+    ]
+  },
+  {
+    "id": "1138",
+    "file": "LC_Sc2_Misc_001_MATILDA.wav",
+    "before": "마틸다: 비행선 부수지 마요! 우린 갇혀요!",
+    "after": "마틸다: 비행선은 안 돼요! 우린 갇혀요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SC2_MISC_001_MATILDA",
+        "text": "마틸다: 비행선은 안 돼요! 우린 갇혀요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1148",
+    "file": "LC_Scouting2_003_DRHANCOCK.wav",
+    "before": "핸콕 박사: 네이슨, 서두르게!",
+    "after": "핸콕 박사: 네이슨, 제발 서둘러!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_SCOUTING2_003_DRHANCOCK",
+        "text": "핸콕 박사: 네이슨, 제발 서둘러!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1151",
+    "file": "LC_Stratoliner_001_REGINALD.wav",
+    "before": "레지널드: 그럼 우린 가 보겠네. 미개한 해적들과 어울리며 시간을 몽땅 허비할 순 없지.",
+    "after": "레지널드: 그럼 우린 이만 가겠네. 야만스러운 해적들과 어울리느라 시간을 다 허비할 순 없잖나?",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_STRATOLINER_001_REGINALD",
+        "text": "레지널드: 그럼 우린 이만 가겠네. 야만스러운\n해적들과 어울리느라 시간을 다 허비할 순 없잖나?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1152",
+    "file": "LC_Stratoliner_002_BETTY.wav",
+    "before": "베티: 네이슨, 관광객들 못 참겠어요. 털죠!",
+    "after": "베티: 네이슨, 관광객들은 지긋지긋해요. 털어 버려요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_STRATOLINER_002_BETTY",
+        "text": "베티: 네이슨, 관광객들은\n지긋지긋해요. 털어 버려요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1154",
+    "file": "LC_Stratoliner_004_BETTY.wav",
+    "before": "베티: 정말 그냥 보내 줄 거예요?",
+    "after": "베티: 네이슨, 그냥 보내 줄 거예요?",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_STRATOLINER_004_BETTY",
+        "text": "베티: 네이슨, 그냥 보내 줄 거예요?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1157",
+    "file": "LC_Stratoliner_007_REGINALD.wav",
+    "before": "레지널드: 이것도 다 모험의 일부지, 내 사랑.",
+    "after": "레지널드: 이런 게 다 모험이지, 여보!",
+    "parts": [
+      {
+        "key": "KR_RADIO_LC_STRATOLINER_007_REGINALD",
+        "text": "레지널드: 이런 게 다 모험이지, 여보!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1169",
+    "file": "Gen_BANDITDmg_!07.wav",
+    "before": "밴디트: 곤란하군.",
+    "after": "밴디트: 큰일 났어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BANDITDMG_BANG_07",
+        "text": "밴디트: 큰일 났어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1173",
+    "file": "Gen_BANDITDmg_!11.wav",
+    "before": "밴디트: 여기 좀 도와줘!",
+    "after": "밴디트: 도와줘!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BANDITDMG_BANG_11",
+        "text": "밴디트: 도와줘!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1174",
+    "file": "Gen_BANDITDmg_!12.wav",
+    "before": "밴디트: 으악!",
+    "after": "밴디트: 저 녀석 혼 좀 내주자!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BANDITDMG_BANG_12",
+        "text": "밴디트: 저 녀석 혼 좀 내주자!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1175",
+    "file": "Gen_BANDITDmg_!13.wav",
+    "before": "밴디트: 거기 있어?",
+    "after": "밴디트: 도와줘!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BANDITDMG_BANG_13",
+        "text": "밴디트: 도와줘!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1178",
+    "file": "Gen_BANDITDmg_!16.wav",
+    "before": "밴디트: 연습 좀 해 볼까!",
+    "after": "밴디트: 저놈을 끝장내 주지!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BANDITDMG_BANG_16",
+        "text": "밴디트: 저놈을 끝장내 주지!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1180",
+    "file": "Gen_BANDITDmg_!18.wav",
+    "before": "밴디트: 입 다물고 도와줘!",
+    "after": "밴디트: 입 닥쳐! 도와달라고!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BANDITDMG_BANG_18",
+        "text": "밴디트: 입 닥쳐! 도와달라고!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1183",
+    "file": "Gen_BANDITDmg_!21.wav",
+    "before": "밴디트: 으악!",
+    "after": "밴디트: 저 멍청이, 끝장내자!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BANDITDMG_BANG_21",
+        "text": "밴디트: 저 멍청이, 끝장내자!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1187",
+    "file": "Gen_BANDITDmg_!25.wav",
+    "before": "밴디트: 공격받는다.",
+    "after": "밴디트: 공격받는다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BANDITDMG_BANG_25",
+        "text": "밴디트: 공격받는다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1188",
+    "file": "Gen_BANDITDmg_!26.wav",
+    "before": "밴디트: 이런! 저놈 40밀리포가 매서운데!",
+    "after": "밴디트: 큰일이야! 저놈 화력이 엄청나!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BANDITDMG_BANG_26",
+        "text": "밴디트: 큰일이야! 저놈 화력이 엄청나!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1193",
+    "file": "Gen_BANDITDown_!01.wav",
+    "before": "밴디트: 하!",
+    "after": "밴디트: 아아악!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BANDITDOWN_BANG_01",
+        "text": "밴디트: 아아악!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1194",
+    "file": "Gen_BANDITDown_!02.wav",
+    "before": "밴디트: 아악!",
+    "after": "밴디트: 아아악!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BANDITDOWN_BANG_02",
+        "text": "밴디트: 아아악!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1197",
+    "file": "Gen_BANDITDown_!05.wav",
+    "before": "밴디트: 망할 악마 같으니!",
+    "after": "밴디트: 이 악마 같은 놈!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BANDITDOWN_BANG_05",
+        "text": "밴디트: 이 악마 같은 놈!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1202",
+    "file": "Gen_BANDITDown_!10.wav",
+    "before": "밴디트: 젖었네!",
+    "after": "밴디트: 쫄딱 젖었네!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BANDITDOWN_BANG_10",
+        "text": "밴디트: 쫄딱 젖었네!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1218",
+    "file": "Gen_BANDITDown_!26.wav",
+    "before": "밴디트: 놈들한테 내가 보냈다고 전해!",
+    "after": "밴디트: 내려가거든 내가 보냈다고 전해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BANDITDOWN_BANG_26",
+        "text": "밴디트: 내려가거든 내가 보냈다고 전해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1222",
+    "file": "Gen_BANDITDown_!30.wav",
+    "before": "밴디트: 일찍도 추락하는군, 얼간아.",
+    "after": "밴디트: 이런, 벌써 낙엽 신세냐?",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BANDITDOWN_BANG_30",
+        "text": "밴디트: 이런, 벌써 낙엽 신세냐?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1250",
+    "file": "Gen_BETTYBad_!00.wav",
+    "before": "베티: 두들겨 맞고 있어요!",
+    "after": "베티: 저 당하고 있어요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BETTYBAD_BANG_00",
+        "text": "베티: 저 당하고 있어요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1252",
+    "file": "Gen_BETTYBad_!02.wav",
+    "before": "베티: 위험해요, 대장. 지원해 줘요!",
+    "after": "베티: 대장! 큰일 났어요! 도와줘요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BETTYBAD_BANG_02",
+        "text": "베티: 대장! 큰일 났어요! 도와줘요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1254",
+    "file": "Gen_BETTYDmg_!01.wav",
+    "before": "베티: 같은 편이에요!",
+    "after": "베티: 같은 편이잖아요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_BETTYDMG_BANG_01",
+        "text": "베티: 같은 편이잖아요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1272",
+    "file": "Gen_CAJUNDmg_!02.wav",
+    "before": "케이준: 우후!",
+    "after": "케이준: 우후! 뜨거운데!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDMG_BANG_02",
+        "text": "케이준: 우후! 뜨거운데!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1275",
+    "file": "Gen_CAJUNDmg_!05.wav",
+    "before": "케이준: 도움이 필요해!",
+    "after": "케이준: 지원 바란다, 오버!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDMG_BANG_05",
+        "text": "케이준: 지원 바란다, 오버!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1277",
+    "file": "Gen_CAJUNDmg_!07.wav",
+    "before": "케이준: 신나게 놀아 보자고!",
+    "after": "케이준: 이야! 신나게 놀아 보자고!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDMG_BANG_07",
+        "text": "케이준: 이야! 신나게 놀아 보자고!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1281",
+    "file": "Gen_CAJUNDmg_!11.wav",
+    "before": "케이준: 날 저주했군!",
+    "after": "케이준: 젠장, 저주에 걸렸나 봐!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDMG_BANG_11",
+        "text": "케이준: 젠장, 저주에 걸렸나 봐!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1287",
+    "file": "Gen_CAJUNDmg_!17.wav",
+    "before": "케이준: 다들 어디야? 나 박살 나고 있어!",
+    "after": "케이준: 다들 어디야! 나 죽겠어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDMG_BANG_17",
+        "text": "케이준: 다들 어디야! 나 죽겠어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1288",
+    "file": "Gen_CAJUNDmg_!18.wav",
+    "before": "케이준: 도와줘, 오버!",
+    "after": "케이준: 도와줘! 나 죽겠어! 오버!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDMG_BANG_18",
+        "text": "케이준: 도와줘! 나 죽겠어! 오버!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1289",
+    "file": "Gen_CAJUNDmg_!19.wav",
+    "before": "케이준: 정말 도움이 필요해!",
+    "after": "케이준: 얘들아, 좀 도와줘! 이놈들이 날 몰아붙여!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDMG_BANG_19",
+        "text": "케이준: 얘들아, 좀 도와줘!\n이놈들이 날 몰아붙여!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1291",
+    "file": "Gen_CAJUNDmg_!21.wav",
+    "before": "케이준: 저 포, 카옌 고추처럼 화끈해!",
+    "after": "케이준: 이야! 저놈, 카옌 고추보다 화끈하잖아!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDMG_BANG_21",
+        "text": "케이준: 이야! 저놈, 카옌 고추보다 화끈하잖아!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1293",
+    "file": "Gen_CAJUNDmg_!23.wav",
+    "before": "케이준: 제법 따끔하군!",
+    "after": "케이준: 아이고! 저놈 제법 따끔한데!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDMG_BANG_23",
+        "text": "케이준: 아이고! 저놈 제법 따끔한데!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1298",
+    "file": "Gen_CAJUNDmg_!28.wav",
+    "before": "케이준: 지금 도움이 필요해!",
+    "after": "케이준: 좀 도와줘! 당장!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDMG_BANG_28",
+        "text": "케이준: 좀 도와줘! 당장!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1300",
+    "file": "Gen_CAJUNDmg_!30.wav",
+    "before": "케이준: 젠장!",
+    "after": "케이준: 젠장! 얘들아, 저놈 좀 잡아!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDMG_BANG_30",
+        "text": "케이준: 젠장! 얘들아, 저놈 좀 잡아!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1303",
+    "file": "Gen_CAJUNDown_!02.wav",
+    "before": "케이준: 잘 있어라!",
+    "after": "케이준: 잘 있어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDOWN_BANG_02",
+        "text": "케이준: 잘 있어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1304",
+    "file": "Gen_CAJUNDown_!03.wav",
+    "before": "케이준: 좋았어!",
+    "after": "케이준: 으아악!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDOWN_BANG_03",
+        "text": "케이준: 으아악!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1305",
+    "file": "Gen_CAJUNDown_!04.wav",
+    "before": "케이준: 하!",
+    "after": "케이준: 젠장!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDOWN_BANG_04",
+        "text": "케이준: 젠장!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1308",
+    "file": "Gen_CAJUNDown_!07.wav",
+    "before": "케이준: 하!",
+    "after": "케이준: 망했다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDOWN_BANG_07",
+        "text": "케이준: 망했다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1309",
+    "file": "Gen_CAJUNDown_!08.wav",
+    "before": "케이준: 빙고!",
+    "after": "케이준: 끝장이야!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDOWN_BANG_08",
+        "text": "케이준: 끝장이야!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1314",
+    "file": "Gen_CAJUNDown_!13.wav",
+    "before": "케이준: 젖었네!",
+    "after": "케이준: 흠뻑 젖었네!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDOWN_BANG_13",
+        "text": "케이준: 흠뻑 젖었네!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1316",
+    "file": "Gen_CAJUNDown_!15.wav",
+    "before": "케이준: 머리 싸움인데, 넌 맨몸이군.",
+    "after": "케이준: 머리 싸움인데 넌 빈손이군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDOWN_BANG_15",
+        "text": "케이준: 머리 싸움인데 넌 빈손이군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1330",
+    "file": "Gen_CAJUNDown_!29.wav",
+    "before": "케이준: 놈들한테 내가 보냈다고 전해!",
+    "after": "케이준: 아래 친구들한테 내가 보냈다고 해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDOWN_BANG_29",
+        "text": "케이준: 아래 친구들한테 내가 보냈다고 해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1334",
+    "file": "Gen_CAJUNDown_!33.wav",
+    "before": "케이준: 일찍 추락했군, 얼간아.",
+    "after": "케이준: 얼씨구! 벌써 낙엽 신세야?",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CAJUNDOWN_BANG_33",
+        "text": "케이준: 얼씨구! 벌써 낙엽 신세야?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1364",
+    "file": "Gen_CIVILIAN2Dmg_!05.wav",
+    "before": "민간인: 조니의 부하라면 내일 돈을 갚겠다고 전해.",
+    "after": "민간인: 조니가 보냈어? 내일 갚는다고 전해 줘!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIAN2DMG_BANG_05",
+        "text": "민간인: 조니가 보냈어?\n내일 갚는다고 전해 줘!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1381",
+    "file": "Gen_CIVILIAN2Dmg_!22.wav",
+    "before": "민간인: 난 아무 말도 안 했어, 정말이야!",
+    "after": "민간인: 도적들한텐 아무 말도 안 했어! 진짜야!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIAN2DMG_BANG_22",
+        "text": "민간인: 도적들한텐 아무 말도 안 했어! 진짜야!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1383",
+    "file": "Gen_CIVILIAN2Dmg_!24.wav",
+    "before": "민간인: 쏘지 마! 경고하는데, 난 높은 곳에 아는 사람이 있어!",
+    "after": "민간인: 그만 쏴! 경고하는데, 나도 윗선에 아는 사람이 있다고!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIAN2DMG_BANG_24",
+        "text": "민간인: 그만 쏴! 경고하는데,\n나도 윗선에 아는 사람이 있다고!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1387",
+    "file": "Gen_CIVILIAN2Dmg_!28.wav",
+    "before": "민간인: 조심해, 해적! 난 엘 무에르트 일을 해!",
+    "after": "민간인: 조심해! 난 엘 무에르트 밑에서 일해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIAN2DMG_BANG_28",
+        "text": "민간인: 조심해! 난 엘 무에르트 밑에서 일해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1394",
+    "file": "Gen_CIVILIAN2Dmg_!35.wav",
+    "before": "민간인: 그 여자 문제라면, 아직도 미안할 생각 없다고 전해!",
+    "after": "민간인: 이봐! 폴라 때문에 이러는 거면, 아직도 미안할 생각 없다고 전해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIAN2DMG_BANG_35",
+        "text": "민간인: 이봐! 폴라 때문에 이러는 거면,\n아직도 미안할 생각 없다고 전해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1397",
+    "file": "Gen_CIVILIAN2Down_!01.wav",
+    "before": "민간인: 으아아악!",
+    "after": "민간인: 아아악!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIAN2DOWN_BANG_01",
+        "text": "민간인: 아아악!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1402",
+    "file": "Gen_CIVILIAN2Down_!06.wav",
+    "before": "민간인: 마누라한테 뭐라 설명하지?",
+    "after": "민간인: 집사람한테 뭐라 하지?",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIAN2DOWN_BANG_06",
+        "text": "민간인: 집사람한테 뭐라 하지?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1407",
+    "file": "Gen_CIVILIAN2Down_!11.wav",
+    "before": "민간인: 이런!",
+    "after": "민간인: 이런 세상에?",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIAN2DOWN_BANG_11",
+        "text": "민간인: 이런 세상에?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1415",
+    "file": "Gen_CIVILIAN3Dmg_!06.wav",
+    "before": "민간인: 놔둬! 해친 적 없어!",
+    "after": "민간인: 난 아무 짓도 안 했어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIAN3DMG_BANG_06",
+        "text": "민간인: 난 아무 짓도 안 했어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1419",
+    "file": "Gen_CIVILIAN3Dmg_!10.wav",
+    "before": "민간인: 난 별거 아냐. 내버려 둬!",
+    "after": "민간인: 난 별거 아냐! 내버려 둬!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIAN3DMG_BANG_10",
+        "text": "민간인: 난 별거 아냐! 내버려 둬!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1433",
+    "file": "Gen_CIVILIAN3Dmg_!24.wav",
+    "before": "민간인: 쏘지 마! 경고하는데, 난 높은 곳에 아는 사람이 있어!",
+    "after": "민간인: 그만 쏴! 나도 고위층에 아는 사람이 있어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIAN3DMG_BANG_24",
+        "text": "민간인: 그만 쏴!\n나도 고위층에 아는 사람이 있어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1444",
+    "file": "Gen_CIVILIAN3Dmg_!35.wav",
+    "before": "민간인: 그 여자 문제라면, 아직도 미안할 생각 없다고 전해!",
+    "after": "민간인: 그 망할 폴라 때문이라면 아직도 미안하지 않다고 전해 줘!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIAN3DMG_BANG_35",
+        "text": "민간인: 그 망할 폴라 때문이라면\n아직도 미안하지 않다고 전해 줘!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1447",
+    "file": "Gen_CIVILIAN3Down_!01.wav",
+    "before": "민간인: 아악!",
+    "after": "민간인: 아으윽!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIAN3DOWN_BANG_01",
+        "text": "민간인: 아으윽!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1452",
+    "file": "Gen_CIVILIAN3Down_!06.wav",
+    "before": "민간인: 이걸 마누라한테 뭐라고 설명하지?",
+    "after": "민간인: 이걸 집사람한테 뭐라고 하지?",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIAN3DOWN_BANG_06",
+        "text": "민간인: 이걸 집사람한테 뭐라고 하지?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1455",
+    "file": "Gen_CIVILIAN3Down_!09.wav",
+    "before": "민간인: 으, 오늘 왜 이래.",
+    "after": "민간인: 아, 왜 이래 정말!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIAN3DOWN_BANG_09",
+        "text": "민간인: 아, 왜 이래 정말!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1476",
+    "file": "Gen_CIVILIANDmg_!17.wav",
+    "before": "민간인: 그만둬! 안 그러면 헐리우드군을 부르겠어!",
+    "after": "민간인: 그만해! 헐리우드군을 부르겠어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIANDMG_BANG_17",
+        "text": "민간인: 그만해! 헐리우드군을 부르겠어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1479",
+    "file": "Gen_CIVILIANDmg_!20.wav",
+    "before": "민간인: 이 일은 헐리우드군에 알릴 거야!",
+    "after": "민간인: 헐리우드군에 신고할 거야!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIANDMG_BANG_20",
+        "text": "민간인: 헐리우드군에 신고할 거야!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1483",
+    "file": "Gen_CIVILIANDmg_!24.wav",
+    "before": "민간인: 쏘지 마! 경고하는데, 난 높은 곳에 아는 사람이 있어!",
+    "after": "민간인: 그만 쏴! 나도 높으신 분들 좀 안다고!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIANDMG_BANG_24",
+        "text": "민간인: 그만 쏴! 나도 높으신 분들 좀 안다고!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1488",
+    "file": "Gen_CIVILIANDmg_!29.wav",
+    "before": "민간인: 네이슨 재커리! 케이준엔 말 안 했어, 맹세해!",
+    "after": "민간인: 재커리? 케이준한텐 아무 말도 안 했어! 진짜야!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIANDMG_BANG_29",
+        "text": "민간인: 재커리? 케이준한텐\n아무 말도 안 했어! 진짜야!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1494",
+    "file": "Gen_CIVILIANDmg_!35.wav",
+    "before": "민간인: 그 여자 문제라면, 난 미안할 생각 없다고 전해!",
+    "after": "민간인: 이봐, 그 여자 폴라 때문이면 난 아직도 안 미안하다고 해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIANDMG_BANG_35",
+        "text": "민간인: 이봐, 그 여자 폴라 때문이면\n난 아직도 안 미안하다고 해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1497",
+    "file": "Gen_CIVILIANDown_!01.wav",
+    "before": "민간인: 으아아악!",
+    "after": "민간인: 으악!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIANDOWN_BANG_01",
+        "text": "민간인: 으악!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1502",
+    "file": "Gen_CIVILIANDown_!06.wav",
+    "before": "민간인: 이걸 마누라한테 뭐라고 설명하지?",
+    "after": "민간인: 집엔 뭐라고 설명하지?",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIANDOWN_BANG_06",
+        "text": "민간인: 집엔 뭐라고 설명하지?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1508",
+    "file": "Gen_CIVILIANDown_!12.wav",
+    "before": "민간인: 좋아, 아주 좋아.",
+    "after": "민간인: 좋아, 아주 잘됐네!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_CIVILIANDOWN_BANG_12",
+        "text": "민간인: 좋아, 아주 잘됐네!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1509",
+    "file": "Gen_COPDmg_!00.wav",
+    "before": "경찰: 지원 바란다. 이상.",
+    "after": "경찰: 지원 바란다, 오버!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_COPDMG_BANG_00",
+        "text": "경찰: 지원 바란다, 오버!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1513",
+    "file": "Gen_COPDmg_!04.wav",
+    "before": "경찰: 놈이 붙었다. 지원 바란다! 이상!",
+    "after": "경찰: 적이 붙었다! 지원 바란다, 오버!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_COPDMG_BANG_04",
+        "text": "경찰: 적이 붙었다! 지원 바란다, 오버!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1520",
+    "file": "Gen_COPDmg_!11.wav",
+    "before": "경찰: 조심해! 이 범죄자는 장난이 아니야!",
+    "after": "경찰: 조심해! 저놈 보통내기가 아냐!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_COPDMG_BANG_11",
+        "text": "경찰: 조심해! 저놈 보통내기가 아냐!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1526",
+    "file": "Gen_COPDmg_!17.wav",
+    "before": "경찰: 내가 밀리고 있어! 도와줘!",
+    "after": "경찰: 벌집이 되겠어! 도와줘!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_COPDMG_BANG_17",
+        "text": "경찰: 벌집이 되겠어! 도와줘!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1527",
+    "file": "Gen_COPDmg_!18.wav",
+    "before": "경찰: 지원해 줘! 놈한테 벌집이 되겠어!",
+    "after": "경찰: 얘들아, 도와줘! 나 죽겠어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_COPDMG_BANG_18",
+        "text": "경찰: 얘들아, 도와줘! 나 죽겠어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1533",
+    "file": "Gen_COPDmg_!24.wav",
+    "before": "경찰: 조심해! 놈의 총이 불을 뿜는다!",
+    "after": "경찰: 조심해! 놈의 화력이 엄청나!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_COPDMG_BANG_24",
+        "text": "경찰: 조심해! 놈의 화력이 엄청나!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1535",
+    "file": "Gen_COPDmg_!26.wav",
+    "before": "경찰: 즉시 지원 바란다!",
+    "after": "경찰: 지원 바란다! 당장!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_COPDMG_BANG_26",
+        "text": "경찰: 지원 바란다! 당장!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1537",
+    "file": "Gen_COPDmg_!28.wav",
+    "before": "경찰: 젠장! 장난 그만하고 저놈을 잡아!",
+    "after": "경찰: 젠장! 그만들 놀고 저놈을 잡아!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_COPDMG_BANG_28",
+        "text": "경찰: 젠장! 그만들 놀고 저놈을 잡아!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1539",
+    "file": "Gen_COPDmg_!30.wav",
+    "before": "경찰: 붙어, 얘들아! 저놈에게 수갑을 채우자!",
+    "after": "경찰: 얘들아, 붙어! 저놈한테 수갑을 채워 주자!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_COPDMG_BANG_30",
+        "text": "경찰: 얘들아, 붙어!\n저놈한테 수갑을 채워 주자!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1543",
+    "file": "Gen_COPDown_!03.wav",
+    "before": "경찰: 으아악!",
+    "after": "경찰: 아악!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_COPDOWN_BANG_03",
+        "text": "경찰: 아악!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1546",
+    "file": "Gen_COPDown_!06.wav",
+    "before": "경찰: 으윽!",
+    "after": "경찰: 으아악!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_COPDOWN_BANG_06",
+        "text": "경찰: 으아악!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1552",
+    "file": "Gen_DECARLODmg_!04.wav",
+    "before": "디까를로: 놈이 붙었어. 지원해!",
+    "after": "디까를로: 뒤에 붙었어! 도와줘!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_DECARLODMG_BANG_04",
+        "text": "디까를로: 뒤에 붙었어! 도와줘!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1555",
+    "file": "Gen_DECARLODmg_!07.wav",
+    "before": "디까를로: 곤란하군.",
+    "after": "디까를로: 아, 큰일 났다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_DECARLODMG_BANG_07",
+        "text": "디까를로: 아, 큰일 났다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1556",
+    "file": "Gen_DECARLODmg_!08.wav",
+    "before": "디까를로: 저놈을 날려 버려!",
+    "after": "디까를로: 저놈을 보석상 거리까지 날려 버려!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_DECARLODMG_BANG_08",
+        "text": "디까를로: 저놈을 보석상 거리까지 날려 버려!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1559",
+    "file": "Gen_DECARLODmg_!11.wav",
+    "before": "디까를로: 어이, 나 좀 도와줘!",
+    "after": "디까를로: 야! 나 좀 살려 줘!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_DECARLODMG_BANG_11",
+        "text": "디까를로: 야! 나 좀 살려 줘!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1564",
+    "file": "Gen_DECARLODmg_!16.wav",
+    "before": "디까를로: 얘들아, 놈을 강에 처박아 버리자!",
+    "after": "디까를로: 얘들아! 저놈을 강에 처박아!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_DECARLODMG_BANG_16",
+        "text": "디까를로: 얘들아! 저놈을 강에 처박아!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1566",
+    "file": "Gen_DECARLODmg_!18.wav",
+    "before": "디까를로: 총알 세례를 받고 있어! 도와줘!",
+    "after": "디까를로: 나 벌집 되겠어! 도와줘!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_DECARLODMG_BANG_18",
+        "text": "디까를로: 나 벌집 되겠어! 도와줘!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1567",
+    "file": "Gen_DECARLODmg_!19.wav",
+    "before": "디까를로: 붙어! 놈이 날 갈겨!",
+    "after": "디까를로: 얘들아 도와줘! 저놈이 날 잡겠어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_DECARLODMG_BANG_19",
+        "text": "디까를로: 얘들아 도와줘! 저놈이 날 잡겠어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1576",
+    "file": "Gen_DECARLODmg_!28.wav",
+    "before": "디까를로: 구해 줘!",
+    "after": "디까를로: 살려줘!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_DECARLODMG_BANG_28",
+        "text": "디까를로: 살려줘!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1579",
+    "file": "Gen_DECARLODmg_!31.wav",
+    "before": "디까를로: 얘들아, 저놈을 멀리 날려 버리자!",
+    "after": "디까를로: 얘들아, 저놈을 식스 코너스까지 날려버리자!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_DECARLODMG_BANG_31",
+        "text": "디까를로: 얘들아, 저놈을\n식스 코너스까지 날려버리자!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1581",
+    "file": "Gen_DECARLODown_!01.wav",
+    "before": "디까를로: 으아악!",
+    "after": "디까를로: 아아악!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_DECARLODOWN_BANG_01",
+        "text": "디까를로: 아아악!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1584",
+    "file": "Gen_DECARLODown_!03.wav",
+    "before": "디까를로: 그래!",
+    "after": "디까를로: 으아악!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_DECARLODOWN_BANG_03",
+        "text": "디까를로: 으아악!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1593",
+    "file": "Gen_DECARLODown_!12.wav",
+    "before": "디까를로: 머리 싸움인데, 넌 맨몸이군.",
+    "after": "디까를로: 머리 싸움인데 넌 빈손이군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_DECARLODOWN_BANG_12",
+        "text": "디까를로: 머리 싸움인데 넌 빈손이군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1602",
+    "file": "Gen_DECARLODown_!21.wav",
+    "before": "디까를로: 또 쩔쩔매는군.",
+    "after": "디까를로: 또 한 놈 쩔쩔매는군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_DECARLODOWN_BANG_21",
+        "text": "디까를로: 또 한 놈 쩔쩔매는군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1607",
+    "file": "Gen_DECARLODown_!26.wav",
+    "before": "디까를로: 놈들한테 내가 보냈다고 전해!",
+    "after": "디까를로: 밑에 가면 내가 보냈다고 전해라!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_DECARLODOWN_BANG_26",
+        "text": "디까를로: 밑에 가면 내가 보냈다고 전해라!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1608",
+    "file": "Gen_DECARLODown_!27.wav",
+    "before": "디까를로: 추락해!",
+    "after": "디까를로: 잘 가라!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_DECARLODOWN_BANG_27",
+        "text": "디까를로: 잘 가라!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1609",
+    "file": "Gen_DECARLODown_!28.wav",
+    "before": "디까를로: 낙하산 줄 당겨, 풋내기. 오늘은 끝!",
+    "after": "디까를로: 낙하산 펴! 오늘은 끝이야!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_DECARLODOWN_BANG_28",
+        "text": "디까를로: 낙하산 펴! 오늘은 끝이야!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1611",
+    "file": "Gen_DECARLODown_!30.wav",
+    "before": "디까를로: 이 얼간이는 가을도 되기 전에 떨어지는군.",
+    "after": "디까를로: 낙엽처럼 떨어지네, 얼간이!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_DECARLODOWN_BANG_30",
+        "text": "디까를로: 낙엽처럼 떨어지네, 얼간이!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1637",
+    "file": "Gen_Militia_002.wav",
+    "before": "헐리우드군: 주목하라. 씨헤이븐 영공을 어지럽히고 있다. 우린 네 비행기를 압수할 권한이 있다.",
+    "after": "헐리우드군: 주목하라. 씨헤이븐 영공을 침범했다. 우리에겐 너희 비행기를 압수할 권한이 있다.",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIA_002",
+        "text": "헐리우드군: 주목하라. 씨헤이븐 영공을 침범했다.\n우리에겐 너희 비행기를 압수할 권한이 있다.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1644",
+    "file": "Gen_MILITIADmg_!03.wav",
+    "before": "헐리우드군: 이 녀석 좀 떼어 줘, 친구.",
+    "after": "헐리우드군: 저놈 좀 떼어 줘!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADMG_BANG_03",
+        "text": "헐리우드군: 저놈 좀 떼어 줘!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1654",
+    "file": "Gen_MILITIADmg_!15.wav",
+    "before": "헐리우드군: 따돌릴 수가 없어!",
+    "after": "헐리우드군: 떨어지질 않아!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADMG_BANG_15",
+        "text": "헐리우드군: 떨어지질 않아!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1655",
+    "file": "Gen_MILITIADmg_!16.wav",
+    "before": "헐리우드군: 거칠게 모는 녀석이군. 실수할 때를 노려!",
+    "after": "헐리우드군: 난폭한 놈이다! 실수할 때를 노려!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADMG_BANG_16",
+        "text": "헐리우드군: 난폭한 놈이다! 실수할 때를 노려!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1656",
+    "file": "Gen_MILITIADmg_!17.wav",
+    "before": "헐리우드군: 여기서 벌집이 되겠어! 도와줘!",
+    "after": "헐리우드군: 벌집이 되겠어! 도와줘!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADMG_BANG_17",
+        "text": "헐리우드군: 벌집이 되겠어! 도와줘!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1657",
+    "file": "Gen_MILITIADmg_!18.wav",
+    "before": "헐리우드군: 끼어들어, 얘들아! 놈이 날 박살 내고 있어!",
+    "after": "헐리우드군: 빨리 와! 나 죽겠어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADMG_BANG_18",
+        "text": "헐리우드군: 빨리 와! 나 죽겠어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1665",
+    "file": "Gen_MILITIADmg_!26.wav",
+    "before": "헐리우드군: 당장 지원이 필요해!",
+    "after": "헐리우드군: 지원 바란다! 당장!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADMG_BANG_26",
+        "text": "헐리우드군: 지원 바란다! 당장!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1667",
+    "file": "Gen_MILITIADmg_!28.wav",
+    "before": "헐리우드군: 젠장, 춤은 그만 추고 저놈에게 달라붙어!",
+    "after": "헐리우드군: 젠장! 장난은 그만하고 놈을 잡아!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADMG_BANG_28",
+        "text": "헐리우드군: 젠장! 장난은 그만하고 놈을 잡아!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1670",
+    "file": "Gen_MILITIADmg_!8.wav",
+    "before": "헐리우드군: 놈한테 여유를 너무 주고 있어.",
+    "after": "헐리우드군: 틈을 너무 줬어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADMG_BANG_8",
+        "text": "헐리우드군: 틈을 너무 줬어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1671",
+    "file": "Gen_MILITIADown_!00.wav",
+    "before": "헐리우드군: 탈출해야겠어!",
+    "after": "헐리우드군: 탈출한다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADOWN_BANG_00",
+        "text": "헐리우드군: 탈출한다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1674",
+    "file": "Gen_MILITIADown_!03.wav",
+    "before": "헐리우드군: 으아아악!",
+    "after": "헐리우드군: 으아악!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADOWN_BANG_03",
+        "text": "헐리우드군: 으아악!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1676",
+    "file": "Gen_MILITIADown_!05.wav",
+    "before": "헐리우드군: 구조 요청!",
+    "after": "헐리우드군: 메이데이!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADOWN_BANG_05",
+        "text": "헐리우드군: 메이데이!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1678",
+    "file": "Gen_MILITIADown_!07.wav",
+    "before": "헐리우드군: 끔찍해! 끔찍하다고!",
+    "after": "헐리우드군: 끔찍해! 너무 끔찍해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADOWN_BANG_07",
+        "text": "헐리우드군: 끔찍해! 너무 끔찍해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1683",
+    "file": "Gen_MILITIADown_!12.wav",
+    "before": "헐리우드군: 젖었네!",
+    "after": "헐리우드군: 쫄딱 젖었군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADOWN_BANG_12",
+        "text": "헐리우드군: 쫄딱 젖었군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1694",
+    "file": "Gen_MILITIADown_!23.wav",
+    "before": "헐리우드군: 머리가 안 돌아가는 조종사가 또 하나 있군.",
+    "after": "헐리우드군: 또 한 놈이 쩔쩔매는군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADOWN_BANG_23",
+        "text": "헐리우드군: 또 한 놈이 쩔쩔매는군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1698",
+    "file": "Gen_MILITIADown_!27.wav",
+    "before": "헐리우드군: 넌 낙하산 신세로군.",
+    "after": "헐리우드군: 낙하산 신세로군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADOWN_BANG_27",
+        "text": "헐리우드군: 낙하산 신세로군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1699",
+    "file": "Gen_MILITIADown_!28.wav",
+    "before": "헐리우드군: 놈들한테 내가 보냈다고 전해!",
+    "after": "헐리우드군: 내려가면 내가 보냈다고 해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADOWN_BANG_28",
+        "text": "헐리우드군: 내려가면 내가 보냈다고 해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1703",
+    "file": "Gen_MILITIADown_!32.wav",
+    "before": "헐리우드군: 이 얼간이는 가을도 되기 전에 떨어지는군.",
+    "after": "헐리우드군: 가을도 되기 전에 낙엽 신세군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADOWN_BANG_32",
+        "text": "헐리우드군: 가을도 되기 전에 낙엽 신세군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1715",
+    "file": "Gen_MILITIADown_!44.wav",
+    "before": "헐리우드군: 저 격납고 장식품을 제자리로 돌려보냈군.",
+    "after": "헐리우드군: 격납고 장식품은 제자리로!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_MILITIADOWN_BANG_44",
+        "text": "헐리우드군: 격납고 장식품은 제자리로!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1730",
+    "file": "Gen_NATHAN_FlatSpin03.wav",
+    "before": "네이슨: 어어, 문제가 생겼어.",
+    "after": "네이슨: 이런, 문제가 생겼군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHAN_FLATSPIN03",
+        "text": "네이슨: 이런, 문제가 생겼군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1731",
+    "file": "Gen_NATHAN_FlatSpin04.wav",
+    "before": "네이슨: 이 비행기, 버틸 수는 있는 건가?",
+    "after": "네이슨: 이 비행기, 버틸 수는 있나?",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHAN_FLATSPIN04",
+        "text": "네이슨: 이 비행기, 버틸 수는 있나?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1737",
+    "file": "Gen_NATHANDmg_!03.wav",
+    "before": "네이슨: 안 좋아. 아주 안 좋아.",
+    "after": "네이슨: 안 좋아. 이거 아주 안 좋은데!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHANDMG_BANG_03",
+        "text": "네이슨: 안 좋아. 이거 아주 안 좋은데!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1741",
+    "file": "Gen_NATHANDmg_!07.wav",
+    "before": "네이슨: 아직도 날아?",
+    "after": "네이슨: 이게 아직도 날아?",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHANDMG_BANG_07",
+        "text": "네이슨: 이게 아직도 날아?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1743",
+    "file": "Gen_NATHANDmg_!09.wav",
+    "before": "네이슨: 빨리 기체 수리해야겠어.",
+    "after": "네이슨: 이런, 얼른 기체를 손봐야겠어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHANDMG_BANG_09",
+        "text": "네이슨: 이런, 얼른 기체를 손봐야겠어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1744",
+    "file": "Gen_NATHANDmg_!10.wav",
+    "before": "네이슨: 젠장, 기체가 위태로운데.",
+    "after": "네이슨: 젠장! 기체가 휘청거려!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHANDMG_BANG_10",
+        "text": "네이슨: 젠장! 기체가 휘청거려!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1748",
+    "file": "Gen_NATHANWin_!02.wav",
+    "before": "네이슨: 조종사도 실수는 하지만 넌 너무했어.",
+    "after": "네이슨: 실수야 누구나 하지. 넌 좀 심했지만!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHANWIN_BANG_02",
+        "text": "네이슨: 실수야 누구나 하지. 넌 좀 심했지만!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1752",
+    "file": "Gen_NATHANWin_!06.wav",
+    "before": "네이슨: 머리 싸움인데, 넌 맨몸이군.",
+    "after": "네이슨: 여긴 두뇌 싸움인데, 넌 빈손이군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHANWIN_BANG_06",
+        "text": "네이슨: 여긴 두뇌 싸움인데, 넌 빈손이군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1754",
+    "file": "Gen_NATHANWin_!08.wav",
+    "before": "네이슨: 다음엔 조종석에 오르기 전에 잘 생각해.",
+    "after": "네이슨: 다음엔 조종석에 앉기 전에 두 번 생각해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHANWIN_BANG_08",
+        "text": "네이슨: 다음엔 조종석에\n앉기 전에 두 번 생각해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1759",
+    "file": "Gen_NATHANWin_!13.wav",
+    "before": "네이슨: 명중!",
+    "after": "네이슨: 잡았다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHANWIN_BANG_13",
+        "text": "네이슨: 잡았다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1766",
+    "file": "Gen_NATHANWin_!20.wav",
+    "before": "네이슨: 내려가거든 네이슨 재커리가 보냈다고 해.",
+    "after": "네이슨: 내려가면 네이슨 재커리가 보냈다고 해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHANWIN_BANG_20",
+        "text": "네이슨: 내려가면 네이슨\n재커리가 보냈다고 해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1768",
+    "file": "Gen_NATHANWin_!22.wav",
+    "before": "네이슨: 낙하산 펴, 풋내기. 오늘 비행은 끝이야.",
+    "after": "네이슨: 낙하산 펴, 풋내기! 오늘은 끝이야.",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHANWIN_BANG_22",
+        "text": "네이슨: 낙하산 펴, 풋내기! 오늘은 끝이야.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1770",
+    "file": "Gen_NATHANWin_!24.wav",
+    "before": "네이슨: 일찍 추락하네, 얼간아.",
+    "after": "네이슨: 벌써 낙엽 신세냐?",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHANWIN_BANG_24",
+        "text": "네이슨: 벌써 낙엽 신세냐?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1772",
+    "file": "Gen_NATHANWin_!26.wav",
+    "before": "네이슨: 흙 맛 봐라!",
+    "after": "네이슨: 한 방 먹어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHANWIN_BANG_26",
+        "text": "네이슨: 한 방 먹어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1776",
+    "file": "Gen_NATHANWin_!30.wav",
+    "before": "네이슨: 새 비행기 구해 와. 다음에 또 붙자.",
+    "after": "네이슨: 새 비행기 구해 와. 또 붙자고!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHANWIN_BANG_30",
+        "text": "네이슨: 새 비행기 구해 와. 또 붙자고!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1782",
+    "file": "Gen_NATHANWin_!36.wav",
+    "before": "네이슨: 저 정비소 단골을 다시 격납고로 보냈군.",
+    "after": "네이슨: 격납고 장식품은 제자리로!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHANWIN_BANG_36",
+        "text": "네이슨: 격납고 장식품은 제자리로!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1788",
+    "file": "Gen_NATHANWin_!42.wav",
+    "before": "네이슨: 내 구름에서 비켜.",
+    "after": "네이슨: 내 하늘에서 꺼져!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHANWIN_BANG_42",
+        "text": "네이슨: 내 하늘에서 꺼져!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1791",
+    "file": "Gen_NATHANWin_!45.wav",
+    "before": "네이슨: 내려가면서 껌이나 씹어. 귀 안 먹먹하게.",
+    "after": "네이슨: 내려가면서 껌 씹어! 귀 안 먹먹하게.",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_NATHANWIN_BANG_45",
+        "text": "네이슨: 내려가면서 껌 씹어! 귀 안 먹먹하게.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1798",
+    "file": "Gen_SKULLDmg_!03.wav",
+    "before": "레드스컬: 이 자식 좀 떼어 줘!",
+    "after": "레드스컬: 이놈 좀 떼어 줘!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_SKULLDMG_BANG_03",
+        "text": "레드스컬: 이놈 좀 떼어 줘!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1805",
+    "file": "Gen_SKULLDmg_!10.wav",
+    "before": "레드스컬: 곤란해졌군.",
+    "after": "레드스컬: 큰일 났어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_SKULLDMG_BANG_10",
+        "text": "레드스컬: 큰일 났어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1813",
+    "file": "Gen_SKULLDmg_!18.wav",
+    "before": "레드스컬: 총알 세례를 받고 있어! 도와줘!",
+    "after": "레드스컬: 벌집이 되겠어! 도와줘!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_SKULLDMG_BANG_18",
+        "text": "레드스컬: 벌집이 되겠어! 도와줘!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1814",
+    "file": "Gen_SKULLDmg_!19.wav",
+    "before": "레드스컬: 붙어! 놈이 날 갈겨!",
+    "after": "레드스컬: 다들 도와줘! 저놈한테 죽겠어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_SKULLDMG_BANG_19",
+        "text": "레드스컬: 다들 도와줘! 저놈한테 죽겠어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1819",
+    "file": "Gen_SKULLDmg_!24.wav",
+    "before": "레드스컬: 얘들아, 우리가 유리해. 몰아붙여!",
+    "after": "레드스컬: 기회다! 몰아붙여!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_SKULLDMG_BANG_24",
+        "text": "레드스컬: 기회다! 몰아붙여!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1823",
+    "file": "Gen_SKULLDmg_!28.wav",
+    "before": "레드스컬: 구해 줘!",
+    "after": "레드스컬: 살려 줘!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_SKULLDMG_BANG_28",
+        "text": "레드스컬: 살려 줘!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1828",
+    "file": "Gen_SKULLDown_!01.wav",
+    "before": "레드스컬: 으악!",
+    "after": "레드스컬: 아악!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_SKULLDOWN_BANG_01",
+        "text": "레드스컬: 아악!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1837",
+    "file": "Gen_SKULLDown_!10.wav",
+    "before": "레드스컬: 젖었네!",
+    "after": "레드스컬: 홀딱 젖었군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_SKULLDOWN_BANG_10",
+        "text": "레드스컬: 홀딱 젖었군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1839",
+    "file": "Gen_SKULLDown_!12.wav",
+    "before": "레드스컬: 머리 싸움인데, 넌 맨몸이군.",
+    "after": "레드스컬: 두뇌 싸움에 빈손으로 왔군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_SKULLDOWN_BANG_12",
+        "text": "레드스컬: 두뇌 싸움에 빈손으로 왔군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1844",
+    "file": "Gen_SKULLDown_!17.wav",
+    "before": "레드스컬: 하, 풋내기.",
+    "after": "레드스컬: 풋내기!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_SKULLDOWN_BANG_17",
+        "text": "레드스컬: 풋내기!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1848",
+    "file": "Gen_SKULLDown_!21.wav",
+    "before": "레드스컬: 머리가 안 돌아가는 조종사가 또 하나 있군.",
+    "after": "레드스컬: 또 한 놈이 쩔쩔매는군!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_SKULLDOWN_BANG_21",
+        "text": "레드스컬: 또 한 놈이 쩔쩔매는군!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1853",
+    "file": "Gen_SKULLDown_!26.wav",
+    "before": "레드스컬: 놈들한테 내가 보냈다고 전해!",
+    "after": "레드스컬: 아래 놈들한테 내가 보냈다고 전해!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_SKULLDOWN_BANG_26",
+        "text": "레드스컬: 아래 놈들한테 내가 보냈다고 전해!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1854",
+    "file": "Gen_SKULLDown_!27.wav",
+    "before": "레드스컬: 추락해!",
+    "after": "레드스컬: 잘 가라!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_SKULLDOWN_BANG_27",
+        "text": "레드스컬: 잘 가라!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1857",
+    "file": "Gen_SKULLDown_!30.wav",
+    "before": "레드스컬: 일찍 추락했군, 얼간아.",
+    "after": "레드스컬: 벌써 낙엽 신세냐?",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_SKULLDOWN_BANG_30",
+        "text": "레드스컬: 벌써 낙엽 신세냐?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1877",
+    "file": "Gen_SKULLDown_!50.wav",
+    "before": "레드스컬: 황소 건드리면 뿔에 받히지.",
+    "after": "레드스컬: 황소를 건드리면 뿔에 받히지!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_SKULLDOWN_BANG_50",
+        "text": "레드스컬: 황소를 건드리면 뿔에 받히지!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1878",
+    "file": "Gen_SKULLDown_!51.wav",
+    "before": "레드스컬: 내려가면서 껌이나 씹어. 귀가 먹먹해지는 걸 막아 줄 테니.",
+    "after": "레드스컬: 내려가며 껌이나 씹어. 귀 먹먹할라!",
+    "parts": [
+      {
+        "key": "KR_RADIO_GEN_SKULLDOWN_BANG_51",
+        "text": "레드스컬: 내려가며 껌이나 씹어. 귀 먹먹할라!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1882",
+    "file": "Starker_Sturm_003_NATHAN.wav",
+    "before": "네이슨: 칸, 들리나? 포춘헌터스가 합류한다. 상황을 알려 줘.",
+    "after": "네이슨: 칸! 들리나? 포춘 헌터스다. 상황을 알려 줘!",
+    "parts": [
+      {
+        "key": "KR_CINE_STARKER_STURM_003_NATHAN",
+        "text": "네이슨: 칸! 들리나?\n포춘 헌터스다. 상황을 알려 줘!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1883",
+    "file": "Starker_Sturm_004_KAHN.wav",
+    "before": "칸: 곤란해졌어, 네이슨. 놈들이 우리 항공 지원을 뚫었어.",
+    "after": "칸: 큰일 났어, 네이슨! 놈들이 우리 항공대를 뚫었어!",
+    "parts": [
+      {
+        "key": "KR_CINE_STARKER_STURM_004_KAHN",
+        "text": "칸: 큰일 났어, 네이슨!\n놈들이 우리 항공대를 뚫었어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1886",
+    "file": "Starker_Sturm_006_Nathan.wav",
+    "before": "네이슨: 베티, 놈들을 막아. 빅 존, 판도라로 공중 지원해.",
+    "after": "네이슨: 베티, 놈들을 막아! 빅 존, 판도라로 우릴 엄호해 줘!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_006_NATHAN",
+        "text": "네이슨: 베티, 놈들을 막아!\n빅 존, 판도라로 우릴 엄호해 줘!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1887",
+    "file": "Starker_Sturm_007_BigJohn.wav",
+    "before": "빅 존: 알았다.",
+    "after": "빅 존: 알았다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_007_BIGJOHN",
+        "text": "빅 존: 알았다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1890",
+    "file": "Starker_Sturm_010_Nathan.wav",
+    "before": "네이슨: 베티는 전투기를 맡아. 빅 존, 칸, 비행선부터 처리하자.",
+    "after": "네이슨: 베티, 전투기를 맡아 줘! 빅 존, 칸! 우린 비행선부터 처리한다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_010_NATHAN",
+        "text": "네이슨: 베티, 전투기를 맡아 줘!\n빅 존, 칸! 우린 비행선부터 처리한다!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1891",
+    "file": "Starker_Sturm_011_Skull.wav",
+    "before": "레드 스컬: 으아악!",
+    "after": "레드 스컬: 으아아악!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_011_SKULL",
+        "text": "레드 스컬: 으아아악!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1892",
+    "file": "Starker_Sturm_012_Kahn.wav",
+    "before": "칸: 부하들이 다 당했어.",
+    "after": "칸: 마지막 부하까지 잃었군.",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_012_KAHN",
+        "text": "칸: 마지막 부하까지 잃었군.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1898",
+    "file": "Starker_Sturm_018_BigJohn.wav",
+    "before": "빅 존: 판도라가 위험하다. 선내에 불이 났어!",
+    "after": "빅 존: 판도라가 위험하다! 불이 났어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_018_BIGJOHN",
+        "text": "빅 존: 판도라가 위험하다! 불이 났어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1900",
+    "file": "Starker_Sturm_100_Kahn.wav",
+    "before": "칸: 네이슨, 존슨 타워 옆을 봐. 저게 대체 뭐지?",
+    "after": "칸: 네이슨! 존슨 타워 옆을 봐! 저게 대체 뭐지?",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_100_KAHN",
+        "text": "칸: 네이슨! 존슨 타워 옆을 봐!\n저게 대체 뭐지?",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1902",
+    "file": "Starker_Sturm_200_Kahn.wav",
+    "before": "칸: 놈이 건물을 부수고 있어!",
+    "after": "칸: 건물들이 박살 나고 있어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_200_KAHN",
+        "text": "칸: 건물들이 박살 나고 있어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1904",
+    "file": "Starker_Sturm_203_Betty.wav",
+    "before": "베티: 해치웠어요!",
+    "after": "베티: 해냈어요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_203_BETTY",
+        "text": "베티: 해냈어요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1905",
+    "file": "Starker_Sturm_300_VONESSEN.wav",
+    "before": "본 에센: 이것 봐라!",
+    "after": "본 에센: 하! 이거 봐라!",
+    "parts": [
+      {
+        "key": "KR_CINE_STARKER_STURM_300_VONESSEN",
+        "text": "본 에센: 하! 이거 봐라!",
+        "offset": 1.8800000000000012
+      }
+    ]
+  },
+  {
+    "id": "1906",
+    "file": "Starker_Sturm_300_VONESSEN.wav",
+    "before": "본 에센: 시카고를 구하겠다고 레드스컬과 포춘헌터스가 손을 잡았군!",
+    "after": "본 에센: 시카고를 구하려고 레드 스컬과 포춘 헌터스가 손잡다니!",
+    "parts": [
+      {
+        "key": "KR_CINE_STARKER_STURM_300_VONESSEN_2",
+        "text": "본 에센: 시카고를 구하려고\n레드 스컬과 포춘 헌터스가 손잡다니!",
+        "offset": 3.6
+      }
+    ]
+  },
+  {
+    "id": "1907",
+    "file": "Starker_Sturm_300_VONESSEN.wav",
+    "before": "본 에센: 그 필사적인 발버둥, 재밌었다만,",
+    "after": "본 에센: 필사적인 발버둥은 잘 봤다만,",
+    "parts": [
+      {
+        "key": "KR_CINE_STARKER_STURM_300_VONESSEN_3",
+        "text": "본 에센: 필사적인 발버둥은 잘 봤다만,",
+        "offset": 8.1
+      }
+    ]
+  },
+  {
+    "id": "1908",
+    "file": "Starker_Sturm_300_VONESSEN.wav",
+    "before": "본 에센: 안됐지만 진짜 폭풍은 이제 시작이다!",
+    "after": "본 에센: 안됐지만, 진짜 폭풍은… 이제 시작이다!",
+    "parts": [
+      {
+        "key": "KR_CINE_STARKER_STURM_300_VONESSEN_4",
+        "text": "본 에센: 안됐지만, 진짜\n폭풍은… 이제 시작이다!",
+        "offset": 11.3
+      }
+    ]
+  },
+  {
+    "id": "1910",
+    "file": "Starker_Sturm_401_Nathan.wav",
+    "before": "네이슨: 아니, 더 심해. 5등급 토네이도야.",
+    "after": "네이슨: 더 심해! 5등급 토네이도야!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_401_NATHAN",
+        "text": "네이슨: 더 심해! 5등급 토네이도야!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1912",
+    "file": "Starker_Sturm_403_Vonessen.wav",
+    "before": "본 에센: 하하하하!",
+    "after": "본 에센: 으하하하하하!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_403_VONESSEN",
+        "text": "본 에센: 으하하하하하!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1913",
+    "file": "Starker_Sturm_403_Vonessen.wav",
+    "before": "본 에센: 관찰력이 대단하군, 칸.",
+    "after": "본 에센: 눈썰미도 좋군, 칸!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_403_VONESSEN_2",
+        "text": "본 에센: 눈썰미도 좋군, 칸!",
+        "offset": 2.3
+      }
+    ]
+  },
+  {
+    "id": "1914",
+    "file": "Starker_Sturm_403_Vonessen.wav",
+    "before": "본 에센: 도시를 지배할 수도 있었는데.",
+    "after": "본 에센: 도시를 다스릴 수도 있었는데!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_403_VONESSEN_3",
+        "text": "본 에센: 도시를 다스릴 수도 있었는데!",
+        "offset": 4.72
+      }
+    ]
+  },
+  {
+    "id": "1915",
+    "file": "Starker_Sturm_403_Vonessen.wav",
+    "before": "본 에센: 이제 다른 놈들처럼 죽게 되겠지.",
+    "after": "본 에센: 이젠 너도 놈들처럼 죽는 거다!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_403_VONESSEN_4",
+        "text": "본 에센: 이젠 너도 놈들처럼 죽는 거다!",
+        "offset": 6.62
+      }
+    ]
+  },
+  {
+    "id": "1916",
+    "file": "Starker_Sturm_404_Vonessen.wav",
+    "before": "본 에센: J2 제1편대, 접근하라!",
+    "after": "본 에센: J2 1편대, 접근하라!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_404_VONESSEN",
+        "text": "본 에센: J2 1편대, 접근하라!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1920",
+    "file": "Starker_Sturm_407_Nathan.wav",
+    "before": "네이슨: 파괴하자.",
+    "after": "네이슨: 끝장내자!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_407_NATHAN",
+        "text": "네이슨: 끝장내자!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1923",
+    "file": "Starker_Sturm_410_Kahn.wav",
+    "before": "칸: 놈이 시청을 무너뜨렸어!",
+    "after": "칸: 시청마저 무너졌어!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_410_KAHN",
+        "text": "칸: 시청마저 무너졌어!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1926",
+    "file": "Starker_Sturm_413_Kahn.wav",
+    "before": "칸: 서둘러, 네이슨! 놈이 시카고 은행 타워를 노리고 있어.",
+    "after": "칸: 서둘러, 네이슨! 놈이 시카고 은행 타워를 노려!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_413_KAHN",
+        "text": "칸: 서둘러, 네이슨!\n놈이 시카고 은행 타워를 노려!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1927",
+    "file": "Starker_Sturm_413_Kahn.wav",
+    "before": "칸: 저게 무너지면 ISA 경제 전체가 무너진다고!",
+    "after": "칸: 저게 무너지면 산업 연합의 경제도 끝장이야!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_413_KAHN_2",
+        "text": "칸: 저게 무너지면 산업\n연합의 경제도 끝장이야!",
+        "offset": 3.04
+      }
+    ]
+  },
+  {
+    "id": "1929",
+    "file": "Starker_Sturm_415_Nathan.wav",
+    "before": "네이슨: 발전기가 네 개 남았어. 계속 공격하자.",
+    "after": "네이슨: 발전기 네 개 남았다! 계속 가자!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_415_NATHAN",
+        "text": "네이슨: 발전기 네 개 남았다! 계속 가자!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1933",
+    "file": "Starker_Sturm_421_Betty.wav",
+    "before": "베티: 대장님, 저걸 지나 입구 하나로 들어가야 해요.",
+    "after": "베티: 대장, 저 톱날을 지나서 구멍 하나로 들어가야 해요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_421_BETTY",
+        "text": "베티: 대장, 저 톱날을 지나서\n구멍 하나로 들어가야 해요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1938",
+    "file": "Starker_Sturm_425_Nathan.wav",
+    "before": "네이슨: 팬이 너무 빨라. 전원을 끊을 방법을 찾아야겠어.",
+    "after": "네이슨: 팬이 너무 빨라! 전원을 끊을 방법을 찾아야 해.",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_425_NATHAN",
+        "text": "네이슨: 팬이 너무 빨라!\n전원을 끊을 방법을 찾아야 해.",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1940",
+    "file": "Starker_Sturm_427_Betty.wav",
+    "before": "베티: 대장님, 터빈이 오작동해요! 거기서 나와요!",
+    "after": "베티: 대장! 터빈이 고장 났어요! 빨리 나와요!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_427_BETTY",
+        "text": "베티: 대장! 터빈이 고장 났어요! 빨리 나와요!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1942",
+    "file": "Starker_Sturm_501_Kahn.wav",
+    "before": "칸: 지금이야, 네이슨. 저 구멍으로 들어가 끝장을 내!",
+    "after": "칸: 지금이야, 네이슨! 저 구멍으로 뛰어들어 끝장을 내!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_501_KAHN",
+        "text": "칸: 지금이야, 네이슨!\n저 구멍으로 뛰어들어 끝장을 내!",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "1943",
+    "file": "Starker_Sturm_502_VonEssen.wav",
+    "before": "본 에센: 스타커 스텀에 화재 발생! 전원 C 갑판으로!",
+    "after": "본 에센: 스타커 스텀에 불이 났다! 전원 C 갑판으로!",
+    "parts": [
+      {
+        "key": "KR_RADIO_STARKER_STURM_502_VONESSEN",
+        "text": "본 에센: 스타커 스텀에 불이 났다!\n전원 C 갑판으로!",
+        "offset": 0
+      }
+    ]
+  }
+]

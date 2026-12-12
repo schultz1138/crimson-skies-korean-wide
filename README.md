@@ -1,11 +1,15 @@
 # Crimson Skies 한국어·와이드스크린 패치
 
+**[1.0 RC1 다운로드](https://github.com/schultz1138/crimson-skies-korean-wide/releases/tag/v1.0.0-rc.1)** · Windows 게임 **2612.708.1100.0** · [설치와 복구](unified/remaster/README.md) · [소스 빌드](docs/RC1.ko.md)
+
+무전과 컷신의 더빙·자막을 개선하고 4K·4x MSAA에서 첫 로딩 중 종료되던 문제를 보정했습니다. 미서명 시험판입니다. 이전 패치가 있으면 해당 버전의 설치기로 원본을 복구한 뒤 설치하세요.
+
 **Crimson Skies: High Road to Revenge**를 한국어 자막·AI 한국어 더빙과 와이드스크린으로 즐기는 비공식 팬 패치입니다.
 Windows PC에 게임을 별도로 설치하고 **게임 빌드에 맞는 패치**를 선택하세요.
 
 | 설치된 게임 빌드 | 다운로드 | 설치·업데이트·복구 안내 |
 | --- | --- | --- |
-| **2612.708.1100.0** | **[0.14.2 Alpha 1](https://github.com/schultz1138/crimson-skies-korean-wide/releases/tag/v0.14.2-alpha.1)** | **[2612 안내](unified/README.2612.ko.md)** |
+| **2612.708.1100.0** | **[1.0 RC1](https://github.com/schultz1138/crimson-skies-korean-wide/releases/tag/v1.0.0-rc.1)** | **[RC1 안내](unified/remaster/README.md)** |
 | **2611.323.502.0** | **[0.14.1 Beta 1](https://github.com/schultz1138/crimson-skies-korean-wide/releases/tag/v0.14.1-beta.1)** | **[2611 안내](unified/README.2611.ko.md)** |
 | **2608.3123.1.0** | [0.14.0 Beta 2](https://github.com/schultz1138/crimson-skies-korean-wide/releases/tag/v0.14.0-beta.2) | [2608 안내](unified/README.md) |
 
@@ -44,7 +48,7 @@ Windows PC에 게임을 별도로 설치하고 **게임 빌드에 맞는 패치*
 
 ## 설치·변경·복구 안내
 
-- [2612 설치·복구 및 소스 빌드](unified/README.2612.ko.md)
+- [2612 설치·복구 및 소스 빌드](docs/RC1.ko.md)
 - [2611 다운로드부터 첫 실행·옵션 변경·복구까지](unified/README.2611.ko.md)
 - [2608 다운로드부터 첫 실행까지](unified/README.md)
 - [기존 패치에서 Beta 2로 옮기기](unified/README.md#기존-패치를-사용하고-있다면)
@@ -53,7 +57,9 @@ Windows PC에 게임을 별도로 설치하고 **게임 빌드에 맞는 패치*
 
 ## 2612 호환 버전과 검증 범위
 
-0.14.2 Alpha 1은 **2612.708.1100.0**에서 기존 한글화·더빙·자막과 와이드스크린을 사용할 수 있게 합니다. 전체 구성의 설치·복구와 4K·4x MSAA 설정으로 첫 튜토리얼 비행 화면까지 확인했습니다. 2612에서의 실제 무전·더빙 청취, 전투 HUD 및 전 캠페인 검수는 진행 중입니다. [2612 검증 기록](unified/verification-2612-alpha1.json)
+한 PC에서 Alpha 4 설치기로 원본을 복구하고 RC1 전체 기능을 설치했습니다. 첫 실행에서 기존 프로필로 튜토리얼 비행 화면까지 한 번에 진입했습니다. 렌더링은 3840×2160·4x MSAA, 화면 출력은 1920×1080이었습니다. 장시간 안정성과 엔딩까지의 진행은 정식판 검증 항목으로 남아 있습니다. 설치 ZIP의 빌드 시점 안내 이후에 확인한 결과입니다. [RC1 검증 기록](docs/verification/1.0.0-rc.1.json)
+
+[이전 2612 공개판](https://github.com/schultz1138/crimson-skies-korean-wide/releases/tag/v0.14.2-alpha.1) · [Alpha 1 안내](unified/README.2612.ko.md)
 
 ### 이전 2611용 Beta 1
 
@@ -72,7 +78,7 @@ Beta 2는 Xbox 앱의 **검사 및 복구** 후 정상 게임이 거부되던 �
 - [0.13 더빙·자막의 기존 도구 안내](docs/DUBBING.ko.md)
 - [0.12 언어팩 안내](docs/MULTILINGUAL.ko.md) · [기존 프로필 관리자](docs/PROFILE_MANAGER.ko.md)
 - [0.11 전용 설치 안내](읽어주세요.txt)
-- [2612 통합 설치기 소스 빌드](unified/README.2612.ko.md) · [2608 빌드 안내](unified/README.md#개발자용-소스-빌드) · [0.11 소스 재현](docs/REPRODUCING.ko.md)
+- [2612 통합 설치기 소스 빌드](docs/RC1.ko.md) · [2608 빌드 안내](unified/README.md#개발자용-소스-빌드) · [0.11 소스 재현](docs/REPRODUCING.ko.md)
 - [이전 README 보관본](https://github.com/schultz1138/crimson-skies-korean-wide/blob/v0.14.0-beta.2/README.md)
 - [기여 안내](CONTRIBUTING.md) · [배포·서명 현황](unified/SIGNING.md)
 

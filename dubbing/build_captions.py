@@ -38,6 +38,9 @@ def font_bytes(raw,required,font):
  result=base.rebuild(records)if set(records)!=set(base.records)else raw;parsed=BMF(result)
  assert all(parsed.records[k]==v for k,v in base.records.items());return result
 def movie_database(raw,names):
+ result=encode_movie_database(raw,names,load(DATA/'movie-lines.json'))
+ assert hashlib.sha256(result).hexdigest()=='9273af73e1782760c8a3d86a6528cfbd996fa463f0af5ceed1db0d19cf7eb098';return result
+def encode_movie_database(raw,names,rows):
  import re
  d=db.parse(raw,names);old=copy.deepcopy(d);global_keys={n:(~i)&65535 for i,n in enumerate(d['names'])};local_keys={db.cstring(d['pool'],p):i for i,p in enumerate(d['local'])}
  def string(s):
@@ -46,7 +49,7 @@ def movie_database(raw,names):
   if s in global_keys:return global_keys[s]
   if s not in local_keys:local_keys[s]=len(d['local']);d['local'].append(string(s));assert len(d['local'])<32768
   return local_keys[s]
- rows=load(DATA/'movie-lines.json');silent={s.casefold()for s in load(DATA/'silent-titles.json')};movies={r['nativeNodeName'].rsplit('_Subtitle',1)[0].casefold()for r in rows};new=[]
+ silent={s.casefold()for s in load(DATA/'silent-titles.json')};movies={r['nativeNodeName'].rsplit('_Subtitle',1)[0].casefold()for r in rows};new=[]
  for r in rows:
   first=len(d['props'])
   for k,v in sorted(r['properties'].items()):d['props'].append([key(k),4,string(v)]if isinstance(v,str)else[key(k),0,v&0xffffffff])
@@ -61,7 +64,7 @@ def movie_database(raw,names):
   if ko:keep+=new;keep.sort(key=lambda n:db.name(d,n[0]).casefold())
   root[2]=len(nodes);root[3]=len(keep);nodes+=keep
  d['nodes']=nodes;result=db.write(d)
- assert hashlib.sha256(result).hexdigest()=='9273af73e1782760c8a3d86a6528cfbd996fa463f0af5ceed1db0d19cf7eb098';return result
+ return result
 def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--full-dub-content',type=Path,required=True);p.add_argument('--font',type=Path,required=True);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
  content=a.full_dub_content.resolve();out=a.out.resolve();assert not out.exists()and not out.is_relative_to(content)and not content.is_relative_to(out)
